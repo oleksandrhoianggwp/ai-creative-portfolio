@@ -25,3 +25,9 @@ Not set up. A direct-upload Pages project cannot be switched to the Git integrat
 Cloudflare dashboard, Workers & Pages, `hoian-creative`, Deployments, choose an earlier deployment, "Rollback to this deployment".
 
 ## Log
+
+| Date | Commit | Deployment | Checked |
+|---|---|---|---|
+| 2026-12-28 | `59013fb9d3bd9e6c8793d3b45e8d0f32fb4609e9` | https://47325239.hoian-creative.pages.dev | https://hoian-creative.pages.dev/ serves the same HTML as the build. 8 pages at 1440 and 390 px: 16 of 16 without console errors, failed requests, broken images or overflow. Unknown address returns 404. Viewer opens and closes, all six clips play. All external links return 200. |
+
+Later commits that only touch documents do not change the site. Screenshots of the live pages: `docs/screenshots`.
