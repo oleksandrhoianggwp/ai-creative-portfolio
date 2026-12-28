@@ -8,7 +8,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const root = import.meta.dirname;
-const SIZES = { '4x5': [1080, 1350], '1x1': [1080, 1080], '9x16': [1080, 1920] };
+const SIZES = { '4x5': [1080, 1350], '1x1': [1080, 1080], '9x16': [1080, 1920], '1.91x1': [1200, 628] };
 const [filter = ''] = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const guides = process.argv.includes('--guides');
 
@@ -37,7 +37,7 @@ async function run({ id, f, brand, ad }) {
 *{margin:0;padding:0;box-sizing:border-box}html,body{width:${w}px;height:${h}px;overflow:hidden}
 body{position:relative;-webkit-font-smoothing:antialiased;font-kerning:normal;text-wrap:balance}
 .bg,.abs{position:absolute}.bg{inset:0;width:100%;height:100%;object-fit:cover}
-${brand.css}</style><body class="f${f} ${id}">${ad.html(f, img)}${guides && f === '9x16' ? '<div style="position:absolute;inset:250px 65px 670px;outline:4px dashed lime;z-index:99"></div>' : ''}`;
+${brand.css}</style><body class="f${f} ${id}">${f === '1.91x1' ? ad.wide(img) : ad.html(f, img)}${guides && f === '9x16' ? '<div style="position:absolute;inset:250px 65px 670px;outline:4px dashed lime;z-index:99"></div>' : ''}`;
   const p = path.join(root, 'out', '.html', `${id}_${f}.html`);
   fs.writeFileSync(p, html);
   const page = await browser.newPage({ viewport: { width: w, height: h } });

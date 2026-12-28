@@ -9,7 +9,12 @@ body{font-family:Barlow;color:#3A1540;background:#FF6400}h1,.big{font-family:'Ba
 `;
 export const ads = {
   'tenpast-1': {
-    formats: ['4x5', '9x16'],
+    formats: ['4x5', '9x16', '1.91x1'],
+    wide: img => `<img class="abs" src="${img('tenpast-pack-wide')}" style="width:1230px;left:0;top:-34px">
+      <h1 class="abs" data-copy style="left:46px;top:46px;font-size:106px;white-space:nowrap">What time do<br>you drink it?</h1>
+      ${tin(605, 364, '06:10', 64, 'Dark roast')}${tin(845, 364, '10:10', 64, 'Filter roast')}${tin(1079, 364, '21:10', 64, 'Decaf')}
+      <p class="col" data-copy style="left:50px;top:262px;font-size:30px">First tin $9.10, then<br>$17 a month. Skip or<br>cancel any time.</p>
+      <div class="abs" data-copy style="left:50px;bottom:44px">${logo('#3A1540', 58)}</div>`,
     html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('tenpast-pack-tall')}"><img class="bg" src="${img('tenpast-pack-tall')}" style="top:86px">
       <div class="abs" data-copy style="left:56px;top:256px">${logo('#3A1540', 72)}</div>
       <h1 class="abs" data-copy style="left:50px;top:334px;font-size:196px;white-space:nowrap">What time do<br>you drink it?</h1>
@@ -36,7 +41,14 @@ export const ads = {
       <div class="abs" data-copy style="left:56px;bottom:46px">${logo('#FFC98F', 68)}</div>`,
   },
   'tenpast-3': {
-    formats: ['1x1', '4x5'],
+    formats: ['1x1', '4x5', '1.91x1'],
+    wide: img => { const k = .57, x = 590, y = -52, l = (a, b, t, n, r) => `<div class="tin" style="left:${x + a * k}px;top:${y + b * k}px;font-size:${92 * k}px;transform:translate(-50%,-50%) rotate(${r}deg)"><b>${t}</b><i>${n}</i></div>`; return `<style>body{background:#FE6100}</style>
+      <img class="abs" src="${img('tenpast-3')}" style="width:${1080 * k}px;height:${1350 * k}px;left:${x}px;top:${y}px;-webkit-mask:linear-gradient(90deg,transparent,#000 30%)">
+      ${l(776, 350, '06:10', 'Dark roast', 2.2)}${l(757, 692, '10:10', 'Filter roast', 1.4)}${l(745, 1036, '21:10', 'Decaf', 0)}
+      <h1 class="abs" data-copy style="left:46px;top:40px;font-size:84px;white-space:nowrap;color:#3A1540">Your first tin</h1>
+      <div class="big abs" data-copy style="left:40px;top:122px;font-size:380px;line-height:.86;color:#FFF3DD;letter-spacing:-.035em;white-space:nowrap">$9<span class="abs" style="left:100%;top:.045em;font-size:.44em;margin-left:.09em;letter-spacing:0;border-bottom:.055em solid;padding-bottom:.02em">10</span></div>
+      <p class="col" data-copy style="left:48px;bottom:44px;font-size:29px;white-space:nowrap">Always ten past. Then $17 a month<br>for the time of day you pick.</p>
+      <div class="abs" data-copy style="left:560px;bottom:44px">${logo('#3A1540', 56)}</div>`; },
     html: (f, img) => { const v = f === '4x5', k = v ? 1 : .8, x = v ? 0 : 216, l = (a, b, t, n, r) => `<div class="tin" style="left:${x + a * k}px;top:${b * k}px;font-size:${92 * k}px;transform:translate(-50%,-50%) rotate(${r}deg)"><b>${t}</b><i>${n}</i></div>`; return `<style>body{background:#FE6100}</style>
       <img class="abs" src="${img('tenpast-3')}" style="width:${1080 * k}px;height:${1350 * k}px;left:${x}px;top:0;${v ? '' : '-webkit-mask:linear-gradient(90deg,transparent,#000 22%)'}">
       ${l(776, 350, '06:10', 'Dark roast', 2.2)}${l(757, 692, '10:10', 'Filter roast', 1.4)}${l(745, 1036, '21:10', 'Decaf', 0)}

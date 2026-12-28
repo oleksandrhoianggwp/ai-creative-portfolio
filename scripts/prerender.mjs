@@ -19,7 +19,7 @@ for (const route of routes) {
   ].join('\n    ');
   const target = route === '/404.html' ? 'dist/404.html' : path.join('dist', route.slice(1), 'index.html');
   await fs.mkdir(path.dirname(target), { recursive: true });
-  await fs.writeFile(target, template.replace('<!--page-meta-->', () => tags).replace('<!--page-content-->', () => render(route)));
+  await fs.writeFile(target, template.replace('<html', () => '<html data-room="' + meta.room + '"').replace('<!--page-meta-->', () => tags).replace('<!--page-content-->', () => render(route)));
 }
 await fs.writeFile('dist/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   routes.filter(r => r !== '/404.html').map(r => '  <url><loc>' + siteUrl + r + '</loc></url>').join('\n') + '\n</urlset>\n');

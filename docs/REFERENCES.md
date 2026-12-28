@@ -27,8 +27,21 @@ What was studied before art direction, and what was taken from it. Nothing here 
 | 21 | Madgicx, GetHookd, Superscale and Koro articles | opened | How testing teams name angles and separate hook from format |
 | 22 | AdNabu and Billo on Meta safe zones | opened | Top 14%, bottom 20 to 35%, sides 6% kept clear in 9:16 |
 
+## Second round: creator portfolios
+
+Opened in a browser and looked at. Used as a level to reach, not as a source.
+
+| Portfolio | What works | What to avoid |
+|---|---|---|
+| sandler.studio, mariayaneva.com | Work first and large, quiet navigation, positioning in one line | Little said about why an ad would sell |
+| abdelhimself.com, salmaaboukar.com, ajwadrauf.com | A clear personal voice, own tools shown next to the pictures | Empty dark loading screens before the first picture |
+| Behance: nikone2, fridemoond, bambieks, HannaLytkina, alina_voitseshyna_ai | Covers that read as an ad within a second, offers and buttons in the frame, tools named | Covers that repeat one layout, performance figures nobody can check |
+
 ## Decisions that came out of it
 - Every ad must be explainable in one sentence without mentioning style.
 - Six brands, six type voices, six kinds of light. No shared template.
 - Type is always a separate layer over photography, never generated.
 - Motion ads are one mechanical idea each, 6 to 8 seconds, made from the same layers as the statics.
+- The entrance shows both halves of the work in one frame: the photograph and the drawing it is built on.
+- Developer projects are shown by letting the visitor run the rule, not by a card with a stack list.
+- No click-through or revenue figures: there are none to show.

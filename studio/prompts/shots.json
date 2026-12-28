@@ -299,5 +299,68 @@
   "aspect": "9:16",
   "reference": "kiln-3",
   "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light and lens character. The cat and its rectangle of sun sit between 52 and 68 percent of the height; empty green tiles fill everything above; table edge, a chair and shaded floor below. Aspect ratio 9:16. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
+ },
+ {
+  "id": "truce-1-wide",
+  "brand": "truce",
+  "aspect": "16:9",
+  "reference": "truce-1",
+  "prompt": "Re-shoot the attached photograph for a wide landscape 16:9 frame. Keep the same subject, objects, materials, colours, light direction and lens character. The crowd of pale skincare bottles and the one yellow jar with the oxblood lid fill the right 55 percent of the frame, the yellow jar in front and lowest. The left 45 percent is only empty pink tiled wall and pink tiled counter. Real commercial photograph with believable physics and correct anatomy, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs stay blank. Aspect ratio 16:9 landscape."
+ },
+ {
+  "id": "tenpast-pack-wide",
+  "brand": "tenpast",
+  "aspect": "16:9",
+  "reference": "tenpast-pack",
+  "prompt": "Re-shoot the attached photograph for a wide landscape 16:9 frame. Keep the same subject, objects, materials, colours, light direction and lens character. The three tins, orange, teal and plum, stand in a row on the right 55 percent of the frame, about 62 percent of the frame height tall. The painted peach, yellow and violet colour bands continue behind them; the left 45 percent is flat empty peach wall and floor. Real commercial photograph with believable physics and correct anatomy, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs stay blank. Aspect ratio 16:9 landscape."
+ },
+ {
+  "id": "mizzle-1-wide",
+  "brand": "mizzle",
+  "aspect": "16:9",
+  "reference": "mizzle-1",
+  "prompt": "Re-shoot the attached photograph for a wide landscape 16:9 frame. Keep the same subject, objects, materials, colours, light direction and lens character. Same person in the same coral red shell with the hood up, standing square to camera, framed from the thighs up on the right third of the frame. The left two thirds is the empty wet concrete underpass in the rain, darker and out of focus. Real commercial photograph with believable physics and correct anatomy, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs stay blank. Aspect ratio 16:9 landscape."
+ },
+ {
+  "id": "mizzle-2-wide",
+  "brand": "mizzle",
+  "aspect": "16:9",
+  "reference": "mizzle-2",
+  "prompt": "Re-shoot the attached photograph for a wide landscape 16:9 frame. Keep the same subject, objects, materials, colours, light direction and lens character. Same coral red sleeve reaching in from the right edge, wrist and open hand ending near the centre, heavy raindrops beading on the fabric. The left 45 percent is only dark rain. Real commercial photograph with believable physics and correct anatomy, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs stay blank. Aspect ratio 16:9 landscape."
+ },
+ {
+  "id": "kiln-1-wide",
+  "brand": "kiln",
+  "aspect": "16:9",
+  "reference": "kiln-1",
+  "prompt": "Re-shoot the attached photograph for a wide landscape 16:9 frame. Keep the same subject, objects, materials, colours, light direction and lens character. The brick factory with its green tiled entrance and the single lit kitchen window fills the right 60 percent, the chimney near the right edge. The left 40 percent is clear deep-blue evening sky above a low dark roofline and wet cobbles. Real commercial photograph with believable physics and correct anatomy, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs stay blank. Aspect ratio 16:9 landscape."
+ },
+ {
+  "id": "redtip-1-wide",
+  "brand": "redtip",
+  "aspect": "16:9",
+  "reference": "redtip-1",
+  "prompt": "Re-shoot the attached photograph for a wide landscape 16:9 frame. Keep the same subject, objects, materials, colours, light direction and lens character. One long straight row of upright wooden matches runs across the full width of the frame, evenly spaced, all with fresh red heads except exactly one burnt black match with a thin line of smoke, two thirds of the way across. The matches occupy the lower half. The upper half is plain empty pale blue. Real commercial photograph with believable physics and correct anatomy, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs stay blank. Aspect ratio 16:9 landscape."
+ },
+ {
+  "id": "hale-4-wide",
+  "brand": "hale",
+  "aspect": "16:9",
+  "reference": "hale-4",
+  "prompt": "Re-shoot the attached photograph for a wide landscape 16:9 frame. Keep the same subject, objects, materials, colours, light direction and lens character. The three yellow paper-wrapped kettlebells with blue bows, small, medium and large, stand on the right 55 percent of the frame. The left 45 percent is flat empty pink. Real commercial photograph with believable physics and correct anatomy, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs stay blank. Aspect ratio 16:9 landscape."
+ },
+ {
+  "id": "gate-wide",
+  "brand": "entrance",
+  "aspect": "16:9",
+  "reference": "truce-pack",
+  "prompt": "Photograph the attached jar again: one yellow glass jar with an oxblood lid, blank, on a glossy pink tiled counter in front of a pink square-tiled wall with white grout, hard direct flash. Camera exactly frontal and level so the tile grid is straight and symmetrical, and a vertical grout line of the wall runs through the exact centre of the frame. The jar stands alone in the exact horizontal centre of a wide 16:9 landscape frame, 46 percent of the frame height tall, its base at 74 percent of the height. Nothing else in the frame, empty tiles left and right. Real commercial photograph with believable physics and correct anatomy, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs stay blank. Aspect ratio 16:9 landscape."
+ },
+ {
+  "id": "gate-tall",
+  "brand": "entrance",
+  "aspect": "9:16",
+  "reference": "truce-pack",
+  "prompt": "Photograph the attached jar again: one yellow glass jar with an oxblood lid, blank, on a glossy pink tiled counter in front of a pink square-tiled wall with white grout, hard direct flash. Camera exactly frontal and level so the tile grid is straight and symmetrical, and a vertical grout line of the wall runs through the exact centre of the frame. The jar stands alone in the exact centre of a tall 9:16 portrait frame, both horizontally and vertically, 62 percent of the frame width wide. Nothing else in the frame, empty tiles above and empty tiled counter below. Real commercial photograph with believable physics and correct anatomy, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs stay blank. Aspect ratio 9:16 portrait."
  }
 ]

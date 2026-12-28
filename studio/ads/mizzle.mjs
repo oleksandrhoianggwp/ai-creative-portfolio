@@ -7,7 +7,12 @@ h1,.xl{font-weight:900;letter-spacing:-.05em;line-height:.68}
 `;
 export const ads = {
   'mizzle-1': {
-    formats: ['4x5', '9x16'],
+    formats: ['4x5', '9x16', '1.91x1'],
+    wide: img => `<img class="abs" src="${img('mizzle-1-wide')}" style="width:1200px;left:0;top:-10px">
+      <h1 class="abs" data-copy style="left:40px;top:44px;font-size:290px;white-space:nowrap">outside</h1>
+      <p class="abs t" data-copy style="left:52px;top:288px;font-size:58px;line-height:.86">is the forecast.</p>
+      <div class="abs" data-copy style="left:50px;bottom:56px">${logo('#fff', 76)}</div>
+      <div class="abs" data-copy style="left:300px;bottom:44px"><span class="b" style="font-size:36px">Shop, $190</span></div>`,
     html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('mizzle-1-tall')}">
       <h1 class="abs" data-copy style="left:62px;top:330px;font-size:372px;white-space:nowrap">outside</h1>
       <img class="bg" src="${img('mizzle-1-tall-cut')}">
@@ -22,7 +27,11 @@ export const ads = {
       <div class="abs" data-copy style="right:46px;bottom:46px"><span class="b" style="font-size:42px">Shop, $190</span></div>`,
   },
   'mizzle-2': {
-    formats: ['4x5', '1x1'],
+    formats: ['4x5', '1x1', '1.91x1'],
+    wide: img => `<img class="abs" src="${img('mizzle-2-wide')}" style="width:1300px;left:0;top:-30px">
+      <h1 class="abs" data-copy style="left:42px;top:40px;font-size:188px;white-space:nowrap">It can’t<br>get in.</h1>
+      <p class="abs t" data-copy style="left:50px;top:386px;font-size:34px;font-weight:700">The Standing Shell, $190<br>20,000 mm waterproof<br>Every seam taped</p>
+      <div class="abs" data-copy style="left:50px;bottom:56px">${logo('#fff', 76)}</div>`,
     html: (f, img) => { const q = f === '1x1'; return `<img class="bg" src="${img('mizzle-2')}" style="${q ? 'height:1350px;top:-150px' : ''}">
       <div class="abs" style="left:-60px;top:${q ? 730 : 930}px;width:${q ? 720 : 830}px;height:${q ? 420 : 500}px;background:radial-gradient(closest-side,rgba(38,38,40,.97) 62%,transparent)"></div>
       <h1 class="abs" data-copy style="left:44px;top:${q ? 694 : 900}px;font-size:${q ? 226 : 264}px;white-space:nowrap">It can’t<br>get in.</h1>

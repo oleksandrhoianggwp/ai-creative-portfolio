@@ -39,7 +39,7 @@ await fs.mkdir('public/ads', { recursive: true });
 await fs.mkdir('public/photo', { recursive: true });
 const jobs = [
   ...expectedAds.map(name => [path.join('studio/out/webp', name), 'ads', path.basename(name, '.webp'), [400, 600, 800, 1080]]),
-  ...[...new Set([...expectedPhotos, 'truce-1', 'cut-tenpast-4'])].map(id => [path.join('studio/images/web', id + '.webp'), 'photo', id, [640, 1080]]),
+  ...[...new Set([...expectedPhotos, 'truce-1', 'truce-1-clean', 'cut-tenpast-4'])].map(id => [path.join('studio/images/web', id + '.webp'), 'photo', id, [640, 1080]]),
   ['public/me.jpg', 'photo', 'me', [320, 640]],
 ];
 const queue = [...jobs];

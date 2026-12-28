@@ -10,7 +10,11 @@ h1{font-weight:800;letter-spacing:-.045em;line-height:.93}
 `;
 export const ads = {
   'redtip-1': {
-    formats: ['4x5', '1x1'],
+    formats: ['4x5', '1x1', '1.91x1'],
+    wide: img => `<img class="abs" src="${img('redtip-1-wide')}" style="width:1200px;left:0;top:-52px">
+      <h1 class="abs" data-copy style="left:46px;top:44px;font-size:88px;white-space:nowrap">One of these<br>invoices is wrong.</h1>
+      <div class="abs" data-copy style="left:50px;bottom:28px">${logo('#14202B', 46)}</div>
+      <div class="abs" data-copy style="right:46px;top:52px;font-size:28px"><span class="btn">Book a demo</span></div>`,
     html: (f, img) => f === '1x1' ? `<img class="bg" src="${img('redtip-1')}" style="height:1350px;top:-262px">
       <h1 class="abs" data-copy style="left:50px;top:48px;font-size:118px;white-space:nowrap">One of these<br>invoices is wrong.</h1>
       <div class="abs" data-copy style="left:56px;bottom:34px">${logo('#14202B', 70)}</div>
@@ -29,7 +33,18 @@ export const ads = {
       <div class="abs" data-copy style="${v ? 'left:0;right:0;text-align:center;top:690px;font-size:38px' : 'right:52px;bottom:34px;font-size:34px'}"><span class="btn">Book a demo</span></div>`; },
   },
   'redtip-3': {
-    formats: ['4x5', '9x16'],
+    formats: ['4x5', '9x16', '1.91x1'],
+    wide: () => `<style>body{background:#E0261B}.ui td,.ui th{padding:14px 0}.ui .hit td{padding:18px 0 24px}</style>
+      <h1 class="abs" data-copy style="left:46px;top:46px;font-size:92px;color:#fff;white-space:nowrap">It asks<br>before<br>it pays.</h1>
+      <p class="abs" data-copy style="left:50px;top:326px;width:340px;font-size:27px;line-height:1.2;font-weight:600;color:#fff">You make the call. Redtip makes sure there is one.</p>
+      <div class="abs" data-copy style="left:50px;top:426px;font-size:27px"><span class="btn" style="background:#14202B">Book a demo</span></div>
+      <div class="abs" data-copy style="left:50px;bottom:42px;--dot:#14202B">${logo('#fff', 50)}</div>
+      <div class="ui" style="left:440px;top:56px;width:1016px;height:688px;padding:36px 130px 0 48px;transform:scale(.75);transform-origin:0 0">
+        <div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:42px;letter-spacing:-.02em">Invoice 20417</b><span style="font-size:32px;color:#536675">against order 8816</span></div>
+        <table style="margin-top:20px"><tr><th>Line</th><th>Ordered</th><th>Invoiced</th></tr><tr><td>Hex bolts M8, box</td><td>40</td><td>40</td></tr><tr class="hit"><td>Desk lamps, black</td><td>12</td><td>120</td></tr></table>
+        <p style="margin-top:24px;font-size:37px;line-height:1.25;font-weight:600">That is 10 times what you ordered. Hold it and ask the supplier?</p>
+        <div style="margin-top:26px;font-size:34px"><span class="btn">Hold and ask</span><span class="btn" style="background:none;color:#14202B;box-shadow:inset 0 0 0 3px #14202B;margin-left:18px">Pay anyway</span></div>
+      </div>`,
     html: f => `<style>body{background:#E0261B}${f === '9x16' ? '.f9x16 .ad{top:290px!important;transform:scale(.82);transform-origin:0 0}.f9x16 .ui{width:1200px!important;height:640px!important;padding-right:101px!important}.f9x16 .ui{padding-top:30px!important}.f9x16 .hit td{padding:14px 0 20px}.f9x16 .ui p{margin-top:16px!important}.f9x16 .ui p+div{margin-top:20px!important}.f9x16 .lg{top:254px!important;left:56px;right:auto!important}.f9x16 .end{top:1170px;bottom:auto!important;width:560px!important;font-size:33px!important}.f9x16 .cta{top:1170px;bottom:auto!important}' : ''}</style><div class="ad abs" style="left:0;top:0;width:1080px">
       <h1 class="abs" data-copy style="left:50px;top:56px;font-size:158px;color:#fff;white-space:nowrap">It asks before<br>it pays.</h1>
       <div class="ui" style="left:150px;top:416px;width:1010px;height:744px;padding:44px 130px 0 48px">

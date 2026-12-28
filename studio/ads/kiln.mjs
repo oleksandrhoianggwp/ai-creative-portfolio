@@ -19,7 +19,12 @@ body{font-family:'Instrument Sans Variable';color:#F3EAD8;background:#0E4637}h1{
 `;
 export const ads = {
   'kiln-1': {
-    formats: ['4x5', '9x16'],
+    formats: ['4x5', '9x16', '1.91x1'],
+    wide: img => `<img class="abs" src="${img('kiln-1-wide')}" style="width:1200px;left:0;top:-6px">
+      <h1 class="abs" data-copy style="left:46px;top:46px;font-size:62px;white-space:nowrap">They fired bricks<br>here. You’d just be<br>making dinner.</h1>
+      <p class="abs s" data-copy style="left:50px;top:258px;font-size:27px">42 homes in a former<br>brickworks in Ghent.</p>
+      <div class="abs" data-copy style="left:48px;top:356px;font-size:27px"><span class="btn">See the homes</span></div>
+      <div class="abs" data-copy style="left:48px;bottom:40px">${logo('#F3EAD8', 48)}</div>`,
     html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('kiln-1-tall')}">
       <div class="abs" data-copy style="left:58px;top:256px">${logo('#F3EAD8', 64)}</div>
       <h1 class="abs" data-copy style="left:56px;top:336px;font-size:90px;white-space:nowrap">They fired bricks<br>here. You’d just be<br>making dinner.</h1>
@@ -31,7 +36,12 @@ export const ads = {
       <div class="abs" data-copy style="right:56px;bottom:52px;font-size:35px"><span class="btn">See the homes</span></div>`,
   },
   'kiln-2': {
-    formats: ['4x5', '9x16'],
+    formats: ['4x5', '9x16', '1.91x1'],
+    wide: () => `<svg class="abs" style="left:436px;top:62px" width="750" height="500" viewBox="-40 -30 1140 760">${plan('#F3EAD8', { bg: '#0E4637', html: `${sofaAt(780, 635, 180, '#D9552F', '#F3EAD8')}${sofaAt(535, 560, -90, 'none', '#F3EAD8')}${sofaAt(990, 330, 90, 'none', '#F3EAD8')}<g font-family="Young Serif" font-size="46" fill="#F3EAD8"><text x="898" y="652">Here?</text><text x="600" y="545">Here?</text><text x="846" y="206">Or here?</text></g>` })}</svg>
+      <h1 class="abs" data-copy style="left:46px;top:46px;font-size:80px;white-space:nowrap">Where<br>would the<br>sofa go?</h1>
+      <p class="abs s" data-copy style="left:50px;top:314px;width:350px;font-size:27px">Home 17, 74 m², two bedrooms. Get all 42 floor plans by email.</p>
+      <div class="abs" data-copy style="left:48px;top:442px;font-size:27px"><span class="btn">Send me the plans</span></div>
+      <div class="abs" data-copy style="left:48px;bottom:42px">${logo('#F3EAD8', 44)}</div>`,
     html: f => `${f === '9x16' ? `<style>.f9x16 h1{top:332px!important;font-size:118px!important}.f9x16 svg{top:578px!important;left:24px!important;width:860px!important;height:556px!important}.f9x16 .end{top:1146px;bottom:auto!important;font-size:35px!important}.f9x16 .cta{top:1152px;bottom:auto!important;right:65px!important;font-size:34px!important}</style><div class="abs" data-copy style="left:58px;top:256px">${logo('#F3EAD8', 64)}</div>` : ''}<h1 class="abs" data-copy style="left:56px;top:58px;font-size:140px;white-space:nowrap">Where would<br>the sofa go?</h1>
       <svg class="abs" style="left:0;top:384px" width="1080" height="700" viewBox="-40 -30 1140 760">${plan('#F3EAD8', { bg: '#0E4637', html: `${sofaAt(780, 635, 180, '#D9552F', '#F3EAD8')}${sofaAt(535, 560, -90, 'none', '#F3EAD8')}${sofaAt(990, 330, 90, 'none', '#F3EAD8')}<g font-family="Young Serif" font-size="38" fill="#F3EAD8"><text x="898" y="650">Here?</text><text x="600" y="545">Here?</text><text x="868" y="208">Or here?</text></g>` })}</svg>
       <p class="abs s end" data-copy style="left:58px;bottom:54px;width:560px;font-size:37px">Home 17, 74 m², two bedrooms.<br>Get all 42 floor plans by email.</p>

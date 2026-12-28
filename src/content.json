@@ -31,7 +31,9 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "9x16"
+      "9x16",
+      "1x1",
+      "1.91x1"
      ],
      "angle": "Problem and solution",
      "headline": "You don’t need another acid.",
@@ -43,7 +45,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "1x1"
+      "1x1",
+      "1.91x1"
      ],
      "angle": "Product breakdown",
      "headline": "Four things in it. There is no fifth.",
@@ -112,7 +115,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "9x16"
+      "9x16",
+      "1.91x1"
      ],
      "angle": "Product range",
      "headline": "What time do you drink it?",
@@ -136,7 +140,8 @@
      "main": "1x1",
      "formats": [
       "1x1",
-      "4x5"
+      "4x5",
+      "1.91x1"
      ],
      "angle": "Offer",
      "headline": "Your first tin: $9.10",
@@ -193,7 +198,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "9x16"
+      "9x16",
+      "1.91x1"
      ],
      "angle": "Editorial",
      "headline": "outside is the forecast.",
@@ -205,7 +211,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "1x1"
+      "1x1",
+      "1.91x1"
      ],
      "angle": "Benefit",
      "headline": "It can’t get in.",
@@ -273,7 +280,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "9x16"
+      "9x16",
+      "1.91x1"
      ],
      "angle": "Hero",
      "headline": "They fired bricks here. You’d just be making dinner.",
@@ -285,7 +293,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "9x16"
+      "9x16",
+      "1.91x1"
      ],
      "angle": "Lead generation",
      "headline": "Where would the sofa go?",
@@ -355,7 +364,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "1x1"
+      "1x1",
+      "1.91x1"
      ],
      "angle": "Curiosity",
      "headline": "One of these invoices is wrong.",
@@ -379,7 +389,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "9x16"
+      "9x16",
+      "1.91x1"
      ],
      "angle": "Product demo",
      "headline": "It asks before it pays.",
@@ -436,7 +447,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "9x16"
+      "9x16",
+      "1.91x1"
      ],
      "angle": "Benefit",
      "headline": "Carry your own suitcase at eighty.",
@@ -472,7 +484,8 @@
      "main": "4x5",
      "formats": [
       "4x5",
-      "9x16"
+      "9x16",
+      "1.91x1"
      ],
      "angle": "Offer",
      "headline": "First three are on us.",
@@ -581,10 +594,62 @@
    "stack": "Python, FastAPI, Celery, Redis, PostgreSQL, Playwright",
    "links": [
     [
+     "Code on GitHub",
+     "https://github.com/oleksandrhoianggwp/AdPilot1"
+    ],
+    [
      "Case study",
      "https://oleksandr-hoian.pages.dev/work/product-trend-intelligence/"
     ]
    ]
+  }
+ ],
+ "moreProjects": [
+  [
+   "HR and knowledge agents",
+   "Telegram assistants that answer from a company’s own documents, read CVs and help screen candidates.",
+   "Commercial, under NDA",
+   ""
+  ],
+  [
+   "Program operations automation",
+   "Keeps participants in sync between the CRM, the LMS, Telegram and Google Sheets, with one dashboard for admins.",
+   "Commercial, under NDA",
+   ""
+  ],
+  [
+   "Real-time Avatar Teacher",
+   "A talking avatar that runs a lesson by voice. Its behaviour is set by prompts.",
+   "Prototype",
+   "https://oleksandr-hoian.pages.dev/work/realtime-avatar-teacher/"
+  ],
+  [
+   "AIKM",
+   "Watches channels and RSS feeds, drops ads and duplicates, rewrites posts and publishes them on schedule.",
+   "Prototype",
+   "https://oleksandr-hoian.pages.dev/work/telegram-content-automation/"
+  ],
+  [
+   "Diagnostic Fact Extractor",
+   "Turns mechanics’ free-form notes in three languages into structured facts, each with a word-for-word quote.",
+   "Technical assignment",
+   "https://oleksandr-hoian.pages.dev/work/diagnostic-fact-extractor/"
+  ]
+ ],
+ "cartoons": [
+  {
+   "file": "cat",
+   "title": "Night shift",
+   "hook": "Why your cat stares at an empty corner at 3 am.",
+   "person": "A cat knocks a glass over and runs in circles.",
+   "animal": "Someone has to keep the shadows away from the bed."
+  },
+  {
+   "file": "squirrel",
+   "title": "Forgotten",
+   "hook": "What happens to the acorn a squirrel forgets.",
+   "person": "A squirrel digs a hole and loses what was in it.",
+   "animal": "She hides the only gold in the park, and years later it feeds her family."
   }
  ]
 }

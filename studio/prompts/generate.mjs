@@ -1,12 +1,13 @@
 // Image production queue: one Codex session per shot, built-in image generation only (ChatGPT plan, no API key).
-// node studio/prompts/generate.mjs [--workers=3] id id ...   Waits for a shot's reference image before starting it.
+// node studio/prompts/generate.mjs [--workers=3] [--shots=file.json] id id ...   Waits for a shot's reference image before starting it.
 import fs from 'node:fs'; import path from 'node:path'; import os from 'node:os'; import { spawn } from 'node:child_process';
 const root = path.resolve(import.meta.dirname, '../..'), raw = path.join(root, 'studio/images/raw'), tmp = path.join(os.tmpdir(), 'ad-studio-shots');
 fs.mkdirSync(raw, { recursive: true }); fs.mkdirSync(tmp, { recursive: true });
 const binDir = path.join(process.env.LOCALAPPDATA, 'OpenAI/Codex/bin');
 const codex = process.env.CODEX || fs.readdirSync(binDir).map(d => path.join(binDir, d, 'codex.exe')).find(f => fs.existsSync(f));
-const shots = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'shots.json'), 'utf8'));
-const args = process.argv.slice(2), workers = +(args.find(a => a.startsWith('--workers='))?.split('=')[1] ?? 3);
+const args = process.argv.slice(2);
+const shots = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, args.find(a => a.startsWith('--shots='))?.split('=')[1] ?? 'shots.json'), 'utf8'));
+const workers = +(args.find(a => a.startsWith('--workers='))?.split('=')[1] ?? 3);
 const queue = args.filter(a => !a.startsWith('--')).map(id => shots.find(s => s.id === id) ?? (() => { throw new Error('unknown ' + id) })());
 const exists = id => fs.existsSync(path.join(raw, id + '.png'));
 function shoot(s, attempt = 1) {

@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import type { CSSProperties, KeyboardEvent, PointerEvent, ReactNode } from 'react';
-import { allAds, campaigns, projects, railIds, findAd, campaignFor, workUrl, intro, engineeringIntro, formatLabel } from './data';
+import { allAds, campaigns, cartoons, railIds, findAd, campaignFor, workUrl, intro, formatLabel } from './data';
 import type { AdEntry, Campaign } from './data';
 import { Picture, adKey, ratio } from './Picture';
+import { Developer } from './Developer';
+import { Gate } from './Gate';
 
 const theme = (campaign: Campaign): CSSProperties => ({
   '--ground': campaign.ground, '--ink': campaign.ink, '--accent': campaign.accent,
@@ -18,8 +20,8 @@ function Header({ engineering }: { engineering: boolean }) {
     <a className="skip-link" href="#main">Skip to content</a>
     <a href="/" className="site-name">Oleksandr Hoian</a>
     <nav aria-label="Rooms" className="rooms">
-      <a href="/" aria-current={!engineering ? 'page' : undefined}>AI Creative</a>
-      <a href="/engineering/" aria-current={engineering ? 'page' : undefined}>AI Engineering</a>
+      <a href="/creator/" aria-current={!engineering ? 'page' : undefined}>Creator</a>
+      <a href="/developer/" aria-current={engineering ? 'page' : undefined}>Developer</a>
     </nav>
     <a className="header-contact" href="#contact">Contact</a>
   </header>;
@@ -107,7 +109,8 @@ function MotionAd({ campaign }: { campaign: Campaign }) {
   useEffect(() => {
     const element = video.current!;
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) stopped.current = true;
-    const observer = new IntersectionObserver(([item]) => {
+    const observer = new IntersectionObserver(entries => {
+      const item = entries[entries.length - 1];
       if (item.isIntersecting && !stopped.current) element.play().catch(() => undefined);
       else element.pause();
     }, { threshold: 0.5 });
@@ -127,6 +130,19 @@ function MotionAd({ campaign }: { campaign: Campaign }) {
       <button type="button" onClick={toggle} aria-label={(playing ? 'Pause ' : 'Play ') + campaign.brand + ' motion ad'}>{playing ? 'Pause' : 'Play'}</button>
     </figcaption>
   </figure>;
+}
+
+function Cartoons() {
+  return <section className="section cartoons">
+    <h2>Two AI cartoons</h2>
+    <p>Through their eyes: one moment, seen by a person and by an animal. Written for Reels, no dialogue. Turn the sound on.</p>
+    <div className="cartoon-row">{cartoons.map(film => <article key={film.file} className="cartoon">
+      <video src={'/cartoons/' + film.file + '.mp4'} poster={'/cartoons/' + film.file + '.webp'} width={720} height={1280} controls playsInline preload="none" aria-label={'Cartoon: ' + film.title + '. ' + film.hook} />
+      <div><h3>{film.title}</h3><p className="why">{film.hook}</p>
+        <dl><dt>What we see</dt><dd>{film.person}</dd><dt>What {film.file === 'cat' ? 'he' : 'she'} sees</dt><dd>{film.animal}</dd></dl></div>
+    </article>)}</div>
+    <p className="cartoon-note">Backgrounds and characters are generated images. The movement, the camera and the sound are written in code, frame by frame, without a video model.</p>
+  </section>;
 }
 
 function Motion() {
@@ -185,6 +201,19 @@ function AllAds({ open }: { open: OpenAd }) {
   </section>;
 }
 
+const placements = [['4x5', 'Meta feed'], ['1x1', 'Meta and Google, square'], ['9x16', 'Reels, Stories and TikTok'], ['1.91x1', 'Google display and link ads']];
+function Placements({ open }: { open: OpenAd }) {
+  const entry = findAd('truce-1')!;
+  return <section className="section placements">
+    <h2>One ad, every placement</h2>
+    <p>Twelve of the ads also have a landscape layout for Google. Where the wide frame needed it, the picture was shot again. The type is always set again, so no ad is a crop of another.</p>
+    <div className="placement-row">{placements.map(([format, name]) => <figure key={format} style={{ '--ratio': ratio(adKey(entry, format)) } as CSSProperties}>
+      <AdButton entry={entry} open={open} format={format} sizes={format === '1.91x1' ? '(max-width: 760px) 92vw, 42vw' : '(max-width: 760px) 46vw, 22vw'} />
+      <figcaption>{name}, {formatLabel(format)}</figcaption>
+    </figure>)}</div>
+  </section>;
+}
+
 function Process({ open }: { open: OpenAd }) {
   const entry = findAd('truce-1')!;
   return <section className="section process">
@@ -200,7 +229,7 @@ function Process({ open }: { open: OpenAd }) {
     </div>
     <div className="two-col prose">
       <p>Type, prices, buttons and pack labels are live HTML layers over the photograph. One script renders every format to PNG. It will not save a file if the ad copy leaves the safe area, and in 9:16 that includes the part Reels covers with its own buttons.</p>
-      <p>I wrote the project brief, set the quality bar, ruled out the looks I did not want and asked for a separate AI review. Claude turned that into concepts, copy and layouts. Codex shot the images with GPT image generation and built this site.</p>
+      <p>I wrote the project brief, set the quality bar, ruled out the looks I did not want and asked for a separate AI review. Claude turned that into concepts, copy, layouts and animation. Codex shot the images with GPT image generation. They built this site together.</p>
     </div>
     <div className="cut">
       <figure><Picture name="photo/cut-tenpast-4" alt="Rejected Tenpast ad: a man with closed eyes in golden light" sizes="(max-width: 600px) 46vw, 23vw" /><figcaption>Cut in review.</figcaption></figure>
@@ -226,10 +255,11 @@ function About() {
       <dl className="tools">
         <dt>Images</dt><dd>GPT image generation through Codex: product packs that stay the same from shot to shot, people, interiors, edits of single details</dd>
         <dt>Layout</dt><dd>HTML, CSS and SVG layers, one source file per ad for all its formats</dd>
+        <dt>Editors</dt><dd>Figma, Photoshop and Canva</dd>
         <dt>Motion</dt><dd>Frame-by-frame animation in code, ffmpeg</dd>
         <dt>Checks</dt><dd>Playwright for safe areas, screens and accessibility</dd>
         <dt>Agents</dt><dd>Claude and Codex, with a reviewer that did not make the work</dd>
-      </dl><a href="/engineering/">See the engineering work</a></div>
+      </dl><a href="/developer/">See the developer portfolio</a></div>
   </section>;
 }
 
@@ -243,8 +273,10 @@ function Home({ open }: { open: OpenAd }) {
       <Rail open={open} />
     </section>
     <Motion />
+    <Cartoons />
     {campaigns.map((campaign, index) => <CampaignBand key={campaign.slug} campaign={campaign} index={index} open={open} />)}
     <AllAds open={open} />
+    <Placements open={open} />
     <Process open={open} />
     <About />
   </>;
@@ -279,7 +311,7 @@ function CasePage({ campaign, open }: { campaign: Campaign; open: OpenAd }) {
     </section>
     <section className="section formats">
       <h2>Other formats</h2>
-      <p>The type is laid out again for each placement. Stories get their own photograph where the frame needed one.</p>
+      <p>The type is laid out again for each placement. Stories and landscape get their own photograph where the frame needed one.</p>
       <div className="format-row" style={{ '--count': campaign.ads.reduce((sum, ad) => sum + ad.formats.length - 1, 0) } as CSSProperties}>
         {entries.flatMap(entry => entry.ad.formats.slice(1).map(format => <figure key={entry.ad.id + format}>
           <AdButton entry={entry} open={open} format={format} sizes="(max-width: 760px) 46vw, 23vw" />
@@ -305,25 +337,6 @@ function CasePage({ campaign, open }: { campaign: Campaign; open: OpenAd }) {
       <span>Next campaign</span><span className={'brand-name brand-' + next.slug}>{next.brand}</span><span>{next.line}</span>
     </a>
   </>;
-}
-
-function Engineering() {
-  return <div className="section engineering-content">
-    <h1>AI engineering, the other half of the job.</h1>
-    <p className="engineering-intro">{engineeringIntro}</p>
-    <div className="projects">
-      {projects.map(project => <article className="project" key={project.name}>
-        <h2>{project.name}</h2>
-        <div className="project-details">
-          <p>{project.kind}</p><p>{project.text}</p>
-          <ol className="flow" aria-label={project.name + ' workflow'}>{project.flow.map(step => <li key={step}>{step}</li>)}</ol>
-          <p>{project.stack}</p>
-          <div className="project-links">{project.links.map(([label, url]) => <a key={url} href={url} target="_blank" rel="noopener">{label}</a>)}</div>
-        </div>
-      </article>)}
-    </div>
-    <a className="all-projects" href="https://oleksandr-hoian.pages.dev/work/" target="_blank" rel="noopener">All projects</a>
-  </div>;
 }
 
 function Viewer({ entry, format, selectFormat, step, close }: {
@@ -391,12 +404,17 @@ function Viewer({ entry, format, selectFormat, step, close }: {
 
 export function App({ pathname }: { pathname: string }) {
   const campaign = campaignFor(pathname);
-  const engineering = pathname === '/engineering/';
+  const engineering = pathname === '/developer/';
   const [entry, setEntry] = useState<AdEntry>();
   const [format, setFormat] = useState('');
   const trigger = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
+    if (pathname === '/') {
+      // Links to single ads used to live on the front page.
+      if (location.hash.startsWith('#ad=')) location.replace('/creator/' + location.hash);
+      return;
+    }
     function sync() {
       const id = new URLSearchParams(location.hash.slice(1)).get('ad');
       const next = id ? findAd(id) : undefined;
@@ -436,10 +454,11 @@ export function App({ pathname }: { pathname: string }) {
     history.replaceState(history.state, '', '#ad=' + next.ad.id);
     setEntry(next); setFormat(next.ad.main);
   }
-  let page: ReactNode = <section className="section not-found"><h1>Page not found</h1><a href="/">Back to the ads</a></section>;
-  if (pathname === '/') page = <Home open={open} />;
+  let page: ReactNode = <section className="section not-found"><h1>Page not found</h1><a href="/">Back to the start</a></section>;
+  if (pathname === '/') return <main id="main"><Gate /></main>;
+  if (pathname === '/creator/') page = <Home open={open} />;
   else if (campaign) page = <CasePage campaign={campaign} open={open} />;
-  else if (engineering) page = <Engineering />;
+  else if (engineering) page = <Developer />;
   return <div className={'site' + (engineering ? ' engineering' : '')} style={campaign ? theme(campaign) : undefined}>
     <Header engineering={engineering} />
     <main id="main" tabIndex={-1}>{page}</main>

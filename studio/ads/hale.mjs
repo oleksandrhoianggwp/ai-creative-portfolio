@@ -7,7 +7,12 @@ h1,.h{font-weight:800;font-stretch:75%;font-variation-settings:'opsz' 96;letter-
 `;
 export const ads = {
   'hale-1': {
-    formats: ['4x5', '9x16'],
+    formats: ['4x5', '9x16', '1.91x1'],
+    wide: img => `<style>body{background:#1530CB}</style><img class="abs" src="${img('hale-1')}" style="width:712px;height:890px;left:530px;top:-114px;-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)">
+      <h1 class="abs" data-copy style="left:46px;top:46px;font-size:112px;white-space:nowrap;color:#FBC1C5">Carry your<br>own suitcase<br>at eighty.</h1>
+      <p class="abs s" data-copy style="left:50px;top:350px;font-size:32px;color:#fff;white-space:nowrap">Strength coaching from fifty up.</p>
+      <div class="abs" data-copy style="left:50px;top:416px;font-size:29px"><span class="btn" style="background:#FDDF3C;color:#1A2FC4">Try three free</span></div>
+      <div class="abs" data-copy style="left:50px;bottom:46px">${logo('#FDDF3C', 60)}</div>`,
     html: (f, img) => { const v = f === '9x16', btn = '<span class="btn" style="background:#FDDF3C;color:#1A2FC4">Try three free</span>'; return `<style>body{background:#1530CB}</style><img class="abs" src="${img(v ? 'hale-1-tall' : 'hale-1')}" style="${v ? 'left:0;top:56px;width:1080px;height:1920px;-webkit-mask:linear-gradient(transparent,#000 8%)' : 'width:960px;height:1200px;left:82px;top:148px;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 9%);-webkit-mask-composite:source-in'}">
       <h1 class="abs" data-copy style="left:48px;top:${v ? 340 : 52}px;font-size:${v ? 150 : 146}px;white-space:nowrap;color:#FBC1C5">Carry your own<br>suitcase at eighty.</h1>
       <p class="abs s" data-copy style="left:52px;top:${v ? 632 : 344}px;width:290px;font-size:40px;color:#fff">Strength coaching from fifty up.</p>
@@ -36,7 +41,12 @@ export const ads = {
       ${v ? '<div class="abs" data-copy style="left:52px;top:1168px;font-size:34px"><span class="btn">Try three free</span></div>' : `<div class="abs" data-copy style="left:48px;bottom:112px">${logo('#1A2FC4', 86)}</div><p class="abs s" data-copy style="left:50px;bottom:46px;font-size:36px">Coached strength, from fifty up</p><div class="abs" data-copy style="right:48px;bottom:62px;font-size:40px"><span class="btn">Try three free</span></div>`}`; },
   },
   'hale-4': {
-    formats: ['4x5', '9x16'],
+    formats: ['4x5', '9x16', '1.91x1'],
+    wide: img => `<img class="abs" src="${img('hale-4-wide')}" style="width:1200px;left:0;top:-34px">
+      <h1 class="abs" data-copy style="left:44px;top:46px;font-size:150px;line-height:.79;white-space:nowrap">First three<br>are on us.</h1>
+      <p class="abs s" data-copy style="left:50px;top:312px;font-size:29px">Three coached strength<br>sessions, from fifty up.<br>No card, no mirrors.</p>
+      <div class="abs" data-copy style="left:48px;top:438px;font-size:28px"><span class="btn">Pick a Tuesday</span></div>
+      <div class="abs" data-copy style="left:48px;bottom:44px">${logo('#1A2FC4', 58)}</div>`,
     html: (f, img) => { const v = f === '9x16'; return `<style>body{background:#FEBECC}</style><img class="bg" src="${img(v ? 'hale-4-tall' : 'hale-4')}" style="${v ? 'top:236px;-webkit-mask:linear-gradient(transparent,#000 14%)' : ''}">
       <h1 class="abs" data-copy style="left:44px;top:${v ? 340 : 52}px;font-size:${v ? 232 : 236}px;line-height:.79;white-space:nowrap">First three<br>are on us.</h1>
       <p class="abs s" data-copy style="left:52px;top:${v ? 738 : 462}px;font-size:40px;white-space:nowrap">Three coached strength sessions,<br>from fifty up. No card, no mirrors.</p>
