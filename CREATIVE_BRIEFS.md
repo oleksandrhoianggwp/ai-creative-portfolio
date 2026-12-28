@@ -6,7 +6,7 @@
 | ID | Angle | Headline | Layout |
 |---|---|---|---|
 | truce-1 | Problem / solution | You don't need another acid. | crowded shelf photo, headline on tile |
-| truce-2 | Product, annotated | Four things in it. Nothing to prove. | macro open jar, hand-drawn callouts |
+| truce-2 | Product, annotated | Four things in it. There is no fifth. | macro open jar, hand-drawn callouts |
 | truce-3 | Us vs routine | Nine steps. / One. | hard split, colour vs colour |
 | truce-4 | Editorial + offer | Your face called. It wants a night off. | close portrait, type at the edge |
 A/B: does naming the culprit ("another acid") beat naming the feeling ("a night off")?

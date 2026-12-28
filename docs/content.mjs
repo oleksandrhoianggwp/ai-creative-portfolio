@@ -76,4 +76,13 @@ const engineering = [
  { name: 'SynchroneV', kind: 'Own project, 2026, in progress', text: 'A music diary for Android and iOS that works offline and explains a song only when it has a real source. No material means no model call.', flow: ['Search', 'Identity match', 'Enrichment', 'Grounded AI', 'App'], stack: 'Expo, React Native, Fastify, Drizzle, PostgreSQL', links: [['Case study', 'https://oleksandr-hoian.pages.dev/work/synchronev/']] },
  { name: 'Product Trend Intelligence', kind: 'Technical assignment, 2026', text: 'Collects Amazon Best Sellers and Google Trends signals on a schedule and ranks products with an explainable score from 0 to 100.', flow: ['Best Sellers', 'Trends', 'Queue', 'Score'], stack: 'Python, FastAPI, Celery, Redis, PostgreSQL, Playwright', links: [['Case study', 'https://oleksandr-hoian.pages.dev/work/product-trend-intelligence/']] },
 ];
+const motion = {
+ truce: [6.5, 'Nine product names, one flash, one jar.'],
+ tenpast: [7.5, 'Four clock times on the way to a bad night.'],
+ mizzle: [7, 'A clock that crawls to ten while the rain keeps falling.'],
+ kiln: [8, 'One sofa tries three places.'],
+ redtip: [8, 'The camera checks every match and stops at the burnt one.'],
+ hale: [6.5, 'The jar holds out for three seconds.'],
+};
+for (const c of campaigns) { const file = c.ads[0].id.split('-')[0]; c.motion = { file, seconds: motion[file][0], idea: motion[file][1] }; }
 fs.writeFileSync(new URL('../src/content.json', import.meta.url), JSON.stringify({ campaigns, engineering }, null, 1)); console.log(campaigns.flatMap(c => c.ads).length, 'ads', campaigns.flatMap(c => c.ads).reduce((n, a) => n + a.formats.length, 0), 'files');

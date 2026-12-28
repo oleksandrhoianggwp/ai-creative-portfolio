@@ -278,5 +278,19 @@
   "aspect": "9:16",
   "reference": "hale-4",
   "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light direction and lens character. The same four friends sit between 38 and 74 percent of the height, empty cobalt-blue wall above, rubber gym floor below. Real commercial photograph with correct anatomy and believable physics, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs and paper stay blank. Aspect ratio 9:16."
+ },
+ {
+  "id": "truce-1-clean",
+  "brand": "truce",
+  "aspect": "9:16",
+  "reference": "truce-1-tall",
+  "prompt": "Edit the attached photograph: remove every bottle, tube, dropper, cap and spill. Keep only the yellow jar with the oxblood lid, in exactly the same place and size, on the same empty pink tiled counter against the same pink tile wall. Real photograph, same camera position, framing, lens, hard flash and shadows, pixel-aligned with the attached image. Absolutely no text or labels. Aspect ratio 9:16."
+ },
+ {
+  "id": "hale-2-open",
+  "brand": "hale",
+  "aspect": "9:16",
+  "reference": "hale-2-tall",
+  "prompt": "Edit the attached photograph to the next moment: the lid has just come off. The upper hand holds the metal lid tilted, lifted about 12 cm above the open jar, a few drops of brine in the air. The lower hand still grips the jar in exactly the same place and size. Same yellow background, correct five-finger hands. Real photograph, same camera position, framing, lens, hard flash and shadows, pixel-aligned with the attached image. Absolutely no text or labels. Aspect ratio 9:16."
  }
 ]

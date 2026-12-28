@@ -74,7 +74,12 @@
      "why": "Visible redness, pores and a stripe of unblended balm. The look on her face is the hook.",
      "test": "Portrait against product-only for cold traffic."
     }
-   ]
+   ],
+   "motion": {
+    "file": "truce",
+    "seconds": 6.5,
+    "idea": "Nine product names, one flash, one jar."
+   }
   },
   {
    "slug": "tenpast",
@@ -150,7 +155,12 @@
      "why": "For the person who already loves the early hour. Product small, mood large.",
      "test": "With and without the time printed in the headline."
     }
-   ]
+   ],
+   "motion": {
+    "file": "tenpast",
+    "seconds": 7.5,
+    "idea": "Four clock times on the way to a bad night."
+   }
   },
   {
    "slug": "mizzle",
@@ -225,7 +235,12 @@
      "why": "The time is the only thing you need to remember, so it gets the whole sky.",
      "test": "Date-led against scarcity-led."
     }
-   ]
+   ],
+   "motion": {
+    "file": "mizzle",
+    "seconds": 7,
+    "idea": "A clock that crawls to ten while the rain keeps falling."
+   }
   },
   {
    "slug": "kiln-yard",
@@ -301,7 +316,12 @@
      "why": "The buyer’s real enemy is the calendar. The sandwich says it faster than a stopwatch.",
      "test": "Video tour against evening viewing slot."
     }
-   ]
+   ],
+   "motion": {
+    "file": "kiln",
+    "seconds": 8,
+    "idea": "One sofa tries three places."
+   }
   },
   {
    "slug": "redtip",
@@ -377,7 +397,12 @@
      "why": "The checklist gets a cover worth wanting. The object is the brand.",
      "test": "Checklist against template download."
     }
-   ]
+   ],
+   "motion": {
+    "file": "redtip",
+    "seconds": 8,
+    "idea": "The camera checks every match and stops at the burnt one."
+   }
   },
   {
    "slug": "hale-and-heavy",
@@ -453,7 +478,12 @@
      "why": "Real laughter, ordinary T-shirts, a button that already picked the day.",
      "test": "“Pick a Tuesday” against “Book now”."
     }
-   ]
+   ],
+   "motion": {
+    "file": "hale",
+    "seconds": 6.5,
+    "idea": "The jar holds out for three seconds."
+   }
   }
  ],
  "engineering": [
