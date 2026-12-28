@@ -139,6 +139,10 @@ test('Campaign format viewer opens exact selected format and next campaign navig
     await expect(page.getByRole('dialog')).toBeHidden();
     await expect(button).toBeFocused();
     const next = campaigns[(campaigns.indexOf(campaign) + 1) % campaigns.length];
+    // The brand name must stay readable on the band, whichever campaign comes next.
+    const [name, band, ground] = await page.locator('.next-campaign').evaluate(element => [getComputedStyle(element.querySelector('.brand-name')!).color, getComputedStyle(element).color, getComputedStyle(element).backgroundColor]);
+    expect(name).toBe(band);
+    expect(name).not.toBe(ground);
     await page.locator('.next-campaign').click();
     await expect(page).toHaveURL(workUrl(next));
   }

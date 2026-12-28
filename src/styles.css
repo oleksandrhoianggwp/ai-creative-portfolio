@@ -289,3 +289,4 @@ figcaption { font-size: 16px; padding-top: 10px; }
 .viewer-details .viewer-why { margin-top: 12px; max-width: 40ch; text-wrap: pretty; }
 .next-mizzle { background: #23282B; color: #fff; }
 .motion { padding-top: 0; }
+.next-campaign .brand-name { color: inherit; }
