@@ -51,7 +51,7 @@ export const ads = {
       <div class="p" style="top:${cut}px;height:${H - cut}px;background:#6B0219"><img src="${img('truce-3b')}" style="width:${1080 * k}px;top:${y - cut}px;left:${x}px;-webkit-mask:linear-gradient(90deg,transparent,#000 12%)">
         <h1 class="abs" data-copy style="left:60px;top:${q ? 36 : 44}px;font-size:${q ? 132 : 150}px;color:#F9CF3A">One.</h1>
         <p class="abs" data-copy style="left:64px;bottom:${q ? 46 : 52}px;width:300px;font-size:${q ? 34 : 37}px;font-weight:600;line-height:1.2;color:#F9CF3A">The Barrier Balm. Morning, night, done.</p></div>
-      <div class="abs" style="left:0;top:0;width:1080px;height:${cut}px;overflow:hidden"><div class="abs" style="left:${x + 262 * k}px;top:${y + 498 * k}px;width:${640 * k}px;height:${200 * k}px;border-radius:50% 50% 0 0/60% 60% 0 0;background:rgba(18,14,16,.62);filter:blur(${20 * k}px)"></div></div>
+      <div class="abs" style="left:0;top:0;width:1080px;height:${cut}px;overflow:hidden"><div class="abs" style="left:${x + 150 * k}px;top:${y + 486 * k}px;width:${690 * k}px;height:${240 * k}px;border-radius:50% 50% 0 0/60% 60% 0 0;background:rgba(14,12,14,.78);filter:blur(${16 * k}px)"></div></div>
       <img class="abs" src="${img('truce-3b')}" style="width:${1080 * k}px;top:${y}px;left:${x}px;clip-path:polygon(${LID},21.57% 43%,21.57% ${low}%,76.48% ${low}%,76.48% 43%)">
       ${pack(x + 525 * k, y + 746 * k, 104 * k)}`; },
   },

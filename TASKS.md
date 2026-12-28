@@ -1,13 +1,15 @@
 # Tasks
-| ID | Task | Owner | Acceptance | Status | Evidence |
-|---|---|---|---|---|---|
-| T-01 | Access check: Codex, GitHub, Cloudflare, image generation | Claude | each tool used once for real | PASS | Codex test image 1122x1402; wrangler whoami, pages:write |
-| T-02 | Agency and reference research | Claude | 20+ references | PASS | docs/REFERENCES.md |
-| T-03 | Art direction and briefs | Claude | 24 distinct ideas | PASS | ART_DIRECTION.md, CREATIVE_BRIEFS.md |
-| T-10 | Photography, 40 shots | Codex | no lettering, correct anatomy, consistent packs | PASS | studio/images/web, prompts in studio/prompts/shots.json |
-| T-11 | Compositions, 24 ads | Claude | 8.5/10 each, copy inside safe area | IN_PROGRESS | studio/out |
-| T-12 | Format re-compositions, 23 | Claude | re-laid, not cropped | IN_PROGRESS | studio/out |
-| T-20 | Website | Codex | docs/SITE_BRIEF.md | IN_PROGRESS | |
-| T-21 | Visual review and art direction of the site | Claude | every route at 5 widths | TODO | |
-| T-30 | Independent review of ads and site | separate reviewer | written findings | TODO | |
-| T-40 | GitHub + Cloudflare Pages | Claude | live URL checked | TODO | |
+| ID | Task | Owner | Acceptance | Deliverable | Status | Evidence |
+|---|---|---|---|---|---|---|
+| T-01 | Access check: Codex, GitHub, Cloudflare, image generation | Claude | each tool used once for real | working sign-ins | PASS | Codex test image, `wrangler whoami` |
+| T-02 | Agency and reference research | Claude | 20+ references | `docs/REFERENCES.md` | PASS | 22 references with notes |
+| T-03 | Art direction and briefs | Claude | 24 distinct ideas | `ART_DIRECTION.md`, `CREATIVE_BRIEFS.md` | PASS | both files |
+| T-10 | Photography | Codex | no lettering, correct anatomy, consistent packs | `studio/images/web` | PASS | 43 photographs in `ASSET_REGISTRY.md`, prompts in `studio/prompts` |
+| T-11 | Ad compositions, 24 | Claude | 8.5 average each, copy inside the safe area | `studio/ads` | FAIL on score for 6, PASS for 18 | `QUALITY_REPORT.md`; the six are at 8.25 to 8.44 after three cycles |
+| T-12 | Other formats, 24 files for at least 12 ads | Claude | type laid out again | `studio/ads` | PASS | 48 files rendered through the gate |
+| T-13 | Motion ads, 6 | Claude | 9:16, copy inside the safe area | `public/motion` | PASS | frames viewed, motion test |
+| T-20 | Website | Codex, then Claude | `docs/SITE_BRIEF.md` | `src` | PASS | 51 tests |
+| T-21 | Visual review of the site | Claude | every route at 5 widths | `docs/screenshots` | PASS | automated at 5 widths; viewed by eye mainly at 1440 and 390 |
+| T-30 | Independent review of ads and site | separate reviewer agents | written findings, fixes | `QUALITY_REPORT.md` | PASS | two reviewers, four scoring passes |
+| T-40 | GitHub and Cloudflare Pages | Claude | live URL checked | https://hoian-creative.pages.dev/ | PASS | `DEPLOYMENT.md` log |
+| T-41 | Automatic deployment from GitHub | owner approval needed | push to main releases the site | none | BLOCKED | reason in `DEPLOYMENT.md` |

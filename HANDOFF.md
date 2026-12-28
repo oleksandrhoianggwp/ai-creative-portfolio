@@ -11,7 +11,7 @@ How to pick this up without the original conversation.
 
 ## Good to know
 
-- `render.mjs` can report "outside margin" for very tight line heights where the letters themselves are inside. Check the picture before moving anything.
+- `render.mjs` prints "NOT SAVED" and keeps the old file when ad copy leaves the safe area. Use `--draft` to save anyway while working, never for release.
 - PNG masters (48 files, about 73 MB) are not in git. `node render.mjs` recreates them.
 - The repository sits in OneDrive. Builds are faster in a copy outside it.
 - Codex could not run a browser or write to `.git` in its sandbox, so browser tests and commits were done by the lead.

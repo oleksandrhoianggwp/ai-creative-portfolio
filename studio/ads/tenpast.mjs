@@ -41,7 +41,7 @@ export const ads = {
       <img class="abs" src="${img('tenpast-3')}" style="width:${1080 * k}px;height:${1350 * k}px;left:${x}px;top:0;${v ? '' : '-webkit-mask:linear-gradient(90deg,transparent,#000 22%)'}">
       ${l(776, 350, '06:10', 'Dark roast', 2.2)}${l(757, 692, '10:10', 'Filter roast', 1.4)}${l(745, 1036, '21:10', 'Decaf', 0)}
       <h1 class="abs" data-copy style="left:50px;top:${v ? 96 : 60}px;font-size:${v ? 124 : 132}px;white-space:nowrap;color:#3A1540">Your first tin</h1>
-      <div class="big abs" data-copy style="left:42px;top:${v ? 262 : 206}px;font-size:${v ? 496 : 520}px;line-height:.86;color:#FFF3DD;letter-spacing:-.035em;white-space:nowrap">$9<span class="abs" style="left:100%;top:.045em;font-size:.44em;margin-left:.03em;border-bottom:.055em solid;padding-bottom:.02em">10</span></div>
+      <div class="big abs" data-copy style="left:42px;top:${v ? 262 : 206}px;font-size:${v ? 482 : 510}px;line-height:.86;color:#FFF3DD;letter-spacing:-.035em;white-space:nowrap">$9<span class="abs" style="left:100%;top:.045em;font-size:.44em;margin-left:.09em;letter-spacing:0;border-bottom:.055em solid;padding-bottom:.02em">10</span></div>
       <p class="col" data-copy style="left:56px;top:${v ? 736 : 704}px;width:470px;font:700 ${v ? 66 : 62}px/1 'Barlow Condensed';color:#FFF3DD">Always ten past.</p>
       <p class="col" data-copy style="left:56px;bottom:${v ? 52 : 40}px;width:560px;font-size:${v ? 39 : 35}px">Then $17 a month for the time of day you pick. Skip or cancel any time.</p>
       <div class="abs" data-copy style="right:52px;bottom:${v ? 50 : 40}px">${logo('#3A1540', 72)}</div>`; },

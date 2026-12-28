@@ -18,12 +18,13 @@ export const ads = {
       <img class="bg" src="${img('mizzle-1-cut')}">
       <p class="abs t" data-copy style="left:52px;top:342px;font-size:62px;line-height:.86">is the<br>forecast.</p>
       <div class="abs" data-copy style="left:46px;bottom:62px">${logo('#fff', 96)}</div>
-      <p class="abs t" data-copy style="right:46px;top:342px;text-align:right;font-size:40px;line-height:.95">Every seam<br>taped</p>
-      <div class="abs" data-copy style="right:46px;bottom:50px"><span class="b">Shop the shell, $190</span></div>`,
+      <p class="abs t" data-copy style="right:46px;top:348px;text-align:right;font-size:40px;white-space:nowrap">Every seam taped</p>
+      <div class="abs" data-copy style="right:46px;bottom:46px"><span class="b" style="font-size:42px">Shop, $190</span></div>`,
   },
   'mizzle-2': {
     formats: ['4x5', '1x1'],
     html: (f, img) => { const q = f === '1x1'; return `<img class="bg" src="${img('mizzle-2')}" style="${q ? 'height:1350px;top:-150px' : ''}">
+      <div class="abs" style="left:-60px;top:${q ? 730 : 930}px;width:${q ? 720 : 830}px;height:${q ? 420 : 500}px;background:radial-gradient(closest-side,rgba(38,38,40,.97) 62%,transparent)"></div>
       <h1 class="abs" data-copy style="left:44px;top:${q ? 694 : 900}px;font-size:${q ? 226 : 264}px;white-space:nowrap">It can’t<br>get in.</h1>
       <p class="abs t" data-copy style="right:52px;top:${q ? 140 : 160}px;text-align:right;font-size:42px">The Standing Shell, $190<br>20,000 mm waterproof<br>Every seam taped</p>
       <div class="abs" data-copy style="right:52px;top:${q ? 44 : 60}px">${logo('#fff', 96)}</div>`; },
@@ -31,13 +32,13 @@ export const ads = {
   'mizzle-3': {
     formats: ['4x5'],
     html: (f, img) => `<style>body{background:#C9C9CD;color:#23282B}.g{position:absolute;overflow:hidden}.g img{position:absolute}.g b{position:absolute;left:28px;top:18px;font-weight:800;font-size:40px;letter-spacing:-.02em;color:#23282B}</style>
-      ${[['3a', 'Signal', 0, 0, 664, 1120, 1010, -190, 0], ['3b', 'Moss', 664, 0, 416, 374, 470, -30, 0], ['3c', 'Ice', 664, 374, 416, 373, 470, -30, 0], ['3d', 'Marigold', 664, 747, 416, 373, 470, -30, 0]].map(([k, n, l, y, w, h, iw, ix, iy]) => `<div class="g" style="left:${l}px;top:${y}px;width:${w}px;height:${h}px"><img src="${img('mizzle-' + k)}" style="width:${iw}px;left:${ix}px;top:${iy}px"><b>${n}</b></div>`).join('')}
+      ${[['3a', 'Signal', 0, 0, 664, 1120, 1010, -190, 0], ['3b', 'Moss', 664, 0, 416, 374, 470, -30, 0], ['3c', 'Ice', 664, 374, 416, 373, 470, -30, 0], ['3d', 'Marigold', 664, 747, 416, 373, 470, -30, 0]].map(([k, n, l, y, w, h, iw, ix, iy]) => `<div class="g" style="left:${l}px;top:${y}px;width:${w}px;height:${h}px"><img src="${img('mizzle-' + k)}" style="width:${iw}px;left:${ix}px;top:${iy}px"><b${k === '3d' ? ' style="left:20px;top:14px;font-size:36px"' : ''}>${n}</b></div>`).join('')}
       <div class="abs" style="left:0;right:0;bottom:0;height:230px;background:#23282B;color:#fff"><h1 class="abs" data-copy style="left:28px;top:18px;font-size:142px;line-height:.62;white-space:nowrap">Four colours.<br>No umbrella.</h1><div class="abs" data-copy style="right:44px;top:16px">${logo('#fff', 96)}</div><div class="abs" data-copy style="right:44px;bottom:28px"><span class="b" style="font-size:40px">Shop, $190</span></div></div>`,
   },
   'mizzle-4': {
     formats: ['9x16', '4x5'],
     html: (f, img) => { const v = f === '9x16', y = v ? '' : 'height:1920px;top:-430px'; return `<img class="bg" src="${img('mizzle-4')}" style="${y}">
-      ${v ? '<h1 class="abs" data-copy style="left:56px;top:352px;font-size:404px;line-height:.7;white-space:nowrap">10:00</h1><h1 class="abs" data-copy style="left:66px;top:650px;font-size:120px;white-space:nowrap">on Friday</h1>' : '<h1 class="abs" data-copy style="left:38px;top:28px;font-size:440px;line-height:.7;white-space:nowrap">10:00</h1><h1 class="abs" data-copy style="left:46px;top:372px;font-size:110px;line-height:.76;white-space:nowrap">on<br>Friday</h1>'}
+      ${v ? '<h1 class="abs" data-copy style="left:56px;top:352px;font-size:404px;line-height:.7;white-space:nowrap">10:00</h1><h1 class="abs" data-copy style="left:66px;top:648px;font-size:108px;white-space:nowrap">on Friday</h1>' : '<h1 class="abs" data-copy style="left:38px;top:28px;font-size:440px;line-height:.7;white-space:nowrap">10:00</h1><h1 class="abs" data-copy style="left:46px;top:372px;font-size:110px;line-height:.76;white-space:nowrap">on<br>Friday</h1>'}
       <img class="bg" src="${img('mizzle-4-cut')}" style="${y}">
       <div class="abs" style="left:0;top:${v ? 880 : 960}px;width:${v ? 420 : 380}px;height:${v ? 440 : 390}px;background:radial-gradient(ellipse at 40% 55%,rgba(20,22,26,.86),transparent 70%)"></div>
       <p class="abs t" data-copy style="${v ? 'left:68px;top:1012px;font-size:54px' : 'left:46px;bottom:46px;font-size:52px'};line-height:.9">Drop 02.<br>120 shells,<br>one colour.<br>$190</p>

@@ -9,4 +9,6 @@
 | Layouts | 24 main ads and 24 re-laid formats, 48 files |
 | Motion | six 9:16 clips, 6.5 to 8 seconds |
 | Ad review, round 1 | separate reviewer agent, all 24 ads scored; three concepts replaced, most layouts changed |
+| Review, round 2 | second reviewer agent, ads and site; hale-4 replaced, mizzle-2 shot again, safe-area gate added, copy corrected |
+| Third cycle | 13 ads changed and scored again: average 8.57, 18 of 24 at 8.5 or above |
 | Website | built by Codex, art-directed and extended by Claude |
