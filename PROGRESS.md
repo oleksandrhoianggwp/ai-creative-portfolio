@@ -21,4 +21,4 @@
 | Developer page | six demos that run in the browser on sample data |
 | Ads | 12 landscape layouts for Google and one more square, 61 files |
 | Cartoons | "Night shift", 47 s, and "Forgotten", 49.5 s |
-| Tests | 61 of 61 |
+| Tests | 62 of 62 |

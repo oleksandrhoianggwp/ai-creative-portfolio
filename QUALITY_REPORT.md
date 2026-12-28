@@ -48,7 +48,7 @@ AD art direction, Co composition, Ty typography, Re realism, Or originality, BC 
 | Check | Result | Evidence |
 |---|---|---|
 | TypeScript and production build | PASS | `npm run build`, 10 pages prerendered |
-| Playwright, 61 tests | PASS | every page at 1920, 1440, 768, 390 and 360 px: overflow, console errors, broken images; axe accessibility; viewer, keyboard, swipe, filters, motion, reduced motion; entrance, old links, developer demos, cartoons |
+| Playwright, 62 tests | PASS | every page at 1920, 1440, 768, 390 and 360 px: overflow, console errors, broken images; axe accessibility; viewer, keyboard, swipe, filters, motion, reduced motion; entrance, old links, developer demos, cartoons |
 | Safe areas | PASS | `node studio/render.mjs`: 61 of 61 files saved. Copy in 9:16 stays between y 250 and 1250. Interface text inside redtip-3, pack labels and floor-plan labels are not measured |
 | Production site | PASS | 16 of 16 page checks on the live address, `DEPLOYMENT.md` |
 | Speed, production, cached | PASS | largest paint on the home page 0.4 to 0.5 s on desktop, 2.8 to 3.2 s on emulated 4G with a 4x slower processor (6.2 s before the fixes); layout shift 0.003 or less |
@@ -65,5 +65,5 @@ The first visit after a release is slower while the Cloudflare cache is empty (1
 
 - Two 9:16 files, kiln-2 and redtip-3, leave the lower third empty. The Reels interface covers part of that area, but the frame could be used better.
 - The type is laid out again for each format. Several 1:1 files use the same photograph as the 4:5, framed differently.
-- Real devices and Safari were not tested, only Chromium with emulated screens.
+- Real devices and Safari were not tested, only Chromium with emulated screens. Cloudflare Pages does not serve videos in byte ranges, which Safari expects; the site then loads the whole file instead. That fallback is tested in Chromium only.
 - PNG masters are not in the repository because of their size. `node studio/render.mjs` rebuilds them from the sources.

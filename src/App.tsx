@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import type { CSSProperties, KeyboardEvent, PointerEvent, ReactNode } from 'react';
+import type { CSSProperties, KeyboardEvent, PointerEvent, ReactNode, SyntheticEvent } from 'react';
 import { allAds, campaigns, cartoons, railIds, findAd, campaignFor, workUrl, intro, formatLabel } from './data';
 import type { AdEntry, Campaign } from './data';
 import { Picture, adKey, ratio } from './Picture';
@@ -123,7 +123,7 @@ function MotionAd({ campaign }: { campaign: Campaign }) {
     if (element.paused) element.play().catch(() => undefined); else element.pause();
   }
   return <figure className="motion-ad">
-    <video ref={video} src={'/motion/' + campaign.motion.file + '.mp4'} poster={'/motion/' + campaign.motion.file + '.webp'} width={720} height={1280}
+    <video onError={loadWhole} ref={video} src={'/motion/' + campaign.motion.file + '.mp4'} poster={'/motion/' + campaign.motion.file + '.webp'} width={720} height={1280}
       muted loop playsInline preload="none" aria-label={campaign.brand + ' motion ad: ' + campaign.motion.idea}
       onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} />
     <figcaption><span>{campaign.motion.idea}</span>
@@ -132,12 +132,23 @@ function MotionAd({ campaign }: { campaign: Campaign }) {
   </figure>;
 }
 
+// Safari asks for a video in pieces, and Cloudflare Pages only sends whole files. If the player gives up, fetch the file and hand it over.
+async function loadWhole({ currentTarget: video }: SyntheticEvent<HTMLVideoElement>) {
+  if (video.src.startsWith('blob:')) return;
+  try {
+    const response = await fetch(video.src);
+    if (!response.ok) return;
+    video.src = URL.createObjectURL(await response.blob());
+    await video.play();
+  } catch { /* The controls stay on screen, so the visitor can press play again. */ }
+}
+
 function Cartoons() {
   return <section className="section cartoons">
     <h2>Two AI cartoons</h2>
     <p>Through their eyes: one moment, seen by a person and by an animal. Written for Reels, no dialogue. Turn the sound on.</p>
     <div className="cartoon-row">{cartoons.map(film => <article key={film.file} className="cartoon">
-      <video src={'/cartoons/' + film.file + '.mp4'} poster={'/cartoons/' + film.file + '.webp'} width={720} height={1280} controls playsInline preload="none" aria-label={'Cartoon: ' + film.title + '. ' + film.hook} />
+      <video onError={loadWhole} src={'/cartoons/' + film.file + '.mp4'} poster={'/cartoons/' + film.file + '.webp'} width={720} height={1280} controls playsInline preload="none" aria-label={'Cartoon: ' + film.title + '. ' + film.hook} />
       <div><h3>{film.title}</h3><p className="why">{film.hook}</p>
         <dl><dt>What we see</dt><dd>{film.person}</dd><dt>What {film.file === 'cat' ? 'he' : 'she'} sees</dt><dd>{film.animal}</dd></dl></div>
     </article>)}</div>

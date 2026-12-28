@@ -286,3 +286,14 @@ test('A demo starts even when the visitor scrolls to it straight after load', as
     await expect(demo.getByText(finished, { exact: true }).first()).toBeVisible({ timeout: 15_000 });
   }
 });
+
+test('A video still plays when the browser cannot stream it', async ({ page }) => {
+  // Safari refuses a server without byte ranges. Here the player's own requests fail and only the fallback gets the file.
+  await page.route('**/*.mp4', route => route.request().resourceType() === 'media' ? route.abort() : route.continue());
+  await page.goto('/creator/');
+  for (const video of [page.locator('.motion-row video').first(), page.locator('.cartoon video').first()]) {
+    await video.scrollIntoViewIfNeeded();
+    await video.evaluate(node => { (node as HTMLVideoElement).play().catch(() => undefined); });
+    await expect.poll(() => video.evaluate(node => (node as HTMLVideoElement).src.startsWith('blob:') && (node as HTMLVideoElement).readyState >= 2), { timeout: 20_000 }).toBe(true);
+  }
+});
