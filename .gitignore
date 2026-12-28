@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+.wrangler
+.env*
+studio/images/raw
+*.log
+.tmp
