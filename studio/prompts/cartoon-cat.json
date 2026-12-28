@@ -1,0 +1,86 @@
+[
+ {
+  "id": "cat-ref",
+  "brand": "cartoon-cat",
+  "aspect": "1:1",
+  "reference": null,
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. Character model sheet of one house cat on a flat background. A tuxedo cat, slightly too round: a big pear-shaped body, a very big round head a little wider than tall, small wide-set triangular ears with dusty pink insides, short stubby legs, a thick tail with a round end. Fur is flat dark aubergine-black (#2B2036) with one lighter plum shade (#4A3A5C) as a thin rim shape on one side. White (#F6EFE6) chest bib, four white paws, a white muzzle with one white blaze that runs slightly crooked up between the eyes. Big round pale yellow-green eyes with vertical slit pupils, tiny pink nose, three short whiskers a side. Serious, dutiful expression, like a night guard. Five separate drawings of the exact same cat: sitting facing front; sitting seen from behind; standing in side view facing right; galloping in side view facing right with legs stretched; and one large head facing front. The background is one completely flat pure green #00FF00, no shadows on it, no green anywhere in the subject, wide empty gaps between the separate drawings, every drawing complete and not cropped. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 1:1."
+ },
+ {
+  "id": "cat-room",
+  "brand": "cartoon-cat",
+  "aspect": "9:16",
+  "reference": null,
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. Colours: dim warm lamp light at night, muted browns, dusty terracotta, tobacco and plum shadows; ordinary and a little boring but clearly readable, not black. Background plate for animation, no people and no animals. The empty corner of a small rented bedroom at night, straight on at a low eye level: two plain walls meet in a vertical corner line slightly right of the centre, wooden floorboards, a plain skirting board. Nothing at all stands in the corner; it is bare and a bit gloomy with a soft-shaped darker shadow tone there. On the left, against the left wall, a low wooden chest of drawers with an empty flat top and one small potted plant at its far left. One small blank picture frame with a plain abstract shape hangs on the left wall, a cast-iron radiator is on the right wall. At the far right edge the end of a bed with a rumpled terracotta blanket is just visible. The floor takes the lower 40 percent of the frame and its centre is empty. A warm pool of lamp light falls on the floor from the right. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 9:16."
+ },
+ {
+  "id": "cat-bed",
+  "brand": "cartoon-cat",
+  "aspect": "9:16",
+  "reference": "cat-room",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. Colours: dim warm lamp light at night, muted browns, dusty terracotta, tobacco and plum shadows; ordinary and a little boring but clearly readable, not black. Background plate for animation in exactly the drawing style, ink line weight and palette of the attached picture, another view of the same small flat at night. No animals. Straight-on side view of the bed at low eye level. The bed stands along the back wall and runs from the centre out past the right edge of the frame, headboard at about 38 percent of the width. In it, under the rumpled terracotta blanket, an ordinary tired man of about 35 with messy dark-brown hair, light stubble, a big simple nose, tan skin and a washed-out mustard-yellow T-shirt is asleep on his side facing us, head on a cream pillow, eyes closed as simple curved lines, mouth slightly open. The bed is high on wooden legs with dark space under it. To the left of the headboard, near the left edge, stands a small wooden bedside table with an empty flat top and one drawer. A small lamp with a warm cream shade hangs on the wall above the bed and is on. The mattress is at about 52 percent of the height, the floorboards take the lower 38 percent and are completely empty. The blanket edge hangs over the side. Both his hands are hidden under the blanket. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 9:16."
+ },
+ {
+  "id": "cat-under",
+  "brand": "cartoon-cat",
+  "aspect": "9:16",
+  "reference": "cat-room",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. Colours: dim warm lamp light at night, muted browns, dusty terracotta, tobacco and plum shadows; ordinary and a little boring but clearly readable, not black. Background plate for animation in exactly the drawing style, ink line weight and palette of the attached picture, another view of the same small flat at night. No animals. Very low close view from the floor beside the bed. Across the top 40 percent of the frame: the side of the mattress with a cream sheet and the heavy hanging folds of the rumpled terracotta blanket, the wooden bed rail below it. Under the bed is deep plum darkness between two thick wooden legs. Lower 35 percent: large empty floorboards with a soft pool of lamp light. No people, no hands, no objects on the floor. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 9:16."
+ },
+ {
+  "id": "cat-table",
+  "brand": "cartoon-cat",
+  "aspect": "9:16",
+  "reference": "cat-room",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. Colours: dim warm lamp light at night, muted browns, dusty terracotta, tobacco and plum shadows; ordinary and a little boring but clearly readable, not black. Background plate for animation in exactly the drawing style, ink line weight and palette of the attached picture, another view of the same small flat at night. No animals. Close straight-on view of the top of a small wooden bedside table. The table is wide, its flat top edge runs horizontally across the frame at 62 percent of the height from the left edge to about 80 percent of the width, where it ends with a rounded corner and there is an empty drop beyond it on the right. Below the top one drawer with a round knob. Behind it a plain plum-brown wall with the soft round glow of a lamp. The table top is completely empty. Nothing else. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 9:16."
+ },
+ {
+  "id": "cat-hall",
+  "brand": "cartoon-cat",
+  "aspect": "16:9",
+  "reference": "cat-room",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. Colours: dim warm lamp light at night, muted browns, dusty terracotta, tobacco and plum shadows; ordinary and a little boring but clearly readable, not black. Background plate for animation in exactly the drawing style, ink line weight and palette of the attached picture, another view of the same small flat at night. No animals. Long straight-on side view of the hall and living room of the flat like a side-scrolling stage, seen from cat height, floorboards along the bottom 28 percent, a skirting board, plain wall. From left to right along the wall: a coat rack with two coats, a row of three shoes on the floor against the wall, a tall narrow mirror with a plain dull glass, a closed door, a big low rounded mustard-brown sofa with two cushions, a floor lamp, a house plant. The strip of floor in front of everything is empty. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 16:9."
+ },
+ {
+  "id": "cat-living",
+  "brand": "cartoon-cat",
+  "aspect": "9:16",
+  "reference": "cat-room",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. Colours: dim warm lamp light at night, muted browns, dusty terracotta, tobacco and plum shadows; ordinary and a little boring but clearly readable, not black. Background plate for animation in exactly the drawing style, ink line weight and palette of the attached picture, another view of the same small flat at night. No animals. The living room seen from a high corner looking down at the floor. A large round rug in dusty ochre with one simple ring lies in the middle at 55 percent of the height and is empty, there is plenty of floor around it. A mustard-brown sofa stands at the top left, a small low coffee table is pushed to the top right, one floor lamp is on, one dark window with plain curtains at the top. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 9:16."
+ },
+ {
+  "id": "cat-door",
+  "brand": "cartoon-cat",
+  "aspect": "9:16",
+  "reference": "cat-room",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. Colours: dim warm lamp light at night, muted browns, dusty terracotta, tobacco and plum shadows; ordinary and a little boring but clearly readable, not black. Background plate for animation in exactly the drawing style, ink line weight and palette of the attached picture, another view of the same small flat at night. No animals. Straight-on view from the bedroom floor at cat height towards an open doorway. The tall doorway with a simple wooden frame stands in the centre, it is 55 percent of the frame wide, its top at 14 percent and its foot at 62 percent of the height. Beyond it is only a flat very dark plum hall with nothing in it. Plain wall on both sides, the open door leaf folded back at the left. Bedroom floorboards take the lower 38 percent, completely empty, with a soft pool of lamp light at the bottom. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 9:16."
+ },
+ {
+  "id": "cat-hands",
+  "brand": "cartoon-cat",
+  "aspect": "1:1",
+  "reference": "cat-room",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. Two separate drawings of the bare left arm of a sleeping adult with tan skin (#D79A6B, one flat shadow tone) and the short sleeve edge of a mustard-yellow T-shirt, in exactly the drawing style and ink line weight of the attached picture. Left drawing: the arm hangs straight down, limp, seen from the side, the relaxed hand with five softly curled fingers pointing down. Right drawing: the arm comes down diagonally from the upper right, the relaxed hand flops palm down with a bent wrist, the four fingers together hanging a little lower than the wrist, thumb beside them, as if it is about to rest on top of something round. Correct simple cartoon anatomy, five fingers a hand. The background is one completely flat pure green #00FF00, no shadows on it, no green anywhere in the subject, wide empty gaps between the separate drawings, every drawing complete and not cropped. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 1:1."
+ },
+ {
+  "id": "cat-bed-up",
+  "brand": "cartoon-cat",
+  "aspect": "9:16",
+  "reference": "cat-bed",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. The attached picture again: the same camera, the same room, bed, lamp, table and blanket in exactly the same positions, sizes and colours, night. The only change: the man now sits upright in the bed, slumped, just woken up, facing us, hair sticking up, heavy half-closed eyes looking down to the left at the floor, flat tired mouth, shoulders hanging, arms limp in his lap on top of the blanket, the blanket around his waist. The pillow is behind him. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 9:16."
+ },
+ {
+  "id": "cat-morning",
+  "brand": "cartoon-cat",
+  "aspect": "9:16",
+  "reference": "cat-bed",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. The attached picture again: the same camera, the same room, bed, lamp, table in exactly the same positions and sizes, but now it is a bright calm morning. The bed is empty, the terracotta blanket pushed back, the lamp is off. Soft apricot and pale pink daylight on the wall, a large clean patch of sunlight from a window falls across the floorboards in the lower part. The floor is clean and empty. On the floor leaning against the bedside table stands a small dustpan with a brush and a few pieces of broken glass in it. No people, no animals. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 9:16."
+ },
+ {
+  "id": "cat-man",
+  "brand": "cartoon-cat",
+  "aspect": "1:1",
+  "reference": "cat-bed",
+  "prompt": "Flat 2D cartoon drawing for a short animated film: a thick dark plum-black ink outline of even weight (#1E1026) around every object, simple slightly wonky rounded hand-drawn shapes, flat colour fills with at most one flat darker shadow tone, no gradients, no texture, no 3D, no photorealism. One drawing of the man from the attached picture, exactly the same face, messy hair, stubble and mustard-yellow T-shirt, with dark plum pyjama trousers and bare feet. Morning light. He crouches on one knee in side view facing left, leaning forward, a small tender sleepy smile, eyes looking down to the lower left, both arms stretched forward and down to the left with closed hands, as if he is holding the edge of a cloth and laying it over something small on the floor. He holds nothing. Correct simple anatomy, five fingers a hand. The background is one completely flat pure green #00FF00, no shadows on it, no green anywhere in the subject, wide empty gaps between the separate drawings, every drawing complete and not cropped. Absolutely no text, letters, numbers, logos, watermarks or signatures anywhere. Aspect ratio 1:1."
+ }
+]

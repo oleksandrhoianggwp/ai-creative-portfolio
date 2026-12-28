@@ -15,3 +15,4 @@ public/photo/
 src/images.generated.json
 test-results/
 playwright-report/
+studio/out/cartoons/
