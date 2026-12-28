@@ -29,5 +29,6 @@ Cloudflare dashboard, Workers & Pages, `hoian-creative`, Deployments, choose an 
 | Date | Commit | Deployment | Checked |
 |---|---|---|---|
 | 2026-12-28 | `59013fb9d3bd9e6c8793d3b45e8d0f32fb4609e9` | https://47325239.hoian-creative.pages.dev | https://hoian-creative.pages.dev/ serves the same HTML as the build. 8 pages at 1440 and 390 px: 16 of 16 without console errors, failed requests, broken images or overflow. Unknown address returns 404. Viewer opens and closes, all six clips play. All external links return 200. |
+| 2026-12-28 | `7b8a54609fddc6250b7677e9231e1e0a5da4ae48` | https://0b3dfc94.hoian-creative.pages.dev | Second release. 9 pages at 1440 and 390 px: 18 of 18 without console errors, failed requests, broken images or overflow. Both cartoons play, `/engineering/` redirects to `/developer/`, old `#ad=` links open the ad, all external links return 200. |
 
 Later commits that only touch documents do not change the site. Screenshots of the live pages: `docs/screenshots`.
