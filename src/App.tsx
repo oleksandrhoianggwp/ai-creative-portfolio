@@ -141,7 +141,7 @@ function Cartoons() {
       <div><h3>{film.title}</h3><p className="why">{film.hook}</p>
         <dl><dt>What we see</dt><dd>{film.person}</dd><dt>What {film.file === 'cat' ? 'he' : 'she'} sees</dt><dd>{film.animal}</dd></dl></div>
     </article>)}</div>
-    <p className="cartoon-note">Backgrounds and characters are generated images. The movement, the camera and the sound are written in code, frame by frame, without a video model.</p>
+    <p className="cartoon-note">The rooms, the park and the squirrel are generated images; the cat is drawn in code. Movement, camera and sound are code too, frame by frame, without a video model.</p>
   </section>;
 }
 

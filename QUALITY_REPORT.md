@@ -47,13 +47,19 @@ AD art direction, Co composition, Ty typography, Re realism, Or originality, BC 
 
 | Check | Result | Evidence |
 |---|---|---|
-| TypeScript and production build | PASS | `npm run build`, 9 pages prerendered |
-| Playwright, 51 tests | PASS | every page at 1920, 1440, 768, 390 and 360 px: overflow, console errors, broken images; axe accessibility; viewer, keyboard, swipe, filters, motion, reduced motion |
-| Safe areas | PASS | `node studio/render.mjs`: 48 of 48 files saved. Copy in 9:16 stays between y 250 and 1250. Interface text inside redtip-3, pack labels and floor-plan labels are not measured |
+| TypeScript and production build | PASS | `npm run build`, 10 pages prerendered |
+| Playwright, 61 tests | PASS | every page at 1920, 1440, 768, 390 and 360 px: overflow, console errors, broken images; axe accessibility; viewer, keyboard, swipe, filters, motion, reduced motion; entrance, old links, developer demos, cartoons |
+| Safe areas | PASS | `node studio/render.mjs`: 61 of 61 files saved. Copy in 9:16 stays between y 250 and 1250. Interface text inside redtip-3, pack labels and floor-plan labels are not measured |
 | Production site | PASS | 16 of 16 page checks on the live address, `DEPLOYMENT.md` |
 | Speed, production, cached | PASS | largest paint on the home page 0.4 to 0.5 s on desktop, 2.8 to 3.2 s on emulated 4G with a 4x slower processor (6.2 s before the fixes); layout shift 0.003 or less |
 
 The first visit after a release is slower while the Cloudflare cache is empty (1.6 to 3.3 s measured on desktop).
+
+## Second release
+
+- The 12 landscape layouts, the new square and both cartoons were reviewed by Claude only. The separate reviewer has not scored them.
+- Cartoon sound was measured (-16 LUFS, no clipping), not listened to.
+- Bugs found by the new tests and fixed: slider labels pointed at the number instead of the slider, a demo could fail to start after a fast scroll, the safe-area box was measured before its font loaded.
 
 ## Known limits
 

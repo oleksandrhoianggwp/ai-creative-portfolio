@@ -14,6 +14,6 @@
 | T-50 | Entrance with a choice of Creator or Developer | Claude | one click to either room, old links still work | `src/Gate.tsx` | PASS | entrance test, screenshots |
 | T-51 | Developer page with working demos | Claude | real rules, sample data labelled, no motion when the visitor asks for none | `src/Developer.tsx`, `src/logic.ts` | PASS | demo tests |
 | T-52 | Landscape 1200x628 for Google | Claude, photographs by Codex | 12 ads, copy inside the margins | `studio/ads` | PASS | 12 files rendered and viewed; not scored by the separate reviewer |
-| T-53 | Two cartoons, 30 to 60 s | two subagents, directed and accepted by Claude | story reads without words, sound, loop | `public/cartoons` | IN_PROGRESS | |
+| T-53 | Two cartoons, 30 to 60 s | two subagents, directed and accepted by Claude | story reads without words, sound, loop | `public/cartoons` | PASS | both viewed as contact sheets and single frames; sound checked by level only, not by ear |
 | T-40 | GitHub and Cloudflare Pages | Claude | live URL checked | https://hoian-creative.pages.dev/ | PASS | `DEPLOYMENT.md` log |
 | T-41 | Automatic deployment from GitHub | owner approval needed | push to main releases the site | none | BLOCKED | reason in `DEPLOYMENT.md` |
