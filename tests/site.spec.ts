@@ -159,3 +159,24 @@ test('Touch swipe changes the viewed ad', async ({ browser }) => {
   await context.close();
 });
 
+
+test('Motion ads play in view, stop on request and stay still with reduced motion', async ({ page, browser }) => {
+  await page.goto('/');
+  const row = page.locator('.motion-row');
+  const first = row.locator('video').first();
+  expect(await first.evaluate(node => (node as HTMLVideoElement).paused)).toBe(true);
+  await row.scrollIntoViewIfNeeded();
+  await first.evaluate(node => node.scrollIntoView({ block: 'center' }));
+  await expect.poll(() => first.evaluate(node => (node as HTMLVideoElement).currentTime), { timeout: 15_000 }).toBeGreaterThan(0.2);
+  for (const video of await row.locator('video').all()) expect(await video.evaluate(node => (node as HTMLVideoElement).error)).toBeNull();
+  await page.getByRole('button', { name: 'Pause Truce motion ad' }).click();
+  expect(await first.evaluate(node => (node as HTMLVideoElement).paused)).toBe(true);
+  await expect(page.getByRole('button', { name: 'Play Truce motion ad' })).toBeVisible();
+
+  const calm = await browser.newPage({ reducedMotion: 'reduce', baseURL: 'http://127.0.0.1:4174' });
+  await calm.goto('/');
+  await calm.locator('.motion-row').evaluate(node => node.scrollIntoView({ block: 'center' }));
+  await calm.waitForTimeout(800);
+  expect(await calm.locator('.motion-row video').evaluateAll(all => all.every(node => (node as HTMLVideoElement).paused))).toBe(true);
+  await calm.close();
+});

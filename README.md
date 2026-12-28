@@ -1,6 +1,6 @@
 # ai-creative-portfolio
 
-Portfolio of Oleksandr Hoian, AI creative and AI engineer. Six invented brands, 24 ads in 47 layouts, six short motion ads, and the small studio that renders them.
+Portfolio of Oleksandr Hoian, AI creative and AI engineer. Six invented brands, 24 ads in 48 layouts, six short motion ads, and the small studio that renders them.
 
 Live: https://hoian-creative.pages.dev/
 
@@ -22,6 +22,7 @@ All campaigns are spec work. The brands, products, prices and offers are fiction
 
 ```
 npm ci
+npm run images   # responsive sizes, needed once before dev or build
 npm run dev
 npm run build
 npm test
@@ -41,7 +42,7 @@ node motion.mjs            # motion ads, needs ffmpeg
 
 ## Who did what
 
-Oleksandr set the brief and the bar. Claude directed: concepts, copy, layouts, motion, review. Codex shot the images with its built-in GPT image generation and engineered the website. The review log is in `QUALITY_REPORT.md`.
+Oleksandr set the brief and the bar. Claude directed: concepts, copy, layouts, motion, review. Codex shot the images with its built-in GPT image generation and engineered the website. The images are generated, so no stock and no paid API. The review log is in `QUALITY_REPORT.md`.
 
 ## Rights
 

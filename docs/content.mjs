@@ -44,7 +44,7 @@ const campaigns = [
    ads: [
     ad('kiln-1', '4x5', ['9x16'], 'Hero', 'They fired bricks here. You’d just be making dinner.', 'Every window is dark but one. That window is the ad.', 'Dusk exterior against interior for first touch.'),
     ad('kiln-2', '4x5', ['9x16'], 'Lead generation', 'Where would the sofa go?', 'A floor plan turns a viewer into a planner. It is drawn to scale, and the form gives them the other 41.', 'Plan-first against photo-first, judged on lead quality.'),
-    ad('kiln-3', '4x5', [], 'Benefit', 'The sun gets to the table around four.', 'Orientation is a spec nobody reads. The cat has already found the best spot in the flat.', 'Time-specific line against “South-west facing”.'),
+    ad('kiln-3', '4x5', ['9x16'], 'Benefit', 'The sun gets to the table around four.', 'Orientation is a spec nobody reads. The cat has already found the best spot in the flat.', 'Time-specific line against “South-west facing”.'),
     ad('kiln-4', '4x5', ['9x16', '1x1'], 'Problem and solution', 'Stop viewing flats on your lunch break.', 'The buyer’s real enemy is the calendar. The sandwich says it faster than a stopwatch.', 'Video tour against evening viewing slot.') ] },
  { slug: 'redtip', brand: 'redtip', sector: 'B2B AI software', ground: '#BFD2E0', ink: '#14202B', accent: '#E0261B', font: 'Schibsted Grotesk Variable',
    line: 'AI that flags the one invoice that doesn’t match.',

@@ -34,7 +34,7 @@ function Footer({ engineering }: { engineering: boolean }) {
         <a href="https://t.me/Sa5haHoian" target="_blank" rel="noopener">Telegram</a>
         <a href="https://github.com/oleksandrhoianggwp" target="_blank" rel="noopener">GitHub</a>
       </div>
-      <p>Spec work. All six brands, products and offers are fictional.</p>
+      {!engineering && <p>Spec work. All six brands, products and offers are fictional.</p>}
     </div>
   </footer>;
 }
@@ -44,9 +44,9 @@ function AdButton({ entry, open, format = entry.ad.main, sizes, eager, caption, 
   caption?: boolean; className?: string; style?: CSSProperties;
 }) {
   return <button type="button" className={'ad-button ' + className} style={style}
-    onClick={() => open(entry, format)} aria-label={openLabel(entry) + ' (' + formatLabel(format) + ')'}>
+    onClick={() => open(entry, format)} aria-label={(caption ? entry.campaign.brand + ' ' + entry.ad.angle + '. ' : '') + openLabel(entry) + ' (' + formatLabel(format) + ')'}>
     <Picture name={adKey(entry, format)} alt={adAlt(entry)} sizes={sizes} eager={eager} />
-    {caption && <span className="ad-caption"><span>{entry.campaign.brand}</span><span>{entry.ad.angle}</span></span>}
+    {caption && <span className="ad-caption"><span>{entry.campaign.brand}</span>{' '}<span>{entry.ad.angle}</span></span>}
   </button>;
 }
 
