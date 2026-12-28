@@ -10,6 +10,8 @@ h1,.logo,.pack b,.cap{font-family:Caprasimo;font-weight:400;letter-spacing:-.02e
 .call{position:absolute;color:#F9CF3A;font-size:33px;line-height:1.22;font-weight:500}.call b{display:block;font:400 52px/1 Caprasimo;margin-bottom:10px}
 svg.ink{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#F9CF3A;stroke-width:4;stroke-linecap:round}
 `;
+// Outline of the lid in the photograph, in percent.
+const LID = '76.20% 40.09%,75.97% 39.74%,75.28% 39.40%,74.14% 39.07%,72.57% 38.75%,70.60% 38.46%,68.26% 38.19%,65.59% 37.96%,62.64% 37.77%,59.46% 37.61%,56.10% 37.50%,52.62% 37.43%,49.07% 37.41%,45.53% 37.43%,42.05% 37.50%,38.69% 37.61%,35.51% 37.77%,32.56% 37.96%,29.89% 38.19%,27.55% 38.46%,25.58% 38.75%,24.01% 39.07%,22.87% 39.40%,22.18% 39.74%,21.94% 40.09%';
 export const ads = {
   'truce-1': {
     formats: ['4x5', '9x16'],
@@ -31,7 +33,7 @@ export const ads = {
       <div class="call" data-copy style="left:56px;top:380px"><b>Oat</b></div><div class="call" data-copy style="left:900px;top:680px"><b>Shea</b></div>
       <div class="call" data-copy style="left:56px;top:876px"><b>Ceramides</b></div><div class="call" data-copy style="left:760px;top:876px"><b>Squalane</b></div>
       <div class="abs" data-copy style="left:56px;bottom:44px">${logo('#F9CF3A', 58)}</div>
-      <p class="abs" data-copy style="right:56px;bottom:48px;color:#F9CF3A;font-size:35px;font-weight:600">The Barrier Balm, $38</p>` : `<img class="bg" src="${img('truce-2')}">
+      <p class="abs" data-copy style="right:56px;bottom:40px;color:#F9CF3A;font-size:33px;font-weight:600;line-height:1.2;text-align:right">For skin that has been overdone.<br>The Barrier Balm, $38</p>` : `<img class="bg" src="${img('truce-2')}">
       <h1 class="abs" data-copy style="left:60px;top:60px;font-size:92px;white-space:nowrap;color:#F9CF3A">Four things in it.<br>There is no fifth.</h1>
       <svg class="ink" viewBox="0 0 1080 1350"><path d="M112 596C130 660 250 690 392 676"/><path d="M930 806C860 800 770 770 690 735"/><path d="M236 1040C250 960 330 890 440 850"/><path d="M790 1050C770 980 700 900 600 800"/></svg>
       <div class="call" data-copy style="left:60px;top:532px"><b>Oat</b></div>
@@ -39,22 +41,18 @@ export const ads = {
       <div class="call" data-copy style="left:60px;top:1058px;width:420px"><b>Ceramides</b></div>
       <div class="call" data-copy style="left:640px;top:1066px;width:400px"><b>Squalane</b></div>
       <div class="abs" data-copy style="left:60px;bottom:46px">${logo('#F9CF3A', 60)}</div>
-      <p class="abs" data-copy style="right:60px;bottom:52px;color:#F9CF3A;font-size:33px;font-weight:600">The Barrier Balm, 50 ml, $38</p>`,
+      <p class="abs" data-copy style="right:60px;bottom:44px;color:#F9CF3A;font-size:35px;font-weight:600;line-height:1.2;text-align:right">For skin that has been overdone.<br>The Barrier Balm, $38</p>`,
   },
   'truce-3': {
     formats: ['4x5', '1x1'],
-    html: (f, img) => f === '1x1' ? `<style>.p{position:absolute;top:0;width:540px;height:1080px;overflow:hidden}.p img{position:absolute;-webkit-mask:linear-gradient(transparent,#000 18%)}</style>
-      <div class="p" style="left:0;background:#828282"><img src="${img('truce-3a')}" style="width:560px;left:-10px;top:520px">
-        <h1 class="abs" data-copy style="left:44px;top:52px;font-size:118px;color:#fff">Nine steps.</h1></div>
-      <div class="p" style="left:540px;background:#6B0219"><img src="${img('truce-3b')}" style="width:780px;left:-108px;top:304px">
-        ${pack(272, 838, 76)}<h1 class="abs" data-copy style="left:44px;top:52px;font-size:118px;color:#F9CF3A">One.</h1>
-        <p class="abs" data-copy style="left:48px;top:186px;width:420px;font-size:36px;font-weight:600;line-height:1.2;color:#F9CF3A">The Barrier Balm. Morning, night, done.</p></div>` : `<style>.p{position:absolute;left:0;width:1080px;overflow:hidden}.p img{position:absolute;width:1080px}</style>
-      <div class="p" style="top:0;height:675px"><img src="${img('truce-3a')}" style="top:-240px">
-        <h1 class="abs" data-copy style="left:60px;top:44px;font-size:150px;color:#fff">Nine steps.</h1></div>
-      <div class="p" style="top:675px;height:675px"><img src="${img('truce-3b')}" style="top:-300px;left:206px"><img src="${img('truce-3b')}" style="top:-300px;left:-873px;transform:scaleX(-1)">
-        ${pack(731, 446, 104)}
-        <h1 class="abs" data-copy style="left:60px;top:44px;font-size:150px;color:#F9CF3A">One.</h1>
-        <p class="abs" data-copy style="left:64px;bottom:52px;width:300px;font-size:36px;font-weight:600;line-height:1.2;color:#F9CF3A">The Barrier Balm. Morning, night, done.</p></div>`,
+    // The jar stands in front of the split: the lid strip above the line is the same photograph, clipped to the lid.
+    html: (f, img) => { const q = f === '1x1', cut = q ? 640 : 880, k = q ? .8 : 1, H = q ? 1080 : 1350, x = q ? 330 : 215, y = q ? 239 : 375, low = (cut - y + 2) / k / 10.8; return `<style>.p{position:absolute;left:0;width:1080px;overflow:hidden}.p img{position:absolute}</style>
+      <div class="p" style="top:0;height:${cut}px;background:#828282"><img src="${img('truce-3a')}" style="width:${q ? 1080 : 1240}px;left:${q ? 0 : -80}px;top:${q ? -258 : -196}px"><h1 class="abs" data-copy style="left:60px;top:${q ? 36 : 48}px;font-size:${q ? 132 : 164}px;color:#fff">Nine steps.</h1></div>
+      <div class="p" style="top:${cut}px;height:${H - cut}px;background:#6B0219"><img src="${img('truce-3b')}" style="width:${1080 * k}px;top:${y - cut}px;left:${x}px;-webkit-mask:linear-gradient(90deg,transparent,#000 12%)">
+        <h1 class="abs" data-copy style="left:60px;top:${q ? 36 : 44}px;font-size:${q ? 132 : 150}px;color:#F9CF3A">One.</h1>
+        <p class="abs" data-copy style="left:64px;bottom:${q ? 46 : 52}px;width:300px;font-size:${q ? 34 : 37}px;font-weight:600;line-height:1.2;color:#F9CF3A">The Barrier Balm. Morning, night, done.</p></div>
+      <img class="abs" src="${img('truce-3b')}" style="width:${1080 * k}px;top:${y}px;left:${x}px;clip-path:polygon(${LID},21.57% 43%,21.57% ${low}%,76.48% ${low}%,76.48% 43%)">
+      ${pack(x + 525 * k, y + 746 * k, 104 * k)}`; },
   },
   'truce-4': {
     formats: ['4x5', '9x16'],

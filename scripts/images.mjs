@@ -29,7 +29,7 @@ async function generate(source, folder, id, widths) {
   for (const width of widths) {
     const target = path.join('public', folder, id + '-' + width + '.webp');
     const fresh = await Promise.all([fs.stat(target), fs.stat(source)]).then(([a, b]) => a.mtimeMs > b.mtimeMs, () => false);
-    if (!fresh) await sharp(source).resize({ width }).webp({ quality: 88 }).toFile(target);
+    if (!fresh) await sharp(source).resize({ width }).webp({ quality: 82 }).toFile(target);
     variants.push({ width, height: Math.round(metadata.height * width / metadata.width), url: '/' + folder + '/' + path.basename(target) });
   }
   manifest[folder + '/' + id] = variants;
@@ -38,7 +38,7 @@ async function generate(source, folder, id, widths) {
 await fs.mkdir('public/ads', { recursive: true });
 await fs.mkdir('public/photo', { recursive: true });
 const jobs = [
-  ...expectedAds.map(name => [path.join('studio/out/webp', name), 'ads', path.basename(name, '.webp'), [480, 800, 1080]]),
+  ...expectedAds.map(name => [path.join('studio/out/webp', name), 'ads', path.basename(name, '.webp'), [400, 600, 800, 1080]]),
   ...[...new Set([...expectedPhotos, 'truce-1', 'cut-tenpast-4'])].map(id => [path.join('studio/images/web', id + '.webp'), 'photo', id, [640, 1080]]),
   ['public/me.jpg', 'photo', 'me', [320, 640]],
 ];

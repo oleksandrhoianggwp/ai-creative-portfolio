@@ -8,7 +8,7 @@ export const projects = content.engineering;
 export const allAds: AdEntry[] = campaigns.flatMap(campaign => campaign.ads.map(ad => ({ campaign, ad })));
 export const siteUrl = 'https://hoian-creative.pages.dev';
 export const workUrl = (campaign: Campaign) => '/work/' + campaign.slug + '/';
-export const intro = '24 ads and six motion ads for six invented brands, built the way a performance team would test them: one angle each. The photography is generated. Strategy, copy and layout are directed.';
+export const intro = '24 ads and six motion ads for six invented brands. Each ad takes one angle, the way a performance team would test it. The photographs are generated. Type, prices and buttons are set in code, so they stay editable.';
 export const engineeringIntro = 'Voice AI, retrieval, lead research and automation. The habits carry over: check the output, keep a person in charge, make it repeatable.';
 export const routes = ['/', ...campaigns.map(workUrl), '/engineering/', '/404.html'];
 export const railIds = ['redtip-1', 'truce-4', 'hale-2', 'mizzle-1', 'kiln-4', 'tenpast-1', 'truce-1', 'hale-1', 'redtip-4', 'kiln-1'];

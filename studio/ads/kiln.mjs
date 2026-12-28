@@ -22,9 +22,9 @@ export const ads = {
     formats: ['4x5', '9x16'],
     html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('kiln-1-tall')}">
       <div class="abs" data-copy style="left:58px;top:256px">${logo('#F3EAD8', 64)}</div>
-      <h1 class="abs" data-copy style="left:56px;top:352px;font-size:90px;white-space:nowrap">They fired bricks<br>here. You’d just be<br>making dinner.</h1>
-      <p class="abs s" data-copy style="left:60px;top:646px;font-size:40px;white-space:nowrap">42 homes in a former brickworks in Ghent.</p>
-      <div class="abs" data-copy style="right:65px;top:1426px;font-size:38px"><span class="btn">See the homes</span></div>` : `<img class="bg" src="${img('kiln-1')}">
+      <h1 class="abs" data-copy style="left:56px;top:336px;font-size:90px;white-space:nowrap">They fired bricks<br>here. You’d just be<br>making dinner.</h1>
+      <p class="abs s" data-copy style="left:60px;top:624px;font-size:40px;white-space:nowrap">42 homes in a former brickworks in Ghent.</p>
+      <div class="abs" data-copy style="left:58px;top:694px;font-size:34px"><span class="btn">See the homes</span></div>` : `<img class="bg" src="${img('kiln-1')}">
       <h1 class="abs" data-copy style="left:56px;top:54px;font-size:91px;white-space:nowrap">They fired bricks<br>here. You’d just be<br>making dinner.</h1>
       <div class="abs" data-copy style="left:58px;bottom:60px">${logo('#F3EAD8', 64)}</div>
       <p class="abs s" data-copy style="left:60px;top:346px;font-size:36px">42 homes in a former brickworks in Ghent.</p>
@@ -32,7 +32,7 @@ export const ads = {
   },
   'kiln-2': {
     formats: ['4x5', '9x16'],
-    html: f => `${f === '9x16' ? `<style>.f9x16 h1{top:340px!important}.f9x16 svg{top:640px!important;left:54px!important;width:972px!important;height:640px!important}.f9x16 .end{top:1310px;bottom:auto!important;width:900px!important;font-size:44px!important}.f9x16 .cta{top:1440px;bottom:auto!important;left:58px;right:auto!important}</style><div class="abs" data-copy style="left:58px;top:256px">${logo('#F3EAD8', 64)}</div>` : ''}<h1 class="abs" data-copy style="left:56px;top:58px;font-size:140px;white-space:nowrap">Where would<br>the sofa go?</h1>
+    html: f => `${f === '9x16' ? `<style>.f9x16 h1{top:318px!important;font-size:132px!important}.f9x16 svg{top:600px!important;left:28px!important;width:850px!important;height:556px!important}.f9x16 .end{top:1156px;bottom:auto!important;font-size:35px!important}.f9x16 .cta{top:1164px;bottom:auto!important;right:65px!important;font-size:34px!important}</style><div class="abs" data-copy style="left:58px;top:256px">${logo('#F3EAD8', 64)}</div>` : ''}<h1 class="abs" data-copy style="left:56px;top:58px;font-size:140px;white-space:nowrap">Where would<br>the sofa go?</h1>
       <svg class="abs" style="left:0;top:384px" width="1080" height="700" viewBox="-40 -30 1140 760">${plan('#F3EAD8', { bg: '#0E4637', html: `${sofaAt(780, 635, 180, '#D9552F', '#F3EAD8')}${sofaAt(535, 560, -90, 'none', '#F3EAD8')}${sofaAt(990, 330, 90, 'none', '#F3EAD8')}<g font-family="Young Serif" font-size="38" fill="#F3EAD8"><text x="898" y="650">Here?</text><text x="600" y="545">Here?</text><text x="868" y="208">Or here?</text></g>` })}</svg>
       <p class="abs s end" data-copy style="left:58px;bottom:54px;width:560px;font-size:37px">Home 17, 74 m², two bedrooms.<br>Get all 42 floor plans by email.</p>
       <div class="abs cta" data-copy style="right:56px;bottom:58px;font-size:36px"><span class="btn">Send me the plans</span></div>`,
@@ -42,7 +42,7 @@ export const ads = {
     html: (f, img) => { const v = f === '9x16'; return `<img class="bg" src="${img(v ? 'kiln-3-tall' : 'kiln-3')}">
       <h1 class="abs" data-copy style="left:0;right:0;top:${v ? 356 : 74}px;font-size:${v ? 118 : 116}px;text-align:center;white-space:nowrap">The sun gets<br>to the table<br>around four.</h1>
       <div class="abs" data-copy style="${v ? 'left:0;right:0;text-align:center;top:256px' : 'left:56px;bottom:50px'}">${logo('#F3EAD8', v ? 62 : 64)}</div>
-      ${v ? '<div class="abs" data-copy style="left:0;right:0;top:1420px;text-align:center;font-size:38px"><span class="btn">See the south-west homes</span></div>' : '<div class="abs" data-copy style="right:56px;bottom:46px;font-size:35px"><span class="btn">See the south-west homes</span></div>'}`; },
+      ${v ? '<div class="abs" data-copy style="left:0;right:0;top:744px;text-align:center;font-size:38px"><span class="btn">See the south-west homes</span></div>' : '<div class="abs" data-copy style="right:56px;bottom:46px;font-size:35px"><span class="btn">See the south-west homes</span></div>'}`; },
   },
   'kiln-4': {
     formats: ['4x5', '9x16', '1x1'],
@@ -50,8 +50,8 @@ export const ads = {
       <svg class="abs" style="left:${x}px;top:${y}px;mix-blend-mode:multiply;opacity:.72;transform:rotate(${r}deg)" width="${w}" height="${w * .702}" viewBox="-40 -30 1140 760">${plan('#3b4a44', { bg: '#fff', html: '' }, false)}</svg>
       <img class="bg" src="${img(id + '-over')}" style="${at}">
       ${v ? `<div class="abs" data-copy style="left:58px;top:250px">${logo('#F3EAD8', 60)}</div>` : ''}
-      <h1 class="abs" data-copy style="left:56px;top:${v ? 330 : q ? 40 : 62}px;font-size:${v ? 112 : q ? 104 : 128}px;white-space:nowrap">Stop viewing<br>flats on your<br>lunch break.</h1>
-      <div class="abs" data-copy style="${v ? 'left:58px;top:1424px;font-size:40px' : q ? 'left:56px;top:372px;font-size:33px' : 'left:56px;top:486px;font-size:35px'}"><span class="btn">Book a 20-minute video tour</span></div>
-      ${v ? '' : `<div class="abs" data-copy style="right:56px;${q ? 'top:58px' : 'bottom:44px'}">${logo('#F3EAD8', q ? 48 : 62)}</div>`}`; },
+      <h1 class="abs" data-copy style="left:56px;top:${v ? 326 : q ? 40 : 62}px;font-size:${v ? 106 : q ? 104 : 128}px;white-space:nowrap">Stop viewing<br>flats on your<br>lunch break.</h1>
+      <div class="abs" data-copy style="${v ? 'left:58px;top:662px;font-size:36px' : q ? 'left:56px;top:372px;font-size:33px' : 'left:56px;top:486px;font-size:35px'}"><span class="btn">Book a 20-minute video tour</span></div>
+      ${v ? '' : `<div class="abs" data-copy style="right:56px;${q ? 'top:52px' : 'bottom:44px'}">${logo('#F3EAD8', q ? 52 : 62)}</div>`}`; },
   },
 };

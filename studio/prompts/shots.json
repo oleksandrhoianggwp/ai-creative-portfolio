@@ -80,8 +80,8 @@
   "id": "mizzle-2",
   "brand": "mizzle",
   "aspect": "4:5",
-  "reference": "mizzle-1",
-  "prompt": "Close-up of the sleeve cuff and forearm of the attached signal pink-red (#FF2E4D) rain shell held out flat in heavy rain. The fabric is the same smooth, dense, matte technical cloth as the jacket: no visible grid, no ripstop, no exposed stitching. Dozens of round water beads stand on it and roll off the edge of the cuff, a few caught in mid-air. A dry bare hand comes out of the cuff at the right edge, relaxed, natural skin. Dark wet grey concrete far out of focus behind. The sleeve crosses the upper half of the frame diagonally; the lower 45 percent is dark blurred grey. Hard side light. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
+  "reference": "mizzle-2",
+  "prompt": "Edit the attached photograph: keep the same sleeve, hand position, fabric, beads, rain, light, crop and dark background exactly. Change only this: the bare hand is wet. Rain has reached it, so water runs over the knuckles, beads and thin rivulets sit on the skin, and drops hang from the fingertips. Skin keeps its natural colour and texture. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "mizzle-3a",
@@ -193,7 +193,7 @@
   "brand": "hale",
   "aspect": "4:5",
   "reference": null,
-  "prompt": "Candid flash photograph in a small neighbourhood gym with a cobalt-blue painted wall: four friends aged 55 to 72 of different ethnicities and body types in ordinary T-shirts sit and lean on a bench between sets, one wiping tears from laughing, one holding a kettlebell, chalk dust on the rubber floor. Real, unposed, imperfect. Group in the lower 62 percent, blue wall empty above. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; every pack and paper surface is blank or illegibly out of focus."
+  "prompt": "Humorous still life in a studio: three cast-iron kettlebells of three different sizes, gift-wrapped as presents by somebody who clearly struggled. Each is completely covered in plain lemon-yellow (#FDDF3C) wrapping paper with creases, small tears and visible clear tape, and each has a cobalt-blue (#1A2FC4) satin ribbon tied in a bow on its handle. The kettlebell silhouette, round body and thick loop handle, is unmistakable through the paper. They stand in a loose row, smallest at the left, largest at the right, on a seamless chalk-pink (#F9C1C5) background and floor of the same colour. Hard studio flash from the upper left, crisp shadows to the right. The objects fill the lower 52 percent of the frame, nearly the full width; the upper 45 percent is empty pink. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "truce-1-tall",
@@ -277,7 +277,7 @@
   "brand": "hale",
   "aspect": "9:16",
   "reference": "hale-4",
-  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light direction and lens character. The same four friends sit between 38 and 74 percent of the height, empty cobalt-blue wall above, rubber gym floor below. Real commercial photograph with correct anatomy and believable physics, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs and paper stay blank. Aspect ratio 9:16."
+  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light and lens character. The three wrapped kettlebells stand between 50 and 74 percent of the height, nearly the full width; empty chalk pink above, pink floor below. Aspect ratio 9:16. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "truce-1-clean",

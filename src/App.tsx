@@ -132,7 +132,7 @@ function MotionAd({ campaign }: { campaign: Campaign }) {
 function Motion() {
   return <section className="section motion">
     <h2>Six in motion</h2>
-    <p>One idea per clip, 6 to 8 seconds, 9:16. Built in code from the same layers as the stills, so the headline, price and button stay editable. No video model, no sound.</p>
+    <p>One idea per clip, 6 to 8 seconds, 9:16. Animated in code from the same photographs and type as the stills. No video model, no sound.</p>
     <div className="motion-row" role="region" aria-label="Motion ads" tabIndex={0}>{campaigns.map(campaign => <MotionAd key={campaign.slug} campaign={campaign} />)}</div>
   </section>;
 }
@@ -169,7 +169,7 @@ function AllAds({ open }: { open: OpenAd }) {
   const [filter, setFilter] = useState<Filter>('All');
   const entries = allAds.filter(entry => filter === 'All' || groups[filter].includes(entry.ad.angle));
   const rows: AdEntry[][] = [];
-  for (let index = 0; index < entries.length; index += 4) rows.push(entries.slice(index, index + 4));
+  for (let index = 0; index < entries.length; index += 8) rows.push(entries.slice(index, index + 8));
   return <section className="section all-ads">
     <h2>All 24, by angle</h2>
     <div className="filter-bar" role="group" aria-label="Filter ads by angle">
@@ -179,7 +179,7 @@ function AllAds({ open }: { open: OpenAd }) {
     <div className="wall" data-testid="ad-wall">
       {rows.map((row, index) => <div className="wall-row" key={index}>
         {row.map(entry => <AdButton key={entry.ad.id} entry={entry} open={open} caption
-          sizes="(max-width: 600px) 46vw, 24vw" style={{ flex: ratio(adKey(entry)) + ' 1 0' }} />)}
+          sizes="(max-width: 600px) 30vw, 13vw" style={{ flex: ratio(adKey(entry)) + ' 1 0' }} />)}
       </div>)}
     </div>
   </section>;
@@ -199,15 +199,15 @@ function Process({ open }: { open: OpenAd }) {
       <figure><AdButton entry={entry} open={open} format="9x16" sizes="(max-width: 600px) 46vw, 23vw" /><figcaption>The re-shot 9:16.</figcaption></figure>
     </div>
     <div className="two-col prose">
-      <p>The type, prices, buttons and pack labels are real vector layers in HTML. A script renders every ad to PNG in each format and stops if any copy leaves the safe area. Changing a headline across formats takes one edit.</p>
-      <p>AI agents do the production: Claude directs, writes and lays out, Codex shoots with GPT image generation and builds. I set the brief and the bar.</p>
+      <p>Type, prices, buttons and pack labels are live HTML layers over the photograph. One script renders every format to PNG. It will not save a file if copy leaves the safe area, and in 9:16 that includes the part Reels covers with its own buttons.</p>
+      <p>I wrote the brief, set the quality bar, ruled out the looks I did not want and asked for outside review. Claude turned that into concepts, copy and layouts. Codex shot the images with GPT image generation and built this site.</p>
     </div>
     <div className="cut">
-      <figure><Picture name="photo/cut-tenpast-4" alt="Rejected Tenpast ad: a baker with closed eyes in golden light" sizes="(max-width: 600px) 46vw, 23vw" /><figcaption>Cut in review.</figcaption></figure>
+      <figure><Picture name="photo/cut-tenpast-4" alt="Rejected Tenpast ad: a man with closed eyes in golden light" sizes="(max-width: 600px) 46vw, 23vw" /><figcaption>Cut in review.</figcaption></figure>
       <figure><AdButton entry={findAd('tenpast-4')!} open={open} sizes="(max-width: 600px) 46vw, 23vw" /><figcaption>What replaced it.</figcaption></figure>
       <div><h3>Same headline, second try</h3>
-        <p>A separate reviewer agent, one that had not made any of the work, scored the first round. The baker had closed eyes, golden light and flour on his shirt. It looked like every AI coffee ad, so it went, along with two others.</p>
-        <p>The replacement keeps the line and drops the actor. One tin waits for the first bus.</p></div>
+        <p>A separate reviewer agent, one that had not made any of the work, scored every ad. This one had a man with closed eyes in golden light and looked like most AI coffee ads. It went, and so did three other concepts.</p>
+        <p>The replacement keeps the line and drops the actor. One tin waits for the first bus instead.</p></div>
     </div>
   </section>;
 }
@@ -218,11 +218,18 @@ function About() {
       <h2>About</h2>
       <div className="about-intro">
         <Picture name="photo/me" alt="Oleksandr Hoian" sizes="128px" />
-        <p>I came to creative from AI engineering. For almost a year I built voice AI and document assistants full time at NooLogic, and since June 2026 I work freelance. What I bring to an ad team is production: briefs that turn into images, images that turn into tested variations, and tooling that keeps them consistent. Everything on this page is spec work. The brands are invented, so there are no results to quote.</p>
+        <p>I came to creative from AI engineering. For almost a year I built voice AI and document assistants full time at NooLogic, and since June 2026 I work freelance. What I bring to an ad team is production: briefs that turn into images, images that turn into variations ready to test, and tooling that keeps them consistent. Everything on this page is spec work. The brands are invented, so there are no results to quote.</p>
       </div>
       <ul className="facts"><li>Based in Ivano-Frankivsk, Ukraine, working remotely.</li><li>Ukrainian native, English B1.</li><li>BSc in Information Systems and Technologies; MSc in Computer Science in progress.</li></ul>
     </div>
-    <div><h2>Tools</h2><p>GPT image generation, Claude, Codex, HTML and CSS layout, Playwright, sharp, ffmpeg, Figma</p><a href="/engineering/">See the engineering work</a></div>
+    <div><h2>Tools and capabilities</h2>
+      <dl className="tools">
+        <dt>Images</dt><dd>GPT image generation through Codex: product packs that stay the same from shot to shot, people, interiors, edits of single details</dd>
+        <dt>Layout</dt><dd>HTML, CSS and SVG layers, every format from one source</dd>
+        <dt>Motion</dt><dd>Frame-by-frame animation in code, ffmpeg</dd>
+        <dt>Checks</dt><dd>Playwright for safe areas, screens and accessibility</dd>
+        <dt>Agents</dt><dd>Claude and Codex, with a reviewer that did not make the work</dd>
+      </dl><a href="/engineering/">See the engineering work</a></div>
   </section>;
 }
 
@@ -235,8 +242,8 @@ function Home({ open }: { open: OpenAd }) {
       </div>
       <Rail open={open} />
     </section>
-    {campaigns.map((campaign, index) => <CampaignBand key={campaign.slug} campaign={campaign} index={index} open={open} />)}
     <Motion />
+    {campaigns.map((campaign, index) => <CampaignBand key={campaign.slug} campaign={campaign} index={index} open={open} />)}
     <AllAds open={open} />
     <Process open={open} />
     <About />
@@ -254,7 +261,7 @@ function CasePage({ campaign, open }: { campaign: Campaign; open: OpenAd }) {
         <AdButton entry={entries[0]} open={open} sizes="(max-width: 760px) 92vw, 48vw" eager />
         <div className="case-context">
           <dl><dt>Audience</dt><dd>{campaign.audience}</dd><dt>Job</dt><dd>{campaign.job}</dd><dt>Idea</dt><dd>{campaign.idea}</dd></dl>
-          <h2>{entries[0].ad.headline}</h2><p>{entries[0].ad.angle}</p><p>{entries[0].ad.why}</p><p>Test: {entries[0].ad.test}</p>
+          <h2>{entries[0].ad.angle}</h2><p className="why">{entries[0].ad.why}</p><p>I would test: {entries[0].ad.test}</p>
         </div>
       </div>
     </section>
@@ -262,7 +269,7 @@ function CasePage({ campaign, open }: { campaign: Campaign; open: OpenAd }) {
       {entries.slice(1).map((entry, index) => <article className={'case-ad ' + (index % 2 === 0 ? 'reverse' : '')} key={entry.ad.id}>
         <AdButton entry={entry} open={open} sizes="(max-width: 760px) 92vw, 45vw" />
         <div className="case-ad-copy">
-          <h2>{entry.ad.headline}</h2><p>{entry.ad.angle}</p><p>{entry.ad.why}</p><p>Test: {entry.ad.test}</p>
+          <h2>{entry.ad.angle}</h2><p className="why">{entry.ad.why}</p><p>I would test: {entry.ad.test}</p>
         </div>
       </article>)}
     </section>
@@ -271,16 +278,14 @@ function CasePage({ campaign, open }: { campaign: Campaign; open: OpenAd }) {
       <MotionAd campaign={campaign} />
     </section>
     <section className="section formats">
-      <h2>Formats</h2>
-      {entries.filter(entry => entry.ad.formats.length > 1).map(entry => <figure key={entry.ad.id}>
-        <figcaption>{entry.ad.headline}</figcaption>
-        <div className="format-row">
-          {entry.ad.formats.map(format => <div key={format} style={{ flex: ratio(adKey(entry, format)) + ' 1 0' }}>
-            <AdButton entry={entry} open={open} format={format} sizes="(max-width: 600px) 45vw, 32vw" />
-            <p>{formatLabel(format)}</p>
-          </div>)}
-        </div>
-      </figure>)}
+      <h2>Other formats</h2>
+      <p>Laid out again for each placement, not cropped.</p>
+      <div className="format-row">
+        {entries.flatMap(entry => entry.ad.formats.slice(1).map(format => <figure key={entry.ad.id + format}>
+          <AdButton entry={entry} open={open} format={format} sizes="(max-width: 760px) 46vw, 23vw" />
+          <figcaption>{entry.ad.headline} {formatLabel(format)}</figcaption>
+        </figure>))}
+      </div>
     </section>
     <section className="section system">
       <h2>System</h2>
@@ -317,7 +322,7 @@ function Engineering() {
         </div>
       </article>)}
     </div>
-    <a className="all-projects" href="https://oleksandr-hoian.pages.dev/work/" target="_blank" rel="noopener">All 16 projects</a>
+    <a className="all-projects" href="https://oleksandr-hoian.pages.dev/work/" target="_blank" rel="noopener">All projects</a>
   </div>;
 }
 
@@ -371,7 +376,7 @@ function Viewer({ entry, format, selectFormat, step, close }: {
       <div className="viewer-art"><Picture name={adKey(entry, format)} alt={adAlt(entry)} sizes="(max-width: 760px) 94vw, 70vw" eager /></div>
       <div className="viewer-details">
         <p className="viewer-brand">{entry.campaign.brand}</p>
-        <h2 id="viewer-title">{entry.ad.headline}</h2><p>{entry.ad.angle}</p>
+        <h2 id="viewer-title">{entry.ad.headline}</h2><p>{entry.ad.angle}</p><p className="viewer-why">{entry.ad.why}</p>
         <div className="format-buttons" role="group" aria-label="Ad format">
           {entry.ad.formats.map(value => <button key={value} type="button" aria-pressed={value === format} onClick={() => selectFormat(value)}>{formatLabel(value)}</button>)}
         </div>
@@ -431,7 +436,7 @@ export function App({ pathname }: { pathname: string }) {
     history.replaceState(history.state, '', '#ad=' + next.ad.id);
     setEntry(next); setFormat(next.ad.main);
   }
-  let page: ReactNode = <section className="section not-found"><h1>Page not found</h1><a href="/">AI Creative</a></section>;
+  let page: ReactNode = <section className="section not-found"><h1>Page not found</h1><a href="/">Back to the ads</a></section>;
   if (pathname === '/') page = <Home open={open} />;
   else if (campaign) page = <CasePage campaign={campaign} open={open} />;
   else if (engineering) page = <Engineering />;

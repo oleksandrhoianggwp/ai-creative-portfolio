@@ -130,10 +130,11 @@ test('Filters partition all 24 ads and announce counts', async ({ page }) => {
 test('Campaign format viewer opens exact selected format and next campaign navigates', async ({ page }) => {
   for (const campaign of campaigns) {
     await page.goto(workUrl(campaign));
-    const format = campaign.ads[0].formats.at(-1)!;
-    const button = page.locator('.formats .ad-button').nth(campaign.ads[0].formats.length - 1);
+    const ad = campaign.ads.find(item => item.formats.length > 1)!;
+    const format = ad.formats[1];
+    const button = page.locator('.formats .ad-button').first();
     await button.click();
-    await expect(page.getByRole('dialog').locator('img')).toHaveAttribute('src', new RegExp(campaign.ads[0].id + '_' + format));
+    await expect(page.getByRole('dialog').locator('img')).toHaveAttribute('src', new RegExp(ad.id + '_' + format));
     await page.keyboard.press('Escape');
     await expect(page.getByRole('dialog')).toBeHidden();
     await expect(button).toBeFocused();

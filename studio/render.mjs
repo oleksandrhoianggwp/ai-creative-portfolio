@@ -1,4 +1,5 @@
 // Renders ad compositions (HTML layers over photography) to final PNG + web WebP.
+// Copy outside the safe area stops that file from being saved; --draft saves it anyway.
 // node render.mjs [filter] [--draft]   e.g. node render.mjs truce   node render.mjs truce-1_9x16
 import { chromium } from 'playwright';
 import sharp from 'sharp';
@@ -44,11 +45,21 @@ ${brand.css}</style><body class="f${f} ${id}">${ad.html(f, img)}${guides && f ==
   await page.goto(pathToFileURL(p).href, { waitUntil: 'load' });
   await page.evaluate(() => document.fonts.ready);
   // Automatic pre-flight: copy must stay inside the canvas and must not be clipped.
-  const bad = await page.evaluate(([w, h]) => [...document.querySelectorAll('[data-copy]')].flatMap(e => {
-    const r = document.createRange(); r.selectNodeContents(e); const b = r.getBoundingClientRect();
-    return b.left < 24 || b.top < 24 || b.right > w - 24 || b.bottom > h - 24 ? [`"${e.textContent.trim().slice(0, 30)}" ${[b.left, b.top, b.right, b.bottom].map(Math.round)}`] : [];
-  }), [w, h]);
-  bad.forEach(b => problems.push(`${id}_${f}: outside margin ${b}`));
+  // Feed formats: 24 px margin. 9:16: clear of the Reels interface, top 250 px and everything below y 1250.
+  const box = f === '9x16' ? [24, 246, w - 24, 1256] : [24, 24, w - 24, h - 24];
+  const bad = await page.evaluate(([x0, y0, x1, y1]) => [...document.querySelectorAll('[data-copy]')].flatMap(e => {
+    const parts = [...e.querySelectorAll('.btn,.pill')].map(p => p.getBoundingClientRect());
+    const walk = document.createTreeWalker(e, NodeFilter.SHOW_TEXT);
+    for (let n; (n = walk.nextNode());) {
+      if (!n.data.trim()) continue;
+      const r = document.createRange(); r.selectNodeContents(n);
+      const line = parseFloat(getComputedStyle(n.parentElement).lineHeight);
+      for (const b of r.getClientRects()) { const trim = Math.max(0, (b.height - line) / 2 || 0); parts.push({ left: b.left, right: b.right, top: b.top + trim, bottom: b.bottom - trim }); }
+    }
+    const b = [Math.min(...parts.map(p => p.left)), Math.min(...parts.map(p => p.top)), Math.max(...parts.map(p => p.right)), Math.max(...parts.map(p => p.bottom))].map(Math.round);
+    return b[0] < x0 || b[1] < y0 || b[2] > x1 || b[3] > y1 ? [`"${e.textContent.trim().slice(0, 30)}" ${b}`] : [];
+  }), box);
+  if (bad.length) { bad.forEach(b => problems.push(`${id}_${f}: NOT SAVED, copy outside the safe area ${b}`)); if (!process.argv.includes('--draft')) { await page.close(); return; } }
   const png = await page.screenshot({ type: 'png' });
   await page.close();
   await Promise.all([

@@ -6,7 +6,7 @@ h1{font-weight:800;letter-spacing:-.045em;line-height:.93}
 .btn{display:inline-block;background:#E0261B;color:#fff;font-weight:700;padding:.62em 1em;white-space:nowrap}
 .ui{position:absolute;background:#fff;font-size:33px;color:#14202B}
 .ui table{width:100%;border-collapse:collapse}.ui td,.ui th{padding:21px 0;border-top:2px solid #DCE4EA;text-align:right;font-weight:500}.ui th{font-size:26px;color:#536675;border:0;padding:6px 0 12px}.ui td:first-child,.ui th:first-child{text-align:left}
-.ui .hit td{background:#FFE9E4;font-weight:750}.ui .hit td:first-child{box-shadow:-48px 0 0 #FFE9E4}.ui .hit td:last-child{box-shadow:130px 0 0 #FFE9E4}.ui .hit td:last-child{color:#C41A10}
+.ui .hit td{background:#FFE9E4;font-weight:800;font-size:44px;letter-spacing:-.025em;padding:24px 0}.ui .hit td:last-child{font-size:64px;line-height:.9}.ui .hit td:first-child{box-shadow:-48px 0 0 #FFE9E4}.ui .hit td:last-child{box-shadow:130px 0 0 #FFE9E4}.ui .hit td:last-child{color:#C41A10}
 `;
 export const ads = {
   'redtip-1': {
@@ -22,23 +22,23 @@ export const ads = {
   },
   'redtip-2': {
     formats: ['4x5', '9x16'],
-    html: (f, img) => { const v = f === '9x16'; return `<img class="bg" src="${img(v ? 'redtip-2-tall' : 'redtip-2')}">
+    html: (f, img) => { const v = f === '9x16'; return `<style>body{background:#C0D1DE}</style><img class="bg" src="${img(v ? 'redtip-2-tall' : 'redtip-2')}" style="${v ? 'top:112px;-webkit-mask:linear-gradient(transparent,#000 16%)' : ''}">
       <h1 class="abs" data-copy style="left:0;right:0;text-align:center;top:${v ? 336 : 46}px;font-size:${v ? 140 : 132}px;white-space:nowrap">In case of<br>month-end.</h1>
       <p class="abs" data-copy style="left:0;right:0;text-align:center;top:${v ? 622 : 310}px;font-size:${v ? 39 : 37}px;font-weight:600;line-height:1.2">Or let Redtip match invoices to orders all month.</p>
       <div class="abs" data-copy style="${v ? 'left:0;right:0;text-align:center;top:252px' : 'left:56px;bottom:42px'}">${logo('#14202B', v ? 76 : 70)}</div>
-      <div class="abs" data-copy style="${v ? 'left:0;right:0;text-align:center;top:1440px;font-size:40px' : 'right:52px;bottom:34px;font-size:34px'}"><span class="btn">Book a demo</span></div>`; },
+      <div class="abs" data-copy style="${v ? 'left:0;right:0;text-align:center;top:690px;font-size:38px' : 'right:52px;bottom:34px;font-size:34px'}"><span class="btn">Book a demo</span></div>`; },
   },
   'redtip-3': {
     formats: ['4x5', '9x16'],
-    html: f => `<style>body{background:#E0261B}${f === '9x16' ? '.ad{top:290px!important}.f9x16 .lg{top:254px;left:56px;bottom:auto!important;right:auto!important}.ad{transform:scale(.94);transform-origin:0 0}.f9x16 .end{top:1376px;bottom:auto!important;width:620px!important;font-size:42px!important}.f9x16 .cta{top:1388px;bottom:auto!important}' : ''}</style><div class="ad abs" style="left:0;top:0;width:1080px">
+    html: f => `<style>body{background:#E0261B}${f === '9x16' ? '.f9x16 .ad{top:290px!important;transform:scale(.82);transform-origin:0 0}.f9x16 .ui{width:1200px!important;height:640px!important;padding-right:101px!important}.f9x16 .freight{display:none}.f9x16 .lg{top:254px!important;left:56px;right:auto!important}.f9x16 .end{top:1170px;bottom:auto!important;width:560px!important;font-size:33px!important}.f9x16 .cta{top:1170px;bottom:auto!important}' : ''}</style><div class="ad abs" style="left:0;top:0;width:1080px">
       <h1 class="abs" data-copy style="left:50px;top:56px;font-size:158px;color:#fff;white-space:nowrap">It asks before<br>it pays.</h1>
-      <div class="ui" style="left:150px;top:416px;width:1010px;height:720px;padding:44px 130px 0 48px">
+      <div class="ui" style="left:150px;top:416px;width:1010px;height:744px;padding:44px 130px 0 48px">
         <div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:40px;letter-spacing:-.02em">Invoice 20417</b><span style="font-size:28px;color:#536675">against order 8816</span></div>
-        <table style="margin-top:26px"><tr><th>Line</th><th>Ordered</th><th>Invoiced</th></tr><tr><td>Hex bolts M8, box</td><td>40</td><td>40</td></tr><tr class="hit"><td>Desk lamps, black</td><td>12</td><td>120</td></tr><tr><td>Freight, pallet</td><td>1</td><td>1</td></tr></table>
+        <table style="margin-top:26px"><tr><th>Line</th><th>Ordered</th><th>Invoiced</th></tr><tr><td>Hex bolts M8, box</td><td>40</td><td>40</td></tr><tr class="hit"><td>Desk lamps, black</td><td>12</td><td>120</td></tr><tr class="freight"><td>Freight, pallet</td><td>1</td><td>1</td></tr></table>
         <p style="margin-top:30px;font-size:35px;line-height:1.3;font-weight:600">That is 10 times what you ordered. Hold it and ask the supplier?</p>
         <div style="margin-top:30px;font-size:31px"><span class="btn">Hold and ask</span><span class="btn" style="background:none;color:#14202B;box-shadow:inset 0 0 0 3px #14202B;margin-left:18px">Pay anyway</span></div>
       </div>
-      </div><p class="abs end" data-copy style="left:56px;bottom:44px;width:420px;font-size:35px;line-height:1.2;font-weight:600;color:#fff">You make the call.<br>Redtip makes sure<br>there is one.</p><div class="abs cta" data-copy style="right:56px;bottom:62px;font-size:35px"><span class="btn" style="background:#14202B">Book a demo</span></div>
+      </div><p class="abs end" data-copy style="left:56px;bottom:44px;width:420px;font-size:35px;line-height:1.2;font-weight:600;color:#fff">${f === '9x16' ? 'You make the call.<br>Redtip makes sure there is one.' : 'You make the call.<br>Redtip makes sure<br>there is one.'}</p><div class="abs cta" data-copy style="right:56px;bottom:62px;font-size:35px"><span class="btn" style="background:#14202B">Book a demo</span></div>
       <div class="abs lg" data-copy style="right:56px;top:268px;--dot:#14202B">${logo('#fff', 76)}</div>`,
   },
   'redtip-4': {

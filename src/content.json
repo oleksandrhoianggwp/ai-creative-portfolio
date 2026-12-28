@@ -11,8 +11,8 @@
    "line": "One balm for skin that has been overdone.",
    "audience": "Women 25 to 40 in the US and UK who own six actives and now have red, tight skin.",
    "job": "First order of a single $38 product.",
-   "idea": "Skincare ads usually sell one more step. Truce sells fewer. The clutter of the bathroom shelf is the villain, and the yellow jar is the only calm thing in the frame.",
-   "system": "Butter yellow, oxblood and bathroom pink. Caprasimo is round and a little stubborn, like the tone of voice. Hard flash keeps it out of spa territory.",
+   "idea": "Skincare ads usually sell one more step. Truce sells fewer. The crowded bathroom shelf is the problem, so every picture sets one yellow jar against it.",
+   "system": "Butter yellow, oxblood and bathroom pink. Caprasimo is round and heavy enough to be read over busy tiles. Hard flash, because soft light and stones would make it look like every other spa brand.",
    "palette": [
     "#F9CF3A",
     "#5A1020",
@@ -35,7 +35,7 @@
      ],
      "angle": "Problem and solution",
      "headline": "You don’t need another acid.",
-     "why": "The headline names the habit, not the skin type. The eye reads the mess first and lands on the only saturated object.",
+     "why": "The headline names the habit, not the skin type. The jar is the only saturated object, so it is found last and remembered.",
      "test": "Against the portrait: does naming the culprit beat naming the feeling?"
     },
     {
@@ -47,7 +47,7 @@
      ],
      "angle": "Product breakdown",
      "headline": "Four things in it. There is no fifth.",
-     "why": "A short ingredient list is the claim, so the callouts point straight into the balm and nothing else is on the page.",
+     "why": "The short ingredient list is the selling point, so four callouts point into the balm and I left everything else out.",
      "test": "Same layout with the price moved into the headline."
     },
     {
@@ -59,7 +59,7 @@
      ],
      "angle": "Us and them",
      "headline": "Nine steps. One.",
-     "why": "A comparison ad without ticks and crosses. Grey against red does the arguing.",
+     "why": "A comparison ad without ticks and crosses. Nine products stay grey, and the jar steps over the line in front of them.",
      "test": "Order of the halves: product on top for warm audiences."
     },
     {
@@ -71,7 +71,7 @@
      ],
      "angle": "Editorial portrait",
      "headline": "Your face called. It wants a night off.",
-     "why": "Freckles, pores and a stripe of unblended balm. The look on her face is the hook.",
+     "why": "Freckles, pores and a stripe of unblended balm. Her expression carries the joke, so the copy can stay short.",
      "test": "Portrait against product-only for cold traffic."
     }
    ],
@@ -85,14 +85,14 @@
    "slug": "tenpast",
    "brand": "Tenpast",
    "sector": "Specialty coffee",
-   "ground": "#F26A1B",
-   "ink": "#3A1540",
+   "ground": "#2BAFA7",
+   "ink": "#32103A",
    "accent": "#FFF3DD",
    "font": "Barlow Condensed",
    "line": "Coffee roasted for a time of day.",
    "audience": "Home brewers 25 to 45 who like good coffee and do not want homework.",
    "job": "Start a tin subscription.",
-   "idea": "Tasting notes make people feel tested. Everyone knows what time it is. Three tins, three times, always ten past.",
+   "idea": "Tasting notes make people feel tested. So the range is sorted by the clock instead: 06:10, 10:10 and 21:10.",
    "system": "Each time of day owns a colour and a kind of light. The tins carry nothing but the time, so the range can grow without a redesign.",
    "palette": [
     "#F26A1B",
@@ -128,7 +128,7 @@
      ],
      "angle": "Problem and solution",
      "headline": "3 pm coffee. 3 am ceiling.",
-     "why": "Two short lines, one bad night. The decaf tin sits where the phone usually does.",
+     "why": "Cause and effect in two short lines. The decaf stands on the bedside table, where the problem happens.",
      "test": "Night scene against a daytime desk."
     },
     {
@@ -140,7 +140,7 @@
      ],
      "angle": "Offer",
      "headline": "Your first tin: $9",
-     "why": "The price is the picture. The whole range stands next to it and the terms sit underneath in plain words.",
+     "why": "The price takes half the frame and the whole range stands next to it. The subscription terms are printed in full, because people should see what they sign up for.",
      "test": "$9 first tin against half price."
     },
     {
@@ -152,7 +152,7 @@
      ],
      "angle": "Lifestyle",
      "headline": "Nobody else is up.",
-     "why": "For the person who already loves the early hour. One tin waits for the first bus, so the product is the character.",
+     "why": "For the person who already loves the early hour. The tin stands in for a person waiting for the first bus, so the scene needs no actor.",
      "test": "With and without the time printed in the headline."
     }
    ],
@@ -174,7 +174,7 @@
    "audience": "18 to 32, Northern Europe and the Pacific Northwest.",
    "job": "Sell the $190 Standing Shell and build a drop list.",
    "idea": "Outdoor brands photograph mountains. Mizzle photographs the wait for the bus. Grey city, one loud shell.",
-   "system": "One heavy lowercase voice, set so tight it looks waterproof. Colour comes only from the garment.",
+   "system": "Darker Grotesque at its heaviest, set very tight. Backgrounds stay grey so that the garment brings the only colour.",
    "palette": [
     "#FF2E4D",
     "#23282B",
@@ -197,7 +197,7 @@
      ],
      "angle": "Editorial",
      "headline": "outside is the forecast.",
-     "why": "The word stands behind the figure like weather. The figure is cut out of the photograph so type and jacket share one space.",
+     "why": "The figure is cut out of the photograph and stands in front of the word, so type and jacket share one space.",
      "test": "Person first against fabric first."
     },
     {
@@ -209,7 +209,7 @@
      ],
      "angle": "Benefit",
      "headline": "It can’t get in.",
-     "why": "A dry hand coming out of a wet sleeve is the whole argument. Specs stay at caption size.",
+     "why": "Water stands on the sleeve and runs down the hand. That comparison is easier to believe than a rating, so the rating stays small.",
      "test": "Benefit headline against “20,000 mm waterproof”."
     },
     {
@@ -220,7 +220,7 @@
      ],
      "angle": "Catalogue",
      "headline": "Four colours. No umbrella.",
-     "why": "Four people, one cut, one light, so colour is the only variable.",
+     "why": "One colour leads at full size and three follow, so it reads as a range and not as a grid of equals.",
      "test": "Grid against carousel."
     },
     {
@@ -231,8 +231,8 @@
       "4x5"
      ],
      "angle": "Product drop",
-     "headline": "Friday 10:00",
-     "why": "The time is the only thing you need to remember, so it gets the whole sky.",
+     "headline": "10:00 on Friday",
+     "why": "People have to remember one thing, the time. It fills the frame and the drop details stay small.",
      "test": "Date-led against scarcity-led."
     }
    ],
@@ -246,15 +246,15 @@
    "slug": "kiln-yard",
    "brand": "Kiln Yard",
    "sector": "Real estate",
-   "ground": "#0E4637",
-   "ink": "#F3EAD8",
+   "ground": "#F3EAD8",
+   "ink": "#0E4637",
    "accent": "#D9552F",
    "font": "Young Serif",
    "line": "42 homes in a former brickworks.",
    "audience": "Buyers 30 to 50 in and around Ghent, plus people relocating for remote work.",
    "job": "Qualified leads for floor plans and video viewings.",
-   "idea": "Property ads show lobbies. People buy evenings. Every ad starts from something you would do at home: cook, sit in the sun, argue about the sofa.",
-   "system": "Glaze green from the tiles the site used to fire, brick as the only accent, a sturdy serif with no gloss.",
+   "idea": "Property ads tend to show empty lobbies. These start from something you would do at home: cook, sit in the sun, argue about the sofa.",
+   "system": "Glazed-tile green, cream and brick orange, with dusk blue in the photographs. Young Serif is sturdy and has no luxury gloss.",
    "palette": [
     "#0E4637",
     "#F3EAD8",
@@ -277,7 +277,7 @@
      ],
      "angle": "Hero",
      "headline": "They fired bricks here. You’d just be making dinner.",
-     "why": "Every window is dark but one. That window is the ad.",
+     "why": "One window is lit and somebody is cooking in it. The history sits in the first line, the present in the second.",
      "test": "Dusk exterior against interior for first touch."
     },
     {
@@ -301,7 +301,7 @@
      ],
      "angle": "Benefit",
      "headline": "The sun gets to the table around four.",
-     "why": "Orientation is a spec nobody reads. The cat has already found the best spot in the flat.",
+     "why": "“South-west facing” is easy to skip in a listing. A time of day and a cat in the sun say the same thing and are not.",
      "test": "Time-specific line against “South-west facing”."
     },
     {
@@ -314,7 +314,7 @@
      ],
      "angle": "Problem and solution",
      "headline": "Stop viewing flats on your lunch break.",
-     "why": "The buyer’s real enemy is the calendar. The sandwich says it faster than a stopwatch.",
+     "why": "Working buyers lose lunch breaks to viewings. The sandwich on the floor plan shows that before the headline is read.",
      "test": "Video tour against evening viewing slot."
     }
    ],
@@ -328,15 +328,15 @@
    "slug": "redtip",
    "brand": "redtip",
    "sector": "B2B AI software",
-   "ground": "#BFD2E0",
-   "ink": "#14202B",
+   "ground": "#14202B",
+   "ink": "#C9DAE6",
    "accent": "#E0261B",
    "font": "Schibsted Grotesk Variable",
    "line": "AI that flags the one invoice that doesn’t match.",
    "audience": "Finance leads at companies of 50 to 500 people, US and EU.",
    "job": "Demo requests and checklist downloads.",
-   "idea": "No robots, no glowing brains. A row of matches explains invoice matching faster than a product tour: one of them is burnt.",
-   "system": "Match red on paper blue. The dot of the i is a match head, and it is the whole logo idea.",
+   "idea": "AI software ads are full of robots and glowing brains. Here a row of matches explains invoice matching: one of them is burnt.",
+   "system": "Match red on paper blue. The dot of the i is a match head.",
    "palette": [
     "#E0261B",
     "#BFD2E0",
@@ -359,7 +359,7 @@
      ],
      "angle": "Curiosity",
      "headline": "One of these invoices is wrong.",
-     "why": "You find the burnt match before you finish the sentence, which is the product demo.",
+     "why": "You find the burnt match before you finish the sentence. That is what the product does with invoices.",
      "test": "Metaphor against interface for demo requests."
     },
     {
@@ -383,7 +383,7 @@
      ],
      "angle": "Product demo",
      "headline": "It asks before it pays.",
-     "why": "The fear is AI spending money alone. So the screen shows the opposite: a question and two buttons.",
+     "why": "Buyers worry about AI spending money alone. The screen shows it stopping at 120 lamps instead of 12 and asking a person.",
      "test": "Control message against speed message."
     },
     {
@@ -395,7 +395,7 @@
      ],
      "angle": "Lead magnet",
      "headline": "14 ways an invoice goes wrong",
-     "why": "The checklist gets a cover worth wanting. The object is the brand.",
+     "why": "A free PDF usually gets a mock-up of a PDF. This one gets a matchbook with the title printed on it.",
      "test": "Checklist against template download."
     }
    ],
@@ -409,15 +409,15 @@
    "slug": "hale-and-heavy",
    "brand": "Hale & Heavy",
    "sector": "Fitness",
-   "ground": "#1A2FC4",
-   "ink": "#FBC1C5",
+   "ground": "#FFF0E4",
+   "ink": "#1A2FC4",
    "accent": "#FDDF3C",
    "font": "Bricolage Grotesque Variable",
    "line": "Strength coaching from fifty up.",
    "audience": "People 50 to 70 in the US and UK who never felt a gym was for them.",
    "job": "Book the three free sessions.",
    "idea": "Fitness ads talk to people who already train. These talk to someone who lost to a jar of gherkins, and make winning look ordinary.",
-   "system": "Cobalt, chalk pink and lemon, colours the category leaves alone. Condensed, friendly, loud. Skin is never retouched.",
+   "system": "Cobalt, chalk pink and lemon, colours the category leaves alone. The type is condensed and loud. Skin keeps its lines and spots.",
    "palette": [
     "#1A2FC4",
     "#FBC1C5",
@@ -426,7 +426,7 @@
    ],
    "pack": null,
    "raw": [
-    "hale-1-tall",
+    "hale-1",
     "hale-2",
     "hale-4"
    ],
@@ -440,7 +440,7 @@
      ],
      "angle": "Benefit",
      "headline": "Carry your own suitcase at eighty.",
-     "why": "The goal is not a body, it is a train platform. Two suitcases, no fuss, ordinary clothes.",
+     "why": "A concrete task at a concrete age. She wears ordinary clothes, because the promise is about travel and not about the gym.",
      "test": "Future self against today’s small defeat."
     },
     {
@@ -452,7 +452,7 @@
      ],
      "angle": "Problem and solution",
      "headline": "The jar won. Once.",
-     "why": "Everyone has had this fight. Two words turn it into a comeback.",
+     "why": "A small defeat most people know. “Once.” turns it round without a before-and-after picture.",
      "test": "Object hook against portrait hook."
     },
     {
@@ -476,7 +476,7 @@
      ],
      "angle": "Offer",
      "headline": "First three are on us.",
-     "why": "Real laughter, ordinary T-shirts, a button that already picked the day.",
+     "why": "Three free sessions, so three kettlebells, wrapped by someone who struggled. The button already picks the day.",
      "test": "“Pick a Tuesday” against “Book now”."
     }
    ],

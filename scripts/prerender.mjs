@@ -4,11 +4,13 @@ import { render, routes, pageMeta, siteUrl } from '../dist-ssr/entry-server.js';
 
 const template = await fs.readFile('dist/index.html', 'utf8');
 const escape = (value) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const textFont = (await fs.readdir('dist/assets')).find(name => /^mona-sans-latin-standard.*\.woff2$/.test(name));
 for (const route of routes) {
   const meta = pageMeta(route);
   const tags = [
     '<title>' + escape(meta.title) + '</title>',
     '<meta name="description" content="' + escape(meta.description) + '">',
+    '<link rel="preload" href="/assets/' + textFont + '" as="font" type="font/woff2" crossorigin>',
     '<link rel="canonical" href="' + escape(meta.canonical) + '">',
     ...Object.entries({ title: meta.title, description: meta.description, url: meta.canonical, image: meta.image, type: 'website' })
       .map(([key, value]) => '<meta property="og:' + key + '" content="' + escape(value) + '">'),
