@@ -6,7 +6,7 @@ h1{font-weight:800;letter-spacing:-.045em;line-height:.93}
 .btn{display:inline-block;background:#E0261B;color:#fff;font-weight:700;padding:.62em 1em;white-space:nowrap}
 .ui{position:absolute;background:#fff;font-size:33px;color:#14202B}
 .ui table{width:100%;border-collapse:collapse}.ui td,.ui th{padding:21px 0;border-top:2px solid #DCE4EA;text-align:right;font-weight:500}.ui th{font-size:26px;color:#536675;border:0;padding:6px 0 12px}.ui td:first-child,.ui th:first-child{text-align:left}
-.ui .hit td{background:#FFE9E4;font-weight:800;font-size:44px;letter-spacing:-.025em;padding:24px 0}.ui .hit td:last-child{font-size:64px;line-height:.9}.ui .hit td:first-child{box-shadow:-48px 0 0 #FFE9E4}.ui .hit td:last-child{box-shadow:130px 0 0 #FFE9E4}.ui .hit td:last-child{color:#C41A10}
+.ui .hit td{background:#FFE9E4;font-weight:800;font-size:42px;letter-spacing:-.025em;padding:30px 0 34px;white-space:nowrap}.ui .hit td:last-child{font-size:138px;line-height:.8;letter-spacing:-.05em}.ui .hit td:nth-child(2){font-size:86px;line-height:.8}.ui .hit td:first-child{box-shadow:-48px 0 0 #FFE9E4}.ui .hit td:last-child{box-shadow:130px 0 0 #FFE9E4}.ui .hit td:last-child{color:#C41A10}
 `;
 export const ads = {
   'redtip-1': {
@@ -30,11 +30,11 @@ export const ads = {
   },
   'redtip-3': {
     formats: ['4x5', '9x16'],
-    html: f => `<style>body{background:#E0261B}${f === '9x16' ? '.f9x16 .ad{top:290px!important;transform:scale(.82);transform-origin:0 0}.f9x16 .ui{width:1200px!important;height:640px!important;padding-right:101px!important}.f9x16 .freight{display:none}.f9x16 .lg{top:254px!important;left:56px;right:auto!important}.f9x16 .end{top:1170px;bottom:auto!important;width:560px!important;font-size:33px!important}.f9x16 .cta{top:1170px;bottom:auto!important}' : ''}</style><div class="ad abs" style="left:0;top:0;width:1080px">
+    html: f => `<style>body{background:#E0261B}${f === '9x16' ? '.f9x16 .ad{top:290px!important;transform:scale(.82);transform-origin:0 0}.f9x16 .ui{width:1200px!important;height:640px!important;padding-right:101px!important}.f9x16 .ui{padding-top:30px!important}.f9x16 .hit td{padding:14px 0 20px}.f9x16 .ui p{margin-top:16px!important}.f9x16 .ui p+div{margin-top:20px!important}.f9x16 .lg{top:254px!important;left:56px;right:auto!important}.f9x16 .end{top:1170px;bottom:auto!important;width:560px!important;font-size:33px!important}.f9x16 .cta{top:1170px;bottom:auto!important}' : ''}</style><div class="ad abs" style="left:0;top:0;width:1080px">
       <h1 class="abs" data-copy style="left:50px;top:56px;font-size:158px;color:#fff;white-space:nowrap">It asks before<br>it pays.</h1>
       <div class="ui" style="left:150px;top:416px;width:1010px;height:744px;padding:44px 130px 0 48px">
         <div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:40px;letter-spacing:-.02em">Invoice 20417</b><span style="font-size:28px;color:#536675">against order 8816</span></div>
-        <table style="margin-top:26px"><tr><th>Line</th><th>Ordered</th><th>Invoiced</th></tr><tr><td>Hex bolts M8, box</td><td>40</td><td>40</td></tr><tr class="hit"><td>Desk lamps, black</td><td>12</td><td>120</td></tr><tr class="freight"><td>Freight, pallet</td><td>1</td><td>1</td></tr></table>
+        <table style="margin-top:26px"><tr><th>Line</th><th>Ordered</th><th>Invoiced</th></tr><tr><td>Hex bolts M8, box</td><td>40</td><td>40</td></tr><tr class="hit"><td>Desk lamps, black</td><td>12</td><td>120</td></tr></table>
         <p style="margin-top:30px;font-size:35px;line-height:1.3;font-weight:600">That is 10 times what you ordered. Hold it and ask the supplier?</p>
         <div style="margin-top:30px;font-size:31px"><span class="btn">Hold and ask</span><span class="btn" style="background:none;color:#14202B;box-shadow:inset 0 0 0 3px #14202B;margin-left:18px">Pay anyway</span></div>
       </div>
@@ -45,13 +45,13 @@ export const ads = {
     formats: ['4x5', '1x1'],
     html: (f, img) => f === '1x1' ? `<img class="bg" src="${img('redtip-4')}" style="height:1350px;top:-190px;left:-140px">
       <img class="bg" src="${img('redtip-4')}" style="height:1350px;top:-190px;left:939px;transform:scaleX(-1)">
-      <h1 class="abs" style="left:112px;top:92px;font-size:102px;color:#F3E6D6;width:600px;filter:blur(.4px);opacity:.96"><span style="font-size:250px;line-height:.8;display:block;margin-bottom:22px;letter-spacing:-.06em">14</span>ways an invoice goes wrong</h1>
+      <h1 class="abs" data-copy style="left:112px;top:92px;font-size:102px;color:#F3E6D6;width:600px;filter:blur(.4px);opacity:.96"><span style="font-size:250px;line-height:.8;display:block;margin-bottom:22px;letter-spacing:-.06em">14</span>ways an invoice goes wrong</h1>
       <div class="abs" data-copy style="right:52px;top:56px">${logo('#14202B', 70)}</div>
       <p class="abs" data-copy style="left:766px;top:560px;width:290px;font-size:42px;line-height:1.15;font-weight:700;letter-spacing:-.02em">Free checklist for finance teams</p>
       <div class="abs" data-copy style="left:766px;top:736px;font-size:36px"><span class="btn" style="background:#14202B">Get the PDF</span></div>` : `<img class="bg" src="${img('redtip-4')}">
       <p class="abs" data-copy style="right:56px;top:50px;text-align:right;font-size:36px;line-height:1.15;font-weight:700;letter-spacing:-.02em">Free checklist<br>for finance teams</p>
       <div class="abs" data-copy style="right:56px;bottom:56px;font-size:36px"><span class="btn" style="background:#14202B">Get the PDF</span></div>
-      <h1 class="abs" style="left:252px;top:282px;font-size:102px;color:#F3E6D6;width:600px;filter:blur(.4px);opacity:.96"><span style="font-size:250px;line-height:.8;display:block;margin-bottom:22px;letter-spacing:-.06em">14</span>ways an invoice goes wrong</h1>
+      <h1 class="abs" data-copy style="left:252px;top:282px;font-size:102px;color:#F3E6D6;width:600px;filter:blur(.4px);opacity:.96"><span style="font-size:250px;line-height:.8;display:block;margin-bottom:22px;letter-spacing:-.06em">14</span>ways an invoice goes wrong</h1>
       <div class="abs" data-copy style="left:56px;top:50px">${logo('#14202B', 72)}</div>`,
   },
 };

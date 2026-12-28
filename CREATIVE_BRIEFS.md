@@ -7,7 +7,7 @@
 |---|---|---|---|
 | truce-1 | Problem / solution | You don't need another acid. | crowded shelf photo, headline on tile |
 | truce-2 | Product, annotated | Four things in it. There is no fifth. | macro open jar, hand-drawn callouts |
-| truce-3 | Us vs routine | Nine steps. / One. | hard split, colour vs colour |
+| truce-3 | Us vs routine | Nine steps. / One. | grey shelf against oxblood, the jar steps over the line |
 | truce-4 | Editorial + offer | Your face called. It wants a night off. | close portrait, type at the edge |
 A/B: does naming the culprit ("another acid") beat naming the feeling ("a night off")?
 
@@ -16,16 +16,16 @@ A/B: does naming the culprit ("another acid") beat naming the feeling ("a night 
 - Range: 06:10 (dark, loud), 10:10 (bright filter), 21:10 (decaf). 250 g tins, $17. First tin $9.
 | tenpast-1 | Product range | What time do you drink it? | three tins, three painted sets |
 | tenpast-2 | Problem / solution | 3 pm coffee. 3 am ceiling. | bedside, night, decaf tin |
-| tenpast-3 | Offer | First tin, $9. | price as the picture, a tower of the three tins, terms in full |
+| tenpast-3 | Offer | Your first tin: $9 | price as the picture, a tower of the three tins, terms in full |
 | tenpast-4 | Lifestyle | Nobody else is up. | one tin on a bus shelter bench before dawn |
 A/B: does "time of day" sort buyers better than tasting notes?
 
 ## 03 Mizzle: rainwear for a normal Tuesday
 - Audience: 18-32, Northern Europe / Pacific Northwest. Job: sell the Standing Shell, $190, build drop list.
 | mizzle-1 | Editorial | Forecast: outside. | flash street portrait, giant lowercase type behind/around figure |
-| mizzle-2 | Benefit | It can't get in. | dry hand out of a wet sleeve, three spec lines |
-| mizzle-3 | Catalogue | Four colours. No umbrella. | four-up lookbook |
-| mizzle-4 | Drop / list-building | 10:00 Friday | back view, date as the graphic |
+| mizzle-2 | Benefit | It can't get in. | wet hand out of a beaded sleeve, three spec lines |
+| mizzle-3 | Catalogue | Four colours. No umbrella. | one large figure and three small, one cut in four colours |
+| mizzle-4 | Drop / list-building | 10:00 on Friday | back view, date as the graphic |
 A/B: person first or fabric first for cold traffic?
 
 ## 04 Kiln Yard: 42 homes in a former brickworks, Ghent
@@ -49,5 +49,5 @@ A/B: metaphor (matches) or product UI for demo requests?
 | hale-1 | Benefit | Carry your own suitcase at eighty. | woman carrying two yellow suitcases, cobalt studio |
 | hale-2 | Problem / solution | The jar won. Once. | hand and gherkin jar |
 | hale-3 | Objection | Two sessions. That's the week. | typographic week, no photograph |
-| hale-4 | Offer / community | First three are on us. | gym group mid-laugh |
+| hale-4 | Offer / community | First three are on us. | three kettlebells wrapped as presents, one per free session |
 A/B: future self ("at eighty") or today's small defeat ("the jar")?

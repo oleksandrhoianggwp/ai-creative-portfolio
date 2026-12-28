@@ -4,9 +4,9 @@
    "slug": "truce",
    "brand": "Truce",
    "sector": "Skincare",
-   "ground": "#F2ABA3",
+   "ground": "#F9CF3A",
    "ink": "#5A1020",
-   "accent": "#F9CF3A",
+   "accent": "#F2ABA3",
    "font": "Caprasimo",
    "line": "One balm for skin that has been overdone.",
    "audience": "Women 25 to 40 in the US and UK who own six actives and now have red, tight skin.",
@@ -35,7 +35,7 @@
      ],
      "angle": "Problem and solution",
      "headline": "You don’t need another acid.",
-     "why": "The headline names the habit, not the skin type. The jar is the only saturated object, so it is found last and remembered.",
+     "why": "The headline names the habit, not the skin type. The crowd of bottles stays pale and the jar does not.",
      "test": "Against the portrait: does naming the culprit beat naming the feeling?"
     },
     {
@@ -47,7 +47,7 @@
      ],
      "angle": "Product breakdown",
      "headline": "Four things in it. There is no fifth.",
-     "why": "The short ingredient list is the selling point, so four callouts point into the balm and I left everything else out.",
+     "why": "The short ingredient list is the selling point, so there are four callouts, a price and nothing else.",
      "test": "Same layout with the price moved into the headline."
     },
     {
@@ -93,7 +93,7 @@
    "audience": "Home brewers 25 to 45 who like good coffee and do not want homework.",
    "job": "Start a tin subscription.",
    "idea": "Tasting notes make people feel tested. So the range is sorted by the clock instead: 06:10, 10:10 and 21:10.",
-   "system": "Each time of day owns a colour and a kind of light. The tins carry nothing but the time, so the range can grow without a redesign.",
+   "system": "Each time of day owns a colour and a kind of light. The tins carry the time and one line for the roast, so the range can grow without a redesign.",
    "palette": [
     "#F26A1B",
     "#1FA7A0",
@@ -139,9 +139,9 @@
       "4x5"
      ],
      "angle": "Offer",
-     "headline": "Your first tin: $9",
-     "why": "The price takes half the frame and the whole range stands next to it. The subscription terms are printed in full, because people should see what they sign up for.",
-     "test": "$9 first tin against half price."
+     "headline": "Your first tin: $9.10",
+     "why": "Every tin says ten past, so the price does too. The subscription terms are printed in full, because people should see what they sign up for.",
+     "test": "$9.10 against a plain $9, and against half price."
     },
     {
      "id": "tenpast-4",
@@ -197,7 +197,7 @@
      ],
      "angle": "Editorial",
      "headline": "outside is the forecast.",
-     "why": "The figure is cut out of the photograph and stands in front of the word, so type and jacket share one space.",
+     "why": "The figure is cut out of the photograph and stands in front of the word, so type and jacket share one space. The price sits in the button.",
      "test": "Person first against fabric first."
     },
     {
@@ -232,7 +232,7 @@
      ],
      "angle": "Product drop",
      "headline": "10:00 on Friday",
-     "why": "People have to remember one thing, the time. It fills the frame and the drop details stay small.",
+     "why": "People have to remember one thing, the time. It gets the biggest type in the campaign and the drop details stay small.",
      "test": "Date-led against scarcity-led."
     }
    ],
@@ -301,7 +301,7 @@
      ],
      "angle": "Benefit",
      "headline": "The sun gets to the table around four.",
-     "why": "“South-west facing” is easy to skip in a listing. A time of day and a cat in the sun say the same thing and are not.",
+     "why": "“South-west facing” is easy to skip in a listing. A time of day and a cat in the sun are harder to skip.",
      "test": "Time-specific line against “South-west facing”."
     },
     {
@@ -314,7 +314,7 @@
      ],
      "angle": "Problem and solution",
      "headline": "Stop viewing flats on your lunch break.",
-     "why": "Working buyers lose lunch breaks to viewings. The sandwich on the floor plan shows that before the headline is read.",
+     "why": "Working buyers lose lunch breaks to viewings. The sandwich on the floor plan is there to show it without words.",
      "test": "Video tour against evening viewing slot."
     }
    ],
@@ -359,7 +359,7 @@
      ],
      "angle": "Curiosity",
      "headline": "One of these invoices is wrong.",
-     "why": "You find the burnt match before you finish the sentence. That is what the product does with invoices.",
+     "why": "The reader looks for the odd one out and finds a burnt match. The product does the same with invoices.",
      "test": "Metaphor against interface for demo requests."
     },
     {
@@ -417,7 +417,7 @@
    "audience": "People 50 to 70 in the US and UK who never felt a gym was for them.",
    "job": "Book the three free sessions.",
    "idea": "Fitness ads talk to people who already train. These talk to someone who lost to a jar of gherkins, and make winning look ordinary.",
-   "system": "Cobalt, chalk pink and lemon, colours the category leaves alone. The type is condensed and loud. Skin keeps its lines and spots.",
+   "system": "Cobalt, chalk pink and lemon, instead of black and neon. The type is condensed and loud. Skin keeps its lines and spots.",
    "palette": [
     "#1A2FC4",
     "#FBC1C5",

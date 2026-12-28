@@ -29,19 +29,19 @@ export const ads = {
     formats: ['4x5', '1x1'],
     html: (f, img) => f === '1x1' ? `<img class="bg" src="${img('truce-2')}" style="height:1350px;top:-132px">
       <h1 class="abs" data-copy style="left:56px;top:44px;font-size:84px;white-space:nowrap;color:#F9CF3A">Four things in it.<br>There is no fifth.</h1>
-      <svg class="ink" viewBox="0 0 1080 1080"><path d="M112 440C130 510 250 552 392 544"/><path d="M930 664C860 660 770 638 690 603"/><path d="M206 860C230 800 330 758 440 718"/><path d="M800 860C770 800 700 748 600 668"/></svg>
+      <svg class="ink" viewBox="0 0 1080 1080"><path d="M112 440C130 510 250 552 392 544"/><path d="M930 664C860 660 770 638 690 603"/><path d="M206 834C230 784 330 752 440 718"/><path d="M800 834C770 790 700 744 600 668"/></svg>
       <div class="call" data-copy style="left:56px;top:380px"><b>Oat</b></div><div class="call" data-copy style="left:900px;top:680px"><b>Shea</b></div>
-      <div class="call" data-copy style="left:56px;top:876px"><b>Ceramides</b></div><div class="call" data-copy style="left:760px;top:876px"><b>Squalane</b></div>
-      <div class="abs" data-copy style="left:56px;bottom:44px">${logo('#F9CF3A', 58)}</div>
-      <p class="abs" data-copy style="right:56px;bottom:40px;color:#F9CF3A;font-size:33px;font-weight:600;line-height:1.2;text-align:right">For skin that has been overdone.<br>The Barrier Balm, $38</p>` : `<img class="bg" src="${img('truce-2')}">
+      <div class="call" data-copy style="left:56px;top:850px"><b>Ceramides</b></div><div class="call" data-copy style="left:760px;top:850px"><b>Squalane</b></div>
+      <div class="abs" data-copy style="left:56px;bottom:46px">${logo('#F9CF3A', 60)}</div>
+      <div class="abs" data-copy style="right:56px;bottom:38px;font-size:32px"><span class="pill" style="background:#F9CF3A;color:#5A1020">Shop The Barrier Balm, $38</span></div>` : `<img class="bg" src="${img('truce-2')}">
       <h1 class="abs" data-copy style="left:60px;top:60px;font-size:92px;white-space:nowrap;color:#F9CF3A">Four things in it.<br>There is no fifth.</h1>
       <svg class="ink" viewBox="0 0 1080 1350"><path d="M112 596C130 660 250 690 392 676"/><path d="M930 806C860 800 770 770 690 735"/><path d="M236 1040C250 960 330 890 440 850"/><path d="M790 1050C770 980 700 900 600 800"/></svg>
       <div class="call" data-copy style="left:60px;top:532px"><b>Oat</b></div>
       <div class="call" data-copy style="left:900px;top:820px"><b>Shea</b></div>
       <div class="call" data-copy style="left:60px;top:1058px;width:420px"><b>Ceramides</b></div>
       <div class="call" data-copy style="left:640px;top:1066px;width:400px"><b>Squalane</b></div>
-      <div class="abs" data-copy style="left:60px;bottom:46px">${logo('#F9CF3A', 60)}</div>
-      <p class="abs" data-copy style="right:60px;bottom:44px;color:#F9CF3A;font-size:35px;font-weight:600;line-height:1.2;text-align:right">For skin that has been overdone.<br>The Barrier Balm, $38</p>`,
+      <div class="abs" data-copy style="left:60px;bottom:58px">${logo('#F9CF3A', 66)}</div>
+      <div class="abs" data-copy style="right:60px;bottom:50px;font-size:36px"><span class="pill" style="background:#F9CF3A;color:#5A1020">Shop The Barrier Balm, $38</span></div>`,
   },
   'truce-3': {
     formats: ['4x5', '1x1'],
@@ -51,6 +51,7 @@ export const ads = {
       <div class="p" style="top:${cut}px;height:${H - cut}px;background:#6B0219"><img src="${img('truce-3b')}" style="width:${1080 * k}px;top:${y - cut}px;left:${x}px;-webkit-mask:linear-gradient(90deg,transparent,#000 12%)">
         <h1 class="abs" data-copy style="left:60px;top:${q ? 36 : 44}px;font-size:${q ? 132 : 150}px;color:#F9CF3A">One.</h1>
         <p class="abs" data-copy style="left:64px;bottom:${q ? 46 : 52}px;width:300px;font-size:${q ? 34 : 37}px;font-weight:600;line-height:1.2;color:#F9CF3A">The Barrier Balm. Morning, night, done.</p></div>
+      <div class="abs" style="left:0;top:0;width:1080px;height:${cut}px;overflow:hidden"><div class="abs" style="left:${x + 262 * k}px;top:${y + 498 * k}px;width:${640 * k}px;height:${200 * k}px;border-radius:50% 50% 0 0/60% 60% 0 0;background:rgba(18,14,16,.62);filter:blur(${20 * k}px)"></div></div>
       <img class="abs" src="${img('truce-3b')}" style="width:${1080 * k}px;top:${y}px;left:${x}px;clip-path:polygon(${LID},21.57% 43%,21.57% ${low}%,76.48% ${low}%,76.48% 43%)">
       ${pack(x + 525 * k, y + 746 * k, 104 * k)}`; },
   },

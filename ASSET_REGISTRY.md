@@ -62,7 +62,7 @@ Cut-outs `mizzle-1-cut`, `mizzle-1-tall-cut` and `mizzle-4-cut` are made by `stu
 | truce-4 | Your face called. It wants a night off. | 4x5, 9x16 | studio/out/webp |
 | tenpast-1 | What time do you drink it? | 4x5, 9x16 | studio/out/webp |
 | tenpast-2 | 3 pm coffee. 3 am ceiling. | 4x5, 9x16 | studio/out/webp |
-| tenpast-3 | Your first tin: $9 | 1x1, 4x5 | studio/out/webp |
+| tenpast-3 | Your first tin: $9.10 | 1x1, 4x5 | studio/out/webp |
 | tenpast-4 | Nobody else is up. | 4x5, 9x16 | studio/out/webp |
 | mizzle-1 | outside is the forecast. | 4x5, 9x16 | studio/out/webp |
 | mizzle-2 | It can’t get in. | 4x5, 1x1 | studio/out/webp |

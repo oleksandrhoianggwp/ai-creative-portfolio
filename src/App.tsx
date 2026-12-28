@@ -168,8 +168,7 @@ const groups: Record<Exclude<Filter, 'All'>, string[]> = {
 function AllAds({ open }: { open: OpenAd }) {
   const [filter, setFilter] = useState<Filter>('All');
   const entries = allAds.filter(entry => filter === 'All' || groups[filter].includes(entry.ad.angle));
-  const rows: AdEntry[][] = [];
-  for (let index = 0; index < entries.length; index += 8) rows.push(entries.slice(index, index + 8));
+  const shown = (filter === 'All' ? filters.slice(1) : [filter]) as Exclude<Filter, 'All'>[];
   return <section className="section all-ads">
     <h2>All 24, by angle</h2>
     <div className="filter-bar" role="group" aria-label="Filter ads by angle">
@@ -177,9 +176,10 @@ function AllAds({ open }: { open: OpenAd }) {
     </div>
     <p className="sr-only" role="status">{entries.length} ads</p>
     <div className="wall" data-testid="ad-wall">
-      {rows.map((row, index) => <div className="wall-row" key={index}>
-        {row.map(entry => <AdButton key={entry.ad.id} entry={entry} open={open} caption
-          sizes="(max-width: 600px) 30vw, 13vw" style={{ flex: ratio(adKey(entry)) + ' 1 0' }} />)}
+      {shown.map(name => <div className="wall-group" key={name}>
+        <h3>{name}</h3>
+        <div className="wall-row">{entries.filter(entry => groups[name].includes(entry.ad.angle)).map(entry => <AdButton key={entry.ad.id} entry={entry} open={open} caption
+          sizes="(max-width: 600px) 30vw, 18vw" style={{ flex: ratio(adKey(entry)) + ' 1 0' }} />)}</div>
       </div>)}
     </div>
   </section>;
@@ -199,8 +199,8 @@ function Process({ open }: { open: OpenAd }) {
       <figure><AdButton entry={entry} open={open} format="9x16" sizes="(max-width: 600px) 46vw, 23vw" /><figcaption>The re-shot 9:16.</figcaption></figure>
     </div>
     <div className="two-col prose">
-      <p>Type, prices, buttons and pack labels are live HTML layers over the photograph. One script renders every format to PNG. It will not save a file if copy leaves the safe area, and in 9:16 that includes the part Reels covers with its own buttons.</p>
-      <p>I wrote the brief, set the quality bar, ruled out the looks I did not want and asked for outside review. Claude turned that into concepts, copy and layouts. Codex shot the images with GPT image generation and built this site.</p>
+      <p>Type, prices, buttons and pack labels are live HTML layers over the photograph. One script renders every format to PNG. It will not save a file if the ad copy leaves the safe area, and in 9:16 that includes the part Reels covers with its own buttons.</p>
+      <p>I wrote the project brief, set the quality bar, ruled out the looks I did not want and asked for a separate AI review. Claude turned that into concepts, copy and layouts. Codex shot the images with GPT image generation and built this site.</p>
     </div>
     <div className="cut">
       <figure><Picture name="photo/cut-tenpast-4" alt="Rejected Tenpast ad: a man with closed eyes in golden light" sizes="(max-width: 600px) 46vw, 23vw" /><figcaption>Cut in review.</figcaption></figure>
@@ -225,7 +225,7 @@ function About() {
     <div><h2>Tools and capabilities</h2>
       <dl className="tools">
         <dt>Images</dt><dd>GPT image generation through Codex: product packs that stay the same from shot to shot, people, interiors, edits of single details</dd>
-        <dt>Layout</dt><dd>HTML, CSS and SVG layers, every format from one source</dd>
+        <dt>Layout</dt><dd>HTML, CSS and SVG layers, one source file per ad for all its formats</dd>
         <dt>Motion</dt><dd>Frame-by-frame animation in code, ffmpeg</dd>
         <dt>Checks</dt><dd>Playwright for safe areas, screens and accessibility</dd>
         <dt>Agents</dt><dd>Claude and Codex, with a reviewer that did not make the work</dd>
@@ -279,8 +279,8 @@ function CasePage({ campaign, open }: { campaign: Campaign; open: OpenAd }) {
     </section>
     <section className="section formats">
       <h2>Other formats</h2>
-      <p>Laid out again for each placement, not cropped.</p>
-      <div className="format-row">
+      <p>The type is laid out again for each placement. Stories get their own photograph where the frame needed one.</p>
+      <div className="format-row" style={{ '--count': campaign.ads.reduce((sum, ad) => sum + ad.formats.length - 1, 0) } as CSSProperties}>
         {entries.flatMap(entry => entry.ad.formats.slice(1).map(format => <figure key={entry.ad.id + format}>
           <AdButton entry={entry} open={open} format={format} sizes="(max-width: 760px) 46vw, 23vw" />
           <figcaption>{entry.ad.headline} {formatLabel(format)}</figcaption>
@@ -301,7 +301,7 @@ function CasePage({ campaign, open }: { campaign: Campaign; open: OpenAd }) {
       <h2>Straight from the generator</h2>
       <div className="raw-row">{campaign.raw.map(id => <Picture key={id} name={'photo/' + id} alt={campaign.brand + ' generated photograph before layout: ' + id} sizes="(max-width: 600px) 46vw, 30vw" />)}</div>
     </section>
-    <a className="next-campaign" href={workUrl(next)} style={theme(next)}>
+    <a className={'next-campaign next-' + next.slug} href={workUrl(next)} style={theme(next)}>
       <span>Next campaign</span><span className={'brand-name brand-' + next.slug}>{next.brand}</span><span>{next.line}</span>
     </a>
   </>;
