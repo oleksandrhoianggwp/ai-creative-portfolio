@@ -11,17 +11,18 @@ export const ads = {
   'tenpast-1': {
     formats: ['4x5', '9x16'],
     html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('tenpast-pack-tall')}">
-      <div class="abs" data-copy style="left:56px;top:256px">${logo('#3A1540', 72)}</div><p class="abs" data-copy style="right:56px;top:266px;font-size:42px;font-weight:600;color:#fff">First tin $9</p>
+      <div class="abs" data-copy style="left:56px;top:256px">${logo('#3A1540', 72)}</div>
       <h1 class="abs" data-copy style="left:50px;top:352px;font-size:208px;white-space:nowrap">What time do<br>you drink it?</h1>
       ${tin(211, 1038, '06:10', 104, 'Dark roast')}${tin(543, 1038, '10:10', 104, 'Filter roast')}${tin(875, 1038, '21:10', 104, 'Decaf')}
-      <p class="col" data-copy style="left:60px;top:1284px;width:270px;font-size:35px">Dark, loud, out the door.</p><p class="col" data-copy style="left:392px;top:1284px;width:290px;font-size:35px">Bright filter for the second cup.</p><p class="col" data-copy style="left:760px;top:1284px;width:290px;font-size:35px;color:#fff">Decaf that still tastes like coffee.</p>` : `<img class="bg" src="${img('tenpast-pack')}">
+      <p class="col" data-copy style="left:60px;top:1284px;width:270px;font-size:35px">Dark, loud, out the door.</p><p class="col" data-copy style="left:392px;top:1284px;width:290px;font-size:35px">Bright filter for the second cup.</p><p class="col" data-copy style="left:760px;top:1284px;width:290px;font-size:35px">Decaf that still tastes like coffee.</p>
+      <p class="col" data-copy style="left:60px;top:1424px;font-size:35px;white-space:nowrap">First tin $9, then $17 a month. Skip or cancel any time.</p>` : `<img class="bg" src="${img('tenpast-pack')}">
       <h1 class="abs" data-copy style="left:50px;top:60px;font-size:212px;white-space:nowrap">What time do<br>you drink it?</h1>
       <p class="col" data-copy style="left:56px;top:640px;width:270px">Dark, loud, out the door.</p>
       <p class="col" data-copy style="left:392px;top:640px;width:290px">Bright filter for the second cup.</p>
-      <p class="col" data-copy style="left:752px;top:640px;width:290px;color:#fff">Decaf that still tastes like coffee.</p>
+      <p class="col" data-copy style="left:752px;top:640px;width:290px">Decaf that still tastes like coffee.</p>
       ${tin(203, 990, '06:10', 100, 'Dark roast')}${tin(539, 990, '10:10', 100, 'Filter roast')}${tin(873, 990, '21:10', 100, 'Decaf')}
       <div class="abs" data-copy style="left:56px;bottom:46px">${logo('#3A1540', 68)}</div>
-      <p class="abs" data-copy style="right:52px;bottom:52px;font-size:36px;font-weight:600;color:#fff">First tin $9</p>`,
+      <p class="abs" data-copy style="right:52px;bottom:42px;font-size:31px;line-height:1.2;font-weight:600;text-align:right">First tin $9, then $17 a month.<br>Skip or cancel any time.</p>`,
   },
   'tenpast-2': {
     formats: ['4x5', '9x16'],
@@ -37,20 +38,21 @@ export const ads = {
   },
   'tenpast-3': {
     formats: ['1x1', '4x5'],
-    html: (f, img) => { const v = f === '4x5'; return `<style>body{background:#FB6404}</style>
-      <img class="abs" src="${img('tenpast-3')}" style="width:${v ? 1240 : 1060}px;left:${v ? 178 : 262}px;top:${v ? 214 : 16}px;-webkit-mask:linear-gradient(90deg,transparent 1%,#000 11%),linear-gradient(transparent 1%,#000 12%,#000 90%,transparent 99%);-webkit-mask-composite:source-in">
-      <h1 class="abs" data-copy style="left:50px;top:${v ? 60 : 44}px;font-size:${v ? 206 : 144}px;white-space:nowrap;color:#3A1540">Your first tin</h1>
-      <div class="big abs" data-copy style="left:36px;top:${v ? 316 : 178}px;font-size:${v ? 860 : 740}px;line-height:.86;color:#FFF3DD;letter-spacing:-.035em">$9</div>
-      <div class="abs" style="left:0;right:0;bottom:0;height:${v ? 200 : 172}px;background:#3A1540;color:#FFF3DD"><p class="col" data-copy style="left:56px;top:${v ? 50 : 38}px;width:640px;font-size:39px">Pick your time of day. After that $17 a tin, and you can skip any month.</p>
-      <div class="abs" data-copy style="right:52px;top:${v ? 62 : 48}px">${logo('#FFF3DD', 80)}</div></div>`; },
+    html: (f, img) => { const v = f === '4x5', k = v ? 1 : .8, x = v ? 0 : 216, l = (a, b, t, n, r) => `<div class="tin" style="left:${x + a * k}px;top:${b * k}px;font-size:${92 * k}px;transform:translate(-50%,-50%) rotate(${r}deg)"><b>${t}</b><i>${n}</i></div>`; return `<style>body{background:#FE6100}</style>
+      <img class="abs" src="${img('tenpast-3')}" style="width:${1080 * k}px;height:${1350 * k}px;left:${x}px;top:0;${v ? '' : '-webkit-mask:linear-gradient(90deg,transparent,#000 22%)'}">
+      ${l(776, 350, '06:10', 'Dark roast', 2.2)}${l(757, 692, '10:10', 'Filter roast', 1.4)}${l(745, 1036, '21:10', 'Decaf', 0)}
+      <h1 class="abs" data-copy style="left:50px;top:${v ? 60 : 46}px;font-size:${v ? 170 : 172}px;white-space:nowrap;color:#3A1540">Your first<br>tin</h1>
+      <div class="big abs" data-copy style="left:40px;top:${v ? 420 : 356}px;font-size:${v ? 640 : 620}px;line-height:.86;color:#FFF3DD;letter-spacing:-.035em">$9</div>
+      <p class="col" data-copy style="left:56px;bottom:${v ? 52 : 40}px;width:560px;font-size:${v ? 39 : 35}px">Then $17 a month for the time of day you pick. Skip or cancel any time.</p>
+      <div class="abs" data-copy style="right:52px;bottom:${v ? 50 : 40}px">${logo('#3A1540', 72)}</div>`; },
   },
   'tenpast-4': {
     formats: ['4x5', '9x16'],
-    html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('tenpast-4-tall')}">
-      <div class="abs" data-copy style="left:56px;top:256px">${logo('#fff', 72)}</div>
-      <h1 class="abs" data-copy style="left:50px;top:346px;font-size:158px;white-space:nowrap;color:#FF8A3C">Nobody else is up.</h1>
-      ${tin(752, 1304, '06:10', 76, 'Dark roast')}` : `<style>body{background:#F26A1B}</style><div class="abs" style="left:0;top:262px;width:1080px;height:1088px;overflow:hidden"><img src="${img('tenpast-4')}" style="position:absolute;width:1080px;top:-140px;left:0">${tin(746, 756, '06:10', 80, 'Dark roast')}</div>
-      <h1 class="abs" data-copy style="left:50px;top:56px;font-size:158px;white-space:nowrap;color:#3A1540">Nobody else is up.</h1>
-      <div class="abs" data-copy style="left:56px;bottom:46px">${logo('#fff', 68)}</div>`,
+    html: (f, img) => { const v = f === '9x16'; return `<img class="bg" src="${img(v ? 'tenpast-4-tall' : 'tenpast-4')}">
+      ${v ? '<div class="tin" style="left:671px;top:1176px;font-size:35px"><b>06:10</b></div>' : '<div class="tin" style="left:707px;top:872px;font-size:32px"><b>06:10</b></div>'}
+      ${v ? `<div class="abs" data-copy style="left:56px;top:256px">${logo('#FF8A3C', 72)}</div>` : ''}
+      <h1 class="abs" data-copy style="left:50px;top:${v ? 350 : 56}px;font-size:${v ? 214 : 206}px;white-space:nowrap;color:#FF8A3C">Nobody else<br>is up.</h1>
+      <p class="col" data-copy style="${v ? 'left:56px;top:1396px;width:940px;font-size:40px;white-space:nowrap' : 'right:52px;bottom:124px;text-align:right;font-size:34px'};color:#fff">06:10, the dark roast. First tin $9,${v ? ' ' : '<br>'}then $17 a month.</p>
+      ${v ? '' : `<div class="abs" data-copy style="left:56px;bottom:128px">${logo('#FF8A3C', 72)}</div>`}`; },
   },
 };

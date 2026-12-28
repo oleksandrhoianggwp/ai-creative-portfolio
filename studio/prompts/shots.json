@@ -38,8 +38,8 @@
   "id": "truce-4",
   "brand": "truce",
   "aspect": "4:5",
-  "reference": null,
-  "prompt": "Tight beauty portrait of a woman about 34 with freckles, light-brown skin and visibly pink, irritated cheeks and nose, no make-up, real pores, fine lines and baby hairs, damp hair pushed back. She looks into the lens with one eyebrow slightly raised, dry and unamused, a thick unblended stripe of ivory balm on one cheek. Face placed in the right two thirds, left third is plain pale-pink tile wall softly out of focus. Hard frontal flash, unretouched editorial photograph. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; every pack and paper surface is blank or illegibly out of focus."
+  "reference": "truce-4",
+  "prompt": "Edit the attached photograph: keep the same woman, expression, hand, balm stripe, light, crop and pink tiles exactly. Only calm the redness: her cheeks and nose are slightly flushed instead of inflamed, freckles and pores stay fully visible. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "tenpast-pack",
@@ -58,16 +58,16 @@
  {
   "id": "tenpast-3",
   "brand": "tenpast",
-  "aspect": "1:1",
-  "reference": null,
-  "prompt": "Straight-down overhead of a single thick white diner cup full of black coffee with fine golden bubbles at the edge, no saucer, handle pointing to 4 o'clock, exactly centred and filling 45 percent of the width, on a flat, evenly lit saturated tangerine-orange (#F26A1B) painted surface. Hard midday sun, one crisp dark shadow falling to the lower left. Nothing else in the frame. Aspect ratio 1:1. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; every pack and paper surface is blank or illegibly out of focus."
+  "aspect": "4:5",
+  "reference": "tenpast-pack",
+  "prompt": "The product is the straight cylindrical coffee tin from the attached image, about 16 cm tall and 10 cm wide, smooth satin lacquer, thin bare-steel rims and a bare-steel press-in lid, completely blank body. Studio shot on a seamless saturated orange background (#FB6404) and floor of the same colour. Three of these tins stacked straight on top of each other in one slightly crooked tower at the right third of the frame: plum tin at the bottom, teal tin in the middle, tangerine tin on top, all facing the camera dead-on, tower about 78 percent of the frame height. The left 55 percent of the frame is completely empty orange. Hard sun from the left, one crisp shadow to the right. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "tenpast-4",
   "brand": "tenpast",
   "aspect": "4:5",
   "reference": "tenpast-pack",
-  "prompt": "The product is a straight cylindrical coffee tin about 16 cm tall and 10 cm wide, body in smooth satin lacquer, with a thin bare-steel rim at top and bottom and a bare-steel press-in lid. The body is completely blank. Ten past six in the morning in a small lived-in city kitchen. A baker in his fifties in a flour-dusted navy T-shirt leans on the counter by the window with both hands around a mug, eyes closed for a second, seen in profile on the left. First low orange sun rakes through the window across the tiled wall. On the counter at the right foreground stands the tangerine tin, closed, dead-on to camera and in focus, beside a dented moka pot. Documentary 35 mm photograph, fine grain, deep shadows. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; every pack and paper surface is blank or illegibly out of focus."
+  "prompt": "The product is the straight cylindrical coffee tin from the attached image, about 16 cm tall and 10 cm wide, smooth satin lacquer, thin bare-steel rims and a bare-steel press-in lid, completely blank body. Ten past six on a winter morning, still dark blue. An empty city street with a glass bus shelter, its white light the only bright thing. Alone on the metal bench inside the shelter stands one tangerine tin, upright, facing the camera dead-on, in sharp focus, large in the frame at the centre right, about a quarter of the frame height, as if it is waiting for the first bus. Wet asphalt, one orange street lamp far away, all windows across the road dark. No people, no cars. The upper 35 percent is dark blue sky and dark buildings. Deadpan straight-on composition, 50 mm, long exposure. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "mizzle-1",
@@ -81,7 +81,7 @@
   "brand": "mizzle",
   "aspect": "4:5",
   "reference": "mizzle-1",
-  "prompt": "Extreme macro of the signal pink-red (#FF2E4D) matte technical rain fabric, folded once in a strong diagonal crease, with dozens of perfectly round water beads standing on it and one bead running down the fold leaving no trace. Visible fine ripstop weave and one neat taped seam. Raking hard light from the upper left. The lower third is smooth fabric with few drops. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; every pack and paper surface is blank or illegibly out of focus."
+  "prompt": "Close-up of the sleeve cuff and forearm of the attached signal pink-red (#FF2E4D) rain shell held out flat in heavy rain. The fabric is the same smooth, dense, matte technical cloth as the jacket: no visible grid, no ripstop, no exposed stitching. Dozens of round water beads stand on it and roll off the edge of the cuff, a few caught in mid-air. A dry bare hand comes out of the cuff at the right edge, relaxed, natural skin. Dark wet grey concrete far out of focus behind. The sleeve crosses the upper half of the frame diagonally; the lower 45 percent is dark blurred grey. Hard side light. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "mizzle-3a",
@@ -130,7 +130,7 @@
   "brand": "kiln",
   "aspect": "4:5",
   "reference": null,
-  "prompt": "Interior photograph of a lived-in apartment in a converted brickworks at four in the afternoon: a tall arched steel window at the left, a long patch of low sun lying across a worn oak dining table and an exposed brick wall. On the table, half-peeled clementines, a folded newspaper turned face down and a child's drawing of coloured scribbles. One chair pulled out as if someone just left. Deep-green glazed tile kitchen edge at the right. Calm upper wall area empty. Natural light only, honest, not a render. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; every pack and paper surface is blank or illegibly out of focus."
+  "prompt": "Four in the afternoon in a lived-in apartment in a converted brickworks. Straight-on view of a wall of handmade deep bottle-green glazed tiles (#0E4637), slightly uneven, filling the upper 60 percent, empty. Below it the long edge of a worn oak dining table running the full width. One hard rectangle of low golden window light falls across the table and climbs a little up the tiles. A grey tabby cat lies asleep exactly inside the rectangle of sun and nowhere else, paws tucked. Beside it, in shade, a half-peeled clementine and a cup. Quiet, funny, honest natural light, 50 mm. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "kiln-4",
@@ -158,7 +158,7 @@
   "brand": "redtip",
   "aspect": "4:5",
   "reference": null,
-  "prompt": "Office desk after dark: an open greasy pizza box with two slices left sits on top of tall messy stacks of blank printed paper, a desk calculator, a cold cola can without markings, a loosened navy tie draped over the monitor stand. One cold desk lamp from the right, blue city night bokeh in the window behind. The upper 40 percent is dark window. Realistic, tired, a little funny, shot on 50 mm. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; every pack and paper surface is blank or illegibly out of focus."
+  "prompt": "A bright match-red metal emergency cabinet with a clean glass door, the kind used for a fire hose, mounted on a plain pale blue-grey (#C1D2DF) office wall. Behind the glass, neatly placed as emergency equipment: a folded white pillow, a green toothbrush in a drinking glass and a rolled navy sleeping mask. A small steel hammer hangs on a chain beside it. The cabinet is centred horizontally, seen straight-on, and occupies the area between 40 and 84 percent of the frame height. The wall above is empty. Even daylight, soft shadow under the cabinet, dry and deadpan. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "redtip-4",
@@ -171,8 +171,8 @@
   "id": "hale-1",
   "brand": "hale",
   "aspect": "4:5",
-  "reference": null,
-  "prompt": "Studio portrait of a strong woman about 66 with short silver hair, deep laugh lines and age spots, in a plain chalk-pink tank top, holding a loaded barbell in a standing deadlift lockout at her thighs, arms straight, real muscle tone in her forearms, chalk on her hands. Calm direct look with the beginning of a smile. Saturated cobalt-blue (#1E3FD8) seamless background. Framed from mid-thigh up, figure in the lower three quarters, empty blue above and beside her. One large soft key light, unretouched skin. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; every pack and paper surface is blank or illegibly out of focus."
+  "reference": "hale-1",
+  "prompt": "New studio photograph of the same silver-haired woman, now about seventy-eight, clearly an ordinary fit grandmother and not a bodybuilder, on the same pure cobalt blue (#1A2FC4) seamless background. She walks towards the camera carrying one big heavy old-fashioned hard-shell suitcase in each hand, arms straight, shoulders back, completely unbothered, a small satisfied smile. She wears a chalk-pink cardigan, white T-shirt, navy trousers and worn white trainers. Full figure, top of her hair at 34 percent of the frame height, shoes near 96 percent. Suitcases are lemon yellow and plain. Hard frontal flash, crisp shadow, unretouched skin. Aspect ratio 4:5. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "hale-2",
@@ -206,8 +206,8 @@
   "id": "truce-4-tall",
   "brand": "truce",
   "aspect": "9:16",
-  "reference": "truce-4",
-  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light direction and lens character. Same woman, same balm stripe and expression. Her face sits between 36 and 72 percent of the height on the right, pink tile wall fills the whole top third and the left edge. Real commercial photograph with correct anatomy and believable physics, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs and paper stay blank. Aspect ratio 9:16."
+  "reference": "truce-4-tall",
+  "prompt": "Edit the attached photograph: keep the same woman, expression, hand, balm stripe, light, crop and pink tiles exactly. Only calm the redness: her cheeks and nose are slightly flushed instead of inflamed, freckles and pores stay fully visible. Aspect ratio 9:16. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "tenpast-pack-tall",
@@ -228,7 +228,7 @@
   "brand": "tenpast",
   "aspect": "9:16",
   "reference": "tenpast-4",
-  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light direction and lens character. The baker, window and tangerine tin sit between 34 and 74 percent of the height, plain shadowed tiled wall above, dark worktop front below. Real commercial photograph with correct anatomy and believable physics, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs and paper stay blank. Aspect ratio 9:16."
+  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light and lens character. The tangerine tin on the bench sits between 52 and 68 percent of the height, facing the camera. Dark blue sky and dark buildings fill the top 38 percent, wet pavement below the bench. Aspect ratio 9:16. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "mizzle-1-tall",
@@ -256,14 +256,14 @@
   "brand": "redtip",
   "aspect": "9:16",
   "reference": "redtip-2",
-  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light direction and lens character. The desk with pizza box and paper stacks sits between 45 and 76 percent of the height, dark city window above, dark desk front below. Real commercial photograph with correct anatomy and believable physics, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs and paper stay blank. Aspect ratio 9:16."
+  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light and lens character. The red cabinet sits between 42 and 70 percent of the height, centred, empty pale blue-grey wall above and below. Aspect ratio 9:16. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "hale-1-tall",
   "brand": "hale",
   "aspect": "9:16",
   "reference": "hale-1",
-  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light direction and lens character. Same silver-haired woman, same pink tank top and barbell, framed from mid-thigh up: top of her hair at 36 percent of the height, barbell at 80 percent. Pure cobalt seamless above her. Real commercial photograph with correct anatomy and believable physics, not an illustration, not a stretched or mirrored copy. Absolutely no text, letters, numbers, logos or labels anywhere; packs and paper stay blank. Aspect ratio 9:16."
+  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light and lens character. The top of her hair is at 38 percent of the height and her shoes at 86 percent, pure cobalt above and below. Aspect ratio 9:16. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  },
  {
   "id": "hale-2-tall",
@@ -292,5 +292,12 @@
   "aspect": "9:16",
   "reference": "hale-2-tall",
   "prompt": "Edit the attached photograph to the next moment: the lid has just come off. The upper hand holds the metal lid tilted, lifted about 12 cm above the open jar, a few drops of brine in the air. The lower hand still grips the jar in exactly the same place and size. Same yellow background, correct five-finger hands. Real photograph, same camera position, framing, lens, hard flash and shadows, pixel-aligned with the attached image. Absolutely no text or labels. Aspect ratio 9:16."
+ },
+ {
+  "id": "kiln-3-tall",
+  "brand": "kiln",
+  "aspect": "9:16",
+  "reference": "kiln-3",
+  "prompt": "Re-shoot the attached photograph for a tall vertical 9:16 frame. Keep the same subject, objects, materials, colours, light and lens character. The cat and its rectangle of sun sit between 52 and 68 percent of the height; empty green tiles fill everything above; table edge, a chair and shaded floor below. Aspect ratio 9:16. Real commercial photograph, not an illustration or 3D render. Natural imperfections, believable physics, correct anatomy and hands. Absolutely no text, letters, numbers, logos, watermarks or labels anywhere in the frame; packs and paper stay completely blank."
  }
 ]

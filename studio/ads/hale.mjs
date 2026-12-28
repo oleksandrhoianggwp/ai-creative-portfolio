@@ -1,17 +1,17 @@
 const logo = (c, s) => `<span class="h" style="font-size:${s}px;color:${c};line-height:.8;white-space:nowrap">Hale &amp; Heavy</span>`;
 export const css = `
 body{font-family:'Bricolage Grotesque Variable';color:#1A2FC4;background:#F9C1C5}
-h1,.h{font-weight:800;font-stretch:75%;font-variation-settings:'opsz' 96;letter-spacing:-.022em;line-height:.82}
+h1,.h{font-weight:800;font-stretch:75%;font-variation-settings:'opsz' 96;letter-spacing:-.012em;line-height:.82}
 .s{font-weight:600;line-height:1.2;letter-spacing:-.01em}
 .btn{display:inline-block;background:#1A2FC4;color:#FDDF3C;font-weight:750;padding:.6em .9em;white-space:nowrap}
 `;
 export const ads = {
   'hale-1': {
     formats: ['4x5', '9x16'],
-    html: (f, img) => { const v = f === '9x16', y = v ? 0 : -330; return `<img class="bg" src="${img('hale-1-tall')}" style="height:1920px;top:${y}px">
-      <h1 class="abs" data-copy style="left:48px;top:${v ? 356 : 52}px;font-size:${v ? 150 : 142}px;white-space:nowrap;color:#FBC1C5">Carry your own<br>suitcase at eighty.</h1>
-      <p class="abs s" data-copy style="left:52px;top:${v ? 690 : 346}px;width:270px;font-size:40px;color:#fff">Strength coaching from fifty up.</p>
-      <div class="abs" data-copy style="${v ? 'left:52px;top:262px' : 'right:52px;top:352px'}">${v ? logo('#FDDF3C', 82) : '<span class="h" style="font-size:78px;color:#FDDF3C;display:block;text-align:right">Hale &amp;<br>Heavy</span>'}</div>`; },
+    html: (f, img) => { const v = f === '9x16', btn = '<span class="btn" style="background:#FDDF3C;color:#1A2FC4">Start with two sessions</span>'; return `<style>body{background:#1530CB}</style><img class="abs" src="${img(v ? 'hale-1-tall' : 'hale-1')}" style="${v ? 'left:0;top:0;width:1080px;height:1920px' : 'width:890px;height:1112px;left:95px;top:236px;-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 9%);-webkit-mask-composite:source-in'}">
+      <h1 class="abs" data-copy style="left:48px;top:${v ? 350 : 52}px;font-size:${v ? 150 : 146}px;white-space:nowrap;color:#FBC1C5">Carry your own<br>suitcase at eighty.</h1>
+      <p class="abs s" data-copy style="left:52px;top:${v ? 660 : 344}px;width:290px;font-size:40px;color:#fff">Strength coaching from fifty up.</p>
+      <div class="abs" data-copy style="${v ? 'left:52px;top:258px' : 'right:52px;top:348px'}">${v ? logo('#FDDF3C', 82) : '<span class="h" style="font-size:78px;color:#FDDF3C;display:block;text-align:right">Hale &amp;<br>Heavy</span>'}</div>`; },
   },
   'hale-2': {
     formats: ['4x5', '9x16'],
@@ -37,7 +37,7 @@ export const ads = {
     html: (f, img) => { const v = f === '9x16'; return `<img class="bg" src="${img(v ? 'hale-4-tall' : 'hale-4')}">
       <h1 class="abs" data-copy style="left:44px;top:${v ? 352 : 54}px;font-size:${v ? 196 : 200}px;white-space:nowrap;color:#FBC1C5">First three<br>are on us.</h1>
       <div class="abs" data-copy style="${v ? 'left:52px;top:256px' : 'right:48px;top:72px'}">${v ? logo('#FDDF3C', 82) : '<span class="h" style="font-size:78px;color:#FDDF3C;display:block;text-align:right">Hale &amp;<br>Heavy</span>'}</div>
-      <p class="abs s" data-copy style="${v ? 'left:52px;top:1650px;width:900px;font-size:48px' : 'left:48px;bottom:36px;width:520px;font-size:41px;z-index:2'};color:#fff">Three coached sessions. No card, no lycra.</p>
-      ${v ? '' : '<div class="abs" style="left:0;right:0;bottom:0;height:170px;background:#1A2FC4"></div><div class="abs" data-copy style="right:48px;bottom:48px;font-size:38px"><span class="btn" style="background:#FDDF3C;color:#1A2FC4">Pick a Tuesday</span></div>'}`; },
+      <p class="abs s" data-copy style="${v ? 'left:65px;top:1414px;width:560px;font-size:42px;z-index:2' : 'left:48px;bottom:36px;width:520px;font-size:41px;z-index:2'};color:#fff">Three coached sessions. No card, no mirrors.</p>
+      ${v ? '<div class="abs" style="left:0;right:0;top:1392px;bottom:0;background:#1A2FC4"></div><div class="abs" data-copy style="right:65px;top:1424px;font-size:42px"><span class="btn" style="background:#FDDF3C;color:#1A2FC4">Pick a Tuesday</span></div>' : '<div class="abs" style="left:0;right:0;bottom:0;height:170px;background:#1A2FC4"></div><div class="abs" data-copy style="right:48px;bottom:48px;font-size:38px"><span class="btn" style="background:#FDDF3C;color:#1A2FC4">Pick a Tuesday</span></div>'}`; },
   },
 };

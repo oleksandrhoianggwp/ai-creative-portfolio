@@ -31,7 +31,7 @@ function shoot(s, attempt = 1) {
 }
 await Promise.all(Array.from({ length: workers }, async () => {
   while (queue.length) {
-    const i = queue.findIndex(s => !s.reference || (exists(s.reference) && !queue.some(q => q.id === s.reference)));
+    const i = queue.findIndex(s => !s.reference || (exists(s.reference) && !queue.some(q => q !== s && q.id === s.reference)));
     if (i < 0) { await new Promise(r => setTimeout(r, 4000)); continue; }
     await shoot(queue.splice(i, 1)[0]);
   }

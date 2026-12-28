@@ -1,0 +1,6 @@
+// Link preview image, 1200x630, from finished ads.
+import { chromium } from 'playwright'; import path from 'node:path'; import fs from 'node:fs'; import { pathToFileURL } from 'node:url';
+const r = import.meta.dirname, u = p => pathToFileURL(path.join(r, p)).href, f = path.join(r, 'out/.html/og.html');
+fs.writeFileSync(f, `<!doctype html><meta charset=utf-8><link rel=stylesheet href="${u('node_modules/@fontsource-variable/mona-sans/wdth.css')}"><style>*{margin:0}body{width:1200px;height:630px;background:#D9D7E8;color:#22123A;font-family:'Mona Sans Variable';overflow:hidden;position:relative}h1{position:absolute;left:48px;top:40px;font-size:74px;line-height:.95;font-weight:800;font-stretch:125%;letter-spacing:-.035em}img{position:absolute;top:236px;height:470px}</style><h1>Oleksandr Hoian<br>makes ads with AI.</h1>${['redtip-1', 'tenpast-4', 'hale-2'].map((a, i) => `<img src="${u(`out/webp/${a}_4x5.webp`)}" style="left:${48 + i * 392}px;width:376px">`).join('')}`);
+const b = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {}), p = await b.newPage({ viewport: { width: 1200, height: 630 } });
+await p.goto(pathToFileURL(f).href); await p.evaluate(() => document.fonts.ready); await p.screenshot({ path: path.join(r, '../public/og.jpg'), type: 'jpeg', quality: 88 }); await b.close();

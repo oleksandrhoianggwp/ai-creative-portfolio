@@ -8,3 +8,10 @@ studio/out/.html
 studio/out/png
 *.log
 .tmp
+
+# Responsive derivatives, regenerated with npm run images
+public/ads/
+public/photo/
+src/images.generated.json
+test-results/
+playwright-report/

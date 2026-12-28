@@ -15,13 +15,13 @@ export const ads = {
     formats: ['4x5', '9x16'],
     html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('truce-1-tall')}">
       <h1 class="abs" data-copy style="left:60px;top:276px;font-size:132px;width:980px">You don’t need another acid.</h1>
-      <p class="abs" data-copy style="left:66px;top:566px;font-size:44px;font-weight:650;width:900px">You need one balm and two quiet weeks.</p>
-      <div class="abs" data-copy style="left:60px;top:652px;font-size:38px"><span class="pill">The Barrier Balm, $38</span></div>
+      <p class="abs" data-copy style="left:66px;top:566px;font-size:44px;font-weight:650;width:900px">You need one balm and some peace.</p>
+      <div class="abs" data-copy style="left:60px;top:652px;font-size:38px"><span class="pill">Shop The Barrier Balm, $38</span></div>
       ${pack(769, 1368, 70)}` : `<img class="bg" src="${img('truce-1')}">
       <h1 class="abs" data-copy style="left:60px;top:64px;font-size:132px;width:980px">You don’t need another acid.</h1>
-      <p class="abs" data-copy style="left:66px;top:350px;font-size:42px;font-weight:650;width:900px">You need one balm and two quiet weeks.</p>
+      <p class="abs" data-copy style="left:66px;top:350px;font-size:42px;font-weight:650;width:900px">You need one balm and some peace.</p>
       ${pack(787, 1042, 78)}
-      <div class="abs" data-copy style="left:60px;bottom:56px;font-size:36px"><span class="pill">The Barrier Balm, $38</span></div>`,
+      <div class="abs" data-copy style="left:60px;bottom:56px;font-size:36px"><span class="pill">Shop The Barrier Balm, $38</span></div>`,
   },
   'truce-2': {
     formats: ['4x5', '1x1'],
@@ -36,8 +36,8 @@ export const ads = {
       <svg class="ink" viewBox="0 0 1080 1350"><path d="M112 596C130 660 250 690 392 676"/><path d="M930 806C860 800 770 770 690 735"/><path d="M236 1040C250 960 330 890 440 850"/><path d="M790 1050C770 980 700 900 600 800"/></svg>
       <div class="call" data-copy style="left:60px;top:532px"><b>Oat</b></div>
       <div class="call" data-copy style="left:900px;top:820px"><b>Shea</b></div>
-      <div class="call" data-copy style="left:60px;top:1058px;width:420px"><b>Ceramides</b>The mortar between skin cells.</div>
-      <div class="call" data-copy style="left:640px;top:1066px;width:400px"><b>Squalane</b>Slip, without the shine.</div>
+      <div class="call" data-copy style="left:60px;top:1058px;width:420px"><b>Ceramides</b></div>
+      <div class="call" data-copy style="left:640px;top:1066px;width:400px"><b>Squalane</b></div>
       <div class="abs" data-copy style="left:60px;bottom:46px">${logo('#F9CF3A', 60)}</div>
       <p class="abs" data-copy style="right:60px;bottom:52px;color:#F9CF3A;font-size:33px;font-weight:600">The Barrier Balm, 50 ml, $38</p>`,
   },
@@ -64,7 +64,8 @@ export const ads = {
       <p class="abs" data-copy style="left:56px;top:700px;font-size:37px;font-weight:650;line-height:1.2">The Barrier<br>Balm, $38</p>
       <div class="abs" data-copy style="left:52px;top:1130px">${logo('#5A1020', 84)}</div>` : `<img class="bg" src="${img('truce-4')}" style="top:-70px">
       <h1 class="abs" data-copy style="left:48px;top:60px;font-size:102px;white-space:nowrap">Your<br>face<br>called.</h1>
-      <div class="abs" style="left:0;right:0;bottom:0;height:262px;background:#5A1020;color:#F9CF3A"><h1 class="abs" data-copy style="left:48px;top:44px;font-size:86px;white-space:nowrap">It wants a night off.</h1>
-      <p class="abs" data-copy style="left:52px;bottom:46px;font-size:35px;font-weight:600">One balm instead of the whole shelf. $38.</p><div class="abs" data-copy style="right:52px;bottom:42px">${logo('#F9CF3A', 58)}</div></div>`,
+      <div class="abs" style="left:0;right:0;bottom:0;height:296px;background:#6B0219;color:#F9CF3A;overflow:hidden"><img class="abs" src="${img('truce-3b')}" style="width:500px;left:590px;top:-164px;-webkit-mask:linear-gradient(90deg,transparent,#000 14%)">${pack(834, 188, 49)}
+      <h1 class="abs" data-copy style="left:48px;top:44px;font-size:88px;white-space:nowrap">It wants<br>a night off.</h1>
+      <p class="abs" data-copy style="left:52px;bottom:34px;font-size:35px;font-weight:600">The Barrier Balm, $38</p></div>`,
   },
 };

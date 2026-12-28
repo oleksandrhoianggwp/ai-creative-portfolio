@@ -36,7 +36,7 @@
      "angle": "Problem and solution",
      "headline": "You don’t need another acid.",
      "why": "The headline names the habit, not the skin type. The eye reads the mess first and lands on the only saturated object.",
-     "test": "Against truce-4: does naming the culprit beat naming the feeling?"
+     "test": "Against the portrait: does naming the culprit beat naming the feeling?"
     },
     {
      "id": "truce-2",
@@ -71,7 +71,7 @@
      ],
      "angle": "Editorial portrait",
      "headline": "Your face called. It wants a night off.",
-     "why": "Visible redness, pores and a stripe of unblended balm. The look on her face is the hook.",
+     "why": "Freckles, pores and a stripe of unblended balm. The look on her face is the hook.",
      "test": "Portrait against product-only for cold traffic."
     }
    ],
@@ -140,7 +140,7 @@
      ],
      "angle": "Offer",
      "headline": "Your first tin: $9",
-     "why": "The price is the picture. One cup, one number, the terms in plain words underneath.",
+     "why": "The price is the picture. The whole range stands next to it and the terms sit underneath in plain words.",
      "test": "$9 first tin against half price."
     },
     {
@@ -152,7 +152,7 @@
      ],
      "angle": "Lifestyle",
      "headline": "Nobody else is up.",
-     "why": "For the person who already loves the early hour. Product small, mood large.",
+     "why": "For the person who already loves the early hour. One tin waits for the first bus, so the product is the character.",
      "test": "With and without the time printed in the headline."
     }
    ],
@@ -197,7 +197,7 @@
      ],
      "angle": "Editorial",
      "headline": "outside is the forecast.",
-     "why": "The word stands behind him like weather. The figure is cut out of the photograph so type and jacket share one space.",
+     "why": "The word stands behind the figure like weather. The figure is cut out of the photograph so type and jacket share one space.",
      "test": "Person first against fabric first."
     },
     {
@@ -209,8 +209,8 @@
      ],
      "angle": "Benefit",
      "headline": "It can’t get in.",
-     "why": "No diagram needed: the beads are the proof. Specs stay at caption size.",
-     "test": "Benefit headline against “20K waterproof”."
+     "why": "A dry hand coming out of a wet sleeve is the whole argument. Specs stay at caption size.",
+     "test": "Benefit headline against “20,000 mm waterproof”."
     },
     {
      "id": "mizzle-3",
@@ -300,7 +300,7 @@
      ],
      "angle": "Benefit",
      "headline": "The sun gets to the table around four.",
-     "why": "Orientation is a spec nobody reads. Light on a table is not.",
+     "why": "Orientation is a spec nobody reads. The cat has already found the best spot in the flat.",
      "test": "Time-specific line against “South-west facing”."
     },
     {
@@ -369,8 +369,8 @@
       "9x16"
      ],
      "angle": "Problem and solution",
-     "headline": "Month-end shouldn’t come with pizza.",
-     "why": "Anyone who has closed the books at nine in the evening knows this desk.",
+     "headline": "In case of month-end.",
+     "why": "A pillow, a toothbrush and a sleep mask behind glass. Finance teams will not need it explained.",
      "test": "Humour against hours saved."
     },
     {
@@ -414,7 +414,7 @@
    "font": "Bricolage Grotesque Variable",
    "line": "Strength coaching from fifty up.",
    "audience": "People 50 to 70 in the US and UK who never felt a gym was for them.",
-   "job": "Book the first free session.",
+   "job": "Book the three free sessions.",
    "idea": "Fitness ads talk to people who already train. These talk to someone who lost to a jar of gherkins, and make winning look ordinary.",
    "system": "Cobalt, chalk pink and lemon, colours the category leaves alone. Condensed, friendly, loud. Skin is never retouched.",
    "palette": [
@@ -439,7 +439,7 @@
      ],
      "angle": "Benefit",
      "headline": "Carry your own suitcase at eighty.",
-     "why": "The goal is not a body, it is a train platform. She looks like she would do it now.",
+     "why": "The goal is not a body, it is a train platform. Two suitcases, no fuss, ordinary clothes.",
      "test": "Future self against today’s small defeat."
     },
     {

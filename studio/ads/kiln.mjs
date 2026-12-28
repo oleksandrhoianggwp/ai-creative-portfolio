@@ -1,14 +1,14 @@
 const logo = (c, s) => `<span style="font:400 ${s}px/1 'Young Serif';letter-spacing:-.02em;color:${c};white-space:nowrap">Kiln Yard</span>`;
-// 74 m2 plan, drawn to scale: 100 units = 1 m
+// 74 m2 plan, drawn to scale: 100 units = 1 m. One door per room, no swing meets another.
 export const plan = (c, sofa, labels = true) => `<g fill="none" stroke="${c}" stroke-width="5" stroke-linejoin="round">
   <path stroke-width="22" stroke-linecap="square" d="M0 0H1060V700H0Z"/>
-  <g stroke-width="13"><path d="M470 0V205M470 300V320M470 480V700M0 320H100M195 320H300M385 320H470M250 320V360M250 445V500M0 500H250M250 500H290M380 500H470"/></g>
-  <g stroke="${sofa.bg}" stroke-width="24" stroke-linecap="butt"><path d="M110 0H250M0 560V650M500 0H590M620 700H760M850 700H990M1060 250V410M1060 480V620M300 700H400M0 120V210"/></g>
-  <g stroke-width="4"><path d="M110 -9H250M110 9H250M-9 560V650M9 560V650M620 691H760M620 709H760M850 691H990M850 709H990M1051 250V410M1069 250V410M1051 480V620M1069 480V620M300 691H400M300 709H400M-9 120V210M9 120V210"/></g>
-  <path d="M470 205A95 95 0 0 0 375 300H470M100 320A95 95 0 0 1 195 415V320M300 320A85 85 0 0 0 385 235V320M250 360A85 85 0 0 0 165 445H250M290 500A90 90 0 0 1 380 590V500"/>
-  <path d="M500 0V90A90 90 0 0 0 590 0M640 11V80H1049M700 22h70v46h-70zM860 45a13 13 0 1 0 .1 0M900 45a13 13 0 1 0 .1 0M960 80V11"/>
-  <path d="M60 40H230V240H60ZM60 95H230M75 50H140V85H75ZM150 50H215V85H150ZM24 535H230V680H24ZM80 535V680M34 545H70V602H34ZM34 613H70V670H34ZM405 520H455V680H405ZM405 600H455" stroke-width="4"/>
-  <path d="M20 345H105V480H20ZM35 360H90V465H35ZM130 440h55v45h-55zM150 345a26 20 0 1 0 .1 0" stroke-width="4"/>
+  <g stroke-width="13"><path d="M470 0V290M470 410V700M0 270H360M450 270H470M0 430H360M450 430H470M230 270V325M230 410V430"/></g>
+  <g stroke="${sofa.bg}" stroke-width="24" stroke-linecap="butt"><path d="M90 0H250M500 0H590M0 320V380M0 500V545M240 700H370M620 700H760M850 700H990M1060 250V410M1060 480V620"/></g>
+  <g stroke-width="4"><path d="M90 -9H250M90 9H250M-9 320V380M9 320V380M-9 500V545M9 500V545M240 691H370M240 709H370M620 691H760M620 709H760M850 691H990M850 709H990M1051 250V410M1069 250V410M1051 480V620M1069 480V620"/></g>
+  <path d="M450 270V180A90 90 0 0 0 360 270M450 430V520A90 90 0 0 1 360 430M230 410H315A85 85 0 0 0 230 325M500 0V90A90 90 0 0 0 590 0"/>
+  <path d="M640 11V76H1049M700 22h70v42h-70zM860 43a13 13 0 1 0 .1 0M900 43a13 13 0 1 0 .1 0M960 76V11"/>
+  <path d="M16 50H216V220H16ZM68 50V220M26 62H60V128H26ZM26 142H60V208H26ZM300 14H456V66H300ZM378 14V66M16 566H216V686H16ZM68 566V686M26 592H60V660H26ZM396 556H458V688H396ZM396 622H458M256 640H346V686H256Z" stroke-width="4"/>
+  <path d="M16 284H106V416H16ZM28 296H94V404H28ZM138 284H204V326H138ZM150 293H192V317H150ZM138 404H182V418H138ZM160 352a18 25 0 1 0 .1 0" stroke-width="4"/>
   <circle cx="650" cy="240" r="62"/><path d="M632 152h36M632 328h36M562 222v36M738 222v36" stroke-width="12" stroke-linecap="round"/></g>
   ${labels ? sofa.html : ''}`;
 export const sofaAt = (x, y, r, fill, stroke) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-105" y="-46" width="210" height="92" rx="14" fill="${fill}" stroke="${stroke}" stroke-width="5" ${fill === 'none' ? 'stroke-dasharray="14 11"' : ''}/><path d="M-80 -20H80V46M-80 -20V46M0 -20V46" fill="none" stroke="${stroke}" stroke-width="4" ${fill === 'none' ? 'stroke-dasharray="14 11"' : ''}/></g>`;
@@ -23,39 +23,35 @@ export const ads = {
     html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('kiln-1-tall')}">
       <div class="abs" data-copy style="left:58px;top:256px">${logo('#F3EAD8', 64)}</div>
       <h1 class="abs" data-copy style="left:56px;top:352px;font-size:90px;white-space:nowrap">They fired bricks<br>here. You’d just be<br>making dinner.</h1>
-      <p class="abs s" data-copy style="left:60px;top:1600px;width:700px;font-size:42px">42 homes in a former brickworks. Ghent, by the water.</p>` : `<img class="bg" src="${img('kiln-1')}">
+      <p class="abs s" data-copy style="left:60px;top:646px;font-size:40px;white-space:nowrap">42 homes in a former brickworks in Ghent.</p>
+      <div class="abs" data-copy style="right:65px;top:1426px;font-size:38px"><span class="btn">See the homes</span></div>` : `<img class="bg" src="${img('kiln-1')}">
       <h1 class="abs" data-copy style="left:56px;top:54px;font-size:91px;white-space:nowrap">They fired bricks<br>here. You’d just be<br>making dinner.</h1>
       <div class="abs" data-copy style="left:58px;bottom:60px">${logo('#F3EAD8', 64)}</div>
-      <p class="abs s" data-copy style="right:56px;bottom:50px;font-size:35px;text-align:right">42 homes in a former brickworks.<br>Ghent, by the water.</p>`,
+      <p class="abs s" data-copy style="left:60px;top:346px;font-size:36px">42 homes in a former brickworks in Ghent.</p>
+      <div class="abs" data-copy style="right:56px;bottom:52px;font-size:35px"><span class="btn">See the homes</span></div>`,
   },
   'kiln-2': {
     formats: ['4x5', '9x16'],
-    html: f => `${f === '9x16' ? `<style>.f9x16 h1{top:350px!important}.f9x16 svg{top:690px!important}.f9x16 .end{top:1470px;bottom:auto!important;width:900px!important;font-size:46px!important}.f9x16 .cta{display:none}</style><div class="abs" data-copy style="left:58px;top:256px">${logo('#F3EAD8', 64)}</div>` : ''}<h1 class="abs" data-copy style="left:56px;top:58px;font-size:140px;white-space:nowrap">Where would<br>the sofa go?</h1>
-      <svg class="abs" style="left:0;top:384px" width="1080" height="700" viewBox="-40 -30 1140 760">${plan('#F3EAD8', { bg: '#0E4637', html: `${sofaAt(780, 610, 0, '#D9552F', '#F3EAD8')}${sofaAt(565, 480, -90, 'none', '#F3EAD8')}${sofaAt(960, 330, 90, 'none', '#F3EAD8')}<g font-family="Young Serif" font-size="38" fill="#F3EAD8"><text x="722" y="540">Here?</text><text x="630" y="470">Here?</text><text x="838" y="210">Or here?</text></g>` })}</svg>
+    html: f => `${f === '9x16' ? `<style>.f9x16 h1{top:340px!important}.f9x16 svg{top:640px!important;left:54px!important;width:972px!important;height:640px!important}.f9x16 .end{top:1310px;bottom:auto!important;width:900px!important;font-size:44px!important}.f9x16 .cta{top:1440px;bottom:auto!important;left:58px;right:auto!important}</style><div class="abs" data-copy style="left:58px;top:256px">${logo('#F3EAD8', 64)}</div>` : ''}<h1 class="abs" data-copy style="left:56px;top:58px;font-size:140px;white-space:nowrap">Where would<br>the sofa go?</h1>
+      <svg class="abs" style="left:0;top:384px" width="1080" height="700" viewBox="-40 -30 1140 760">${plan('#F3EAD8', { bg: '#0E4637', html: `${sofaAt(780, 635, 180, '#D9552F', '#F3EAD8')}${sofaAt(535, 560, -90, 'none', '#F3EAD8')}${sofaAt(990, 330, 90, 'none', '#F3EAD8')}<g font-family="Young Serif" font-size="38" fill="#F3EAD8"><text x="898" y="650">Here?</text><text x="600" y="545">Here?</text><text x="868" y="208">Or here?</text></g>` })}</svg>
       <p class="abs s end" data-copy style="left:58px;bottom:54px;width:560px;font-size:37px">Home 17, 74 m², two bedrooms.<br>Get all 42 floor plans by email.</p>
       <div class="abs cta" data-copy style="right:56px;bottom:58px;font-size:36px"><span class="btn">Send me the plans</span></div>`,
   },
   'kiln-3': {
-    formats: ['4x5'],
-    html: (f, img) => `<img class="bg" src="${img('kiln-3')}">
-      <h1 class="abs" data-copy style="left:330px;top:52px;font-size:86px;white-space:nowrap;color:#0D1F17">The sun gets<br>to the table<br>around four.</h1>
-      <div class="abs" data-copy style="left:56px;bottom:52px">${logo('#F3EAD8', 66)}</div>
-      <p class="abs s" data-copy style="right:56px;bottom:50px;font-size:35px;text-align:right">South-west homes, Ghent.<br>Viewings on Saturdays.</p>`,
+    formats: ['4x5', '9x16'],
+    html: (f, img) => { const v = f === '9x16'; return `<img class="bg" src="${img(v ? 'kiln-3-tall' : 'kiln-3')}">
+      <h1 class="abs" data-copy style="left:0;right:0;top:${v ? 356 : 74}px;font-size:${v ? 118 : 116}px;text-align:center;white-space:nowrap">The sun gets<br>to the table<br>around four.</h1>
+      <div class="abs" data-copy style="${v ? 'left:0;right:0;text-align:center;top:256px' : 'left:56px;bottom:50px'}">${logo('#F3EAD8', v ? 62 : 64)}</div>
+      ${v ? '<div class="abs" data-copy style="left:0;right:0;top:1420px;text-align:center;font-size:38px"><span class="btn">See the south-west homes</span></div>' : '<div class="abs" data-copy style="right:56px;bottom:46px;font-size:35px"><span class="btn">See the south-west homes</span></div>'}`; },
   },
   'kiln-4': {
     formats: ['4x5', '9x16', '1x1'],
-    html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('kiln-4-tall')}">
-      <svg class="abs" style="left:306px;top:770px;mix-blend-mode:multiply;opacity:.72;transform:rotate(-12deg)" width="440" height="309" viewBox="-40 -30 1140 760">${plan('#3b4a44', { bg: '#fff', html: '' }, false)}</svg>
-      <div class="abs" data-copy style="left:58px;top:250px">${logo('#F3EAD8', 60)}</div>
-      <h1 class="abs" data-copy style="left:56px;top:334px;font-size:112px;white-space:nowrap">Stop viewing<br>flats on your<br>lunch break.</h1>
-      <p class="abs s" data-copy style="left:60px;top:1470px;width:800px;font-size:46px">Take a 20-minute video tour, live with an agent, after dinner.</p>` : f === '1x1' ? `<img class="bg" src="${img('kiln-4')}" style="height:1350px;top:-196px">
-      <svg class="abs" style="left:290px;top:404px;mix-blend-mode:multiply;opacity:.72;transform:rotate(-13deg)" width="470" height="330" viewBox="-40 -30 1140 760">${plan('#3b4a44', { bg: '#fff', html: '' }, false)}</svg>
-      <h1 class="abs" data-copy style="left:52px;top:40px;font-size:104px;white-space:nowrap">Stop viewing<br>flats on your<br>lunch break.</h1>
-      <p class="abs s" data-copy style="right:52px;top:128px;width:270px;font-size:34px;text-align:right">20-minute<br>video tour</p>
-      <div class="abs" data-copy style="right:50px;top:46px">${logo('#F3EAD8', 60)}</div>` : `<img class="bg" src="${img('kiln-4')}">
-      <svg class="abs" style="left:290px;top:600px;mix-blend-mode:multiply;opacity:.72;transform:rotate(-13deg)" width="470" height="330" viewBox="-40 -30 1140 760">${plan('#3b4a44', { bg: '#fff', html: '' }, false)}</svg>
-      <h1 class="abs" data-copy style="left:56px;top:62px;font-size:128px;white-space:nowrap">Stop viewing<br>flats on your<br>lunch break.</h1>
-      <div class="abs" data-copy style="left:56px;top:486px;font-size:35px"><span class="btn">Book a 20-minute video tour</span></div>
-      <div class="abs" data-copy style="right:52px;bottom:44px">${logo('#F3EAD8', 62)}</div>`,
+    html: (f, img) => { const v = f === '9x16', q = f === '1x1', id = v ? 'kiln-4-tall' : 'kiln-4', at = q ? 'height:1350px;top:-120px' : '', [x, y, w, r] = v ? [330, 776, 420, -12] : q ? [318, 474, 436, -13] : [318, 594, 436, -13]; return `<img class="bg" src="${img(id)}" style="${at}">
+      <svg class="abs" style="left:${x}px;top:${y}px;mix-blend-mode:multiply;opacity:.72;transform:rotate(${r}deg)" width="${w}" height="${w * .702}" viewBox="-40 -30 1140 760">${plan('#3b4a44', { bg: '#fff', html: '' }, false)}</svg>
+      <img class="bg" src="${img(id + '-over')}" style="${at}">
+      ${v ? `<div class="abs" data-copy style="left:58px;top:250px">${logo('#F3EAD8', 60)}</div>` : ''}
+      <h1 class="abs" data-copy style="left:56px;top:${v ? 330 : q ? 40 : 62}px;font-size:${v ? 112 : q ? 104 : 128}px;white-space:nowrap">Stop viewing<br>flats on your<br>lunch break.</h1>
+      <div class="abs" data-copy style="${v ? 'left:58px;top:1424px;font-size:40px' : q ? 'left:56px;top:372px;font-size:33px' : 'left:56px;top:486px;font-size:35px'}"><span class="btn">Book a 20-minute video tour</span></div>
+      ${v ? '' : `<div class="abs" data-copy style="right:56px;${q ? 'top:58px' : 'bottom:44px'}">${logo('#F3EAD8', q ? 48 : 62)}</div>`}`; },
   },
 };

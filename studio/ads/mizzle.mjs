@@ -1,33 +1,30 @@
 const logo = (c, s) => `<span style="font:900 ${s}px/.8 'Darker Grotesque Variable';letter-spacing:-.05em;color:${c}">mizzle</span>`;
 export const css = `
 body{font-family:'Darker Grotesque Variable';color:#fff;background:#8F9693}
-h1,.xl{font-weight:900;letter-spacing:-.06em;line-height:.68}
+h1,.xl{font-weight:900;letter-spacing:-.05em;line-height:.68}
 .t{font-weight:700;font-size:46px;line-height:1.0;letter-spacing:-.01em}
 `;
 export const ads = {
   'mizzle-1': {
     formats: ['4x5', '9x16'],
     html: (f, img) => f === '9x16' ? `<img class="bg" src="${img('mizzle-1-tall')}">
-      <h1 class="abs" data-copy style="left:28px;top:404px;font-size:404px;white-space:nowrap">outside</h1>
+      <h1 class="abs" data-copy style="left:62px;top:330px;font-size:372px;white-space:nowrap">outside</h1>
       <img class="bg" src="${img('mizzle-1-tall-cut')}">
-      <p class="abs t" data-copy style="left:46px;top:726px;font-size:66px;line-height:.86">is the<br>forecast.</p>
-      <div class="abs" data-copy style="left:46px;top:1160px">${logo('#fff', 100)}</div>
-      <p class="abs t" data-copy style="right:46px;top:1140px;text-align:right">The Standing<br>Shell, $190</p>` : `<img class="bg" src="${img('mizzle-1')}">
-      <h1 class="abs" data-copy style="left:28px;top:92px;font-size:404px;white-space:nowrap">outside</h1>
+      <p class="abs t" data-copy style="left:68px;top:640px;font-size:66px;line-height:.86">is the<br>forecast.</p>
+      <div class="abs" data-copy style="left:68px;top:1160px">${logo('#fff', 100)}</div>
+      <p class="abs t" data-copy style="right:68px;top:1140px;text-align:right">The Standing<br>Shell, $190</p>` : `<img class="bg" src="${img('mizzle-1')}">
+      <h1 class="abs" data-copy style="left:44px;top:34px;font-size:392px;white-space:nowrap">outside</h1>
       <img class="bg" src="${img('mizzle-1-cut')}">
-      <p class="abs t" data-copy style="left:46px;top:404px;font-size:62px;line-height:.86">is the<br>forecast.</p>
+      <p class="abs t" data-copy style="left:52px;top:342px;font-size:62px;line-height:.86">is the<br>forecast.</p>
       <div class="abs" data-copy style="left:46px;bottom:58px">${logo('#fff', 96)}</div>
       <p class="abs t" data-copy style="right:46px;bottom:46px;text-align:right">The Standing Shell<br>$190</p>`,
   },
   'mizzle-2': {
     formats: ['4x5', '1x1'],
-    html: (f, img) => f === '1x1' ? `<img class="bg" src="${img('mizzle-2')}" style="height:1350px;top:-110px">
-      <h1 class="abs" data-copy style="left:40px;top:600px;font-size:264px;white-space:nowrap">It can’t<br>get in.</h1>
-      <p class="abs t" data-copy style="right:48px;top:780px;width:330px;text-align:right;font-size:42px">20K waterproof. Every seam taped.</p>
-      <div class="abs" data-copy style="right:48px;bottom:52px">${logo('#fff', 96)}</div>` : `<img class="bg" src="${img('mizzle-2')}">
-      <h1 class="abs" data-copy style="left:40px;top:800px;font-size:290px;white-space:nowrap">It can’t<br>get in.</h1>
-      <p class="abs t" data-copy style="right:48px;top:1052px;width:330px;text-align:right;font-size:43px">20K waterproof. Every seam taped.</p>
-      <div class="abs" data-copy style="right:48px;bottom:58px">${logo('#fff', 96)}</div>`,
+    html: (f, img) => { const q = f === '1x1'; return `<img class="bg" src="${img('mizzle-2')}" style="${q ? 'height:1350px;top:-150px' : ''}">
+      <h1 class="abs" data-copy style="left:44px;top:${q ? 672 : 846}px;font-size:${q ? 244 : 290}px;white-space:nowrap">It can’t<br>get in.</h1>
+      <p class="abs t" data-copy style="right:52px;top:${q ? 140 : 160}px;text-align:right;font-size:42px">The Standing Shell, $190<br>20,000 mm waterproof<br>Every seam taped</p>
+      <div class="abs" data-copy style="right:52px;top:${q ? 44 : 60}px">${logo('#fff', 96)}</div>`; },
   },
   'mizzle-3': {
     formats: ['4x5'],
@@ -37,15 +34,11 @@ export const ads = {
   },
   'mizzle-4': {
     formats: ['9x16', '4x5'],
-    html: (f, img) => f === '4x5' ? `<img class="bg" src="${img('mizzle-4')}" style="height:1920px;top:-400px">
-      <h1 class="abs" data-copy style="left:36px;top:36px;font-size:330px;white-space:nowrap">Friday<br>10:00</h1>
-      <img class="bg" src="${img('mizzle-4-cut')}" style="height:1920px;top:-400px">
-      <p class="abs t" data-copy style="left:46px;bottom:46px;font-size:54px;line-height:.9">Drop 02.<br>120 shells,<br>one colour.</p>
-      <div class="abs" data-copy style="right:46px;bottom:58px">${logo('#fff', 104)}</div>` : `<img class="bg" src="${img('mizzle-4')}">
-      <h1 class="abs" data-copy style="left:44px;top:362px;font-size:330px;white-space:nowrap">Friday<br>10:00</h1>
-      <img class="bg" src="${img('mizzle-4-cut')}">
-      <p class="abs t" data-copy style="left:58px;top:1290px;font-size:62px;line-height:.9">Drop 02.<br>120 shells,<br>one colour.</p>
-      <p class="abs t" data-copy style="right:58px;top:1290px;font-size:62px;line-height:.9;text-align:right">Get the link<br>before it’s<br>public.</p>
-      <div class="abs" data-copy style="left:56px;top:262px">${logo('#fff', 104)}</div>`,
+    html: (f, img) => { const v = f === '9x16', y = v ? '' : 'height:1920px;top:-430px'; return `<img class="bg" src="${img('mizzle-4')}" style="${y}">
+      ${v ? '<h1 class="abs" data-copy style="left:58px;top:352px;font-size:322px;line-height:.7;white-space:nowrap">10:00<br>Friday</h1>' : '<h1 class="abs" data-copy style="left:38px;top:4px;font-size:446px;line-height:.7;white-space:nowrap">10:00</h1><h1 class="abs" data-copy style="left:46px;top:372px;font-size:132px;white-space:nowrap">Friday</h1>'}
+      <img class="bg" src="${img('mizzle-4-cut')}" style="${y}">
+      <p class="abs t" data-copy style="${v ? 'left:68px;top:1250px;font-size:58px' : 'left:46px;bottom:46px;font-size:52px'};line-height:.9">Drop 02.<br>120 shells,<br>one colour.<br>$190</p>
+      <div class="abs" data-copy style="${v ? 'right:68px;top:1396px' : 'right:46px;bottom:58px'}"><span style="display:inline-block;background:#fff;color:#23282B;font-weight:800;font-size:${v ? 54 : 50}px;line-height:1;padding:.42em .7em .56em">Join the list</span></div>
+      <div class="abs" data-copy style="${v ? 'left:68px;top:262px' : 'right:46px;top:396px'}">${logo('#fff', 100)}</div>`; },
   },
 };
