@@ -1,0 +1,559 @@
+{
+ "campaigns": [
+  {
+   "slug": "truce",
+   "brand": "Truce",
+   "sector": "Skincare",
+   "ground": "#F2ABA3",
+   "ink": "#5A1020",
+   "accent": "#F9CF3A",
+   "font": "Caprasimo",
+   "line": "One balm for skin that has been overdone.",
+   "audience": "Women 25 to 40 in the US and UK who own six actives and now have red, tight skin.",
+   "job": "First order of a single $38 product.",
+   "idea": "Skincare ads usually sell one more step. Truce sells fewer. The clutter of the bathroom shelf is the villain, and the yellow jar is the only calm thing in the frame.",
+   "system": "Butter yellow, oxblood and bathroom pink. Caprasimo is round and a little stubborn, like the tone of voice. Hard flash keeps it out of spa territory.",
+   "palette": [
+    "#F9CF3A",
+    "#5A1020",
+    "#F2ABA3",
+    "#6B0219"
+   ],
+   "pack": "truce-pack",
+   "raw": [
+    "truce-1",
+    "truce-2",
+    "truce-4"
+   ],
+   "ads": [
+    {
+     "id": "truce-1",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Problem and solution",
+     "headline": "You don’t need another acid.",
+     "why": "The headline names the habit, not the skin type. The eye reads the mess first and lands on the only saturated object.",
+     "test": "Against truce-4: does naming the culprit beat naming the feeling?"
+    },
+    {
+     "id": "truce-2",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "1x1"
+     ],
+     "angle": "Product breakdown",
+     "headline": "Four things in it. There is no fifth.",
+     "why": "A short ingredient list is the claim, so the callouts point straight into the balm and nothing else is on the page.",
+     "test": "Same layout with the price moved into the headline."
+    },
+    {
+     "id": "truce-3",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "1x1"
+     ],
+     "angle": "Us and them",
+     "headline": "Nine steps. One.",
+     "why": "A comparison ad without ticks and crosses. Grey against red does the arguing.",
+     "test": "Order of the halves: product on top for warm audiences."
+    },
+    {
+     "id": "truce-4",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Editorial portrait",
+     "headline": "Your face called. It wants a night off.",
+     "why": "Visible redness, pores and a stripe of unblended balm. The look on her face is the hook.",
+     "test": "Portrait against product-only for cold traffic."
+    }
+   ]
+  },
+  {
+   "slug": "tenpast",
+   "brand": "Tenpast",
+   "sector": "Specialty coffee",
+   "ground": "#F26A1B",
+   "ink": "#3A1540",
+   "accent": "#FFF3DD",
+   "font": "Barlow Condensed",
+   "line": "Coffee roasted for a time of day.",
+   "audience": "Home brewers 25 to 45 who like good coffee and do not want homework.",
+   "job": "Start a tin subscription.",
+   "idea": "Tasting notes make people feel tested. Everyone knows what time it is. Three tins, three times, always ten past.",
+   "system": "Each time of day owns a colour and a kind of light. The tins carry nothing but the time, so the range can grow without a redesign.",
+   "palette": [
+    "#F26A1B",
+    "#1FA7A0",
+    "#4A1D4F",
+    "#FFC98F"
+   ],
+   "pack": "tenpast-pack",
+   "raw": [
+    "tenpast-pack",
+    "tenpast-2",
+    "tenpast-4"
+   ],
+   "ads": [
+    {
+     "id": "tenpast-1",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Product range",
+     "headline": "What time do you drink it?",
+     "why": "The question sorts the buyer before the shop does. Three painted sets keep the products apart without boxes.",
+     "test": "Question headline against “Coffee by the clock”."
+    },
+    {
+     "id": "tenpast-2",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Problem and solution",
+     "headline": "3 pm coffee. 3 am ceiling.",
+     "why": "Two short lines, one bad night. The decaf tin sits where the phone usually does.",
+     "test": "Night scene against a daytime desk."
+    },
+    {
+     "id": "tenpast-3",
+     "main": "1x1",
+     "formats": [
+      "1x1",
+      "4x5"
+     ],
+     "angle": "Offer",
+     "headline": "Your first tin: $9",
+     "why": "The price is the picture. One cup, one number, the terms in plain words underneath.",
+     "test": "$9 first tin against half price."
+    },
+    {
+     "id": "tenpast-4",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Lifestyle",
+     "headline": "Nobody else is up.",
+     "why": "For the person who already loves the early hour. Product small, mood large.",
+     "test": "With and without the time printed in the headline."
+    }
+   ]
+  },
+  {
+   "slug": "mizzle",
+   "brand": "mizzle",
+   "sector": "Streetwear",
+   "ground": "#FF2E4D",
+   "ink": "#23282B",
+   "accent": "#FFFFFF",
+   "font": "Darker Grotesque Variable",
+   "line": "Rainwear for a normal Tuesday.",
+   "audience": "18 to 32, Northern Europe and the Pacific Northwest.",
+   "job": "Sell the $190 Standing Shell and build a drop list.",
+   "idea": "Outdoor brands photograph mountains. Mizzle photographs the wait for the bus. Grey city, one loud shell.",
+   "system": "One heavy lowercase voice, set so tight it looks waterproof. Colour comes only from the garment.",
+   "palette": [
+    "#FF2E4D",
+    "#23282B",
+    "#8F9693",
+    "#F5A800"
+   ],
+   "pack": null,
+   "raw": [
+    "mizzle-1",
+    "mizzle-2",
+    "mizzle-4"
+   ],
+   "ads": [
+    {
+     "id": "mizzle-1",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Editorial",
+     "headline": "outside is the forecast.",
+     "why": "The word stands behind him like weather. The figure is cut out of the photograph so type and jacket share one space.",
+     "test": "Person first against fabric first."
+    },
+    {
+     "id": "mizzle-2",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "1x1"
+     ],
+     "angle": "Benefit",
+     "headline": "It can’t get in.",
+     "why": "No diagram needed: the beads are the proof. Specs stay at caption size.",
+     "test": "Benefit headline against “20K waterproof”."
+    },
+    {
+     "id": "mizzle-3",
+     "main": "4x5",
+     "formats": [
+      "4x5"
+     ],
+     "angle": "Catalogue",
+     "headline": "Four colours. No umbrella.",
+     "why": "Four people, one cut, one light, so colour is the only variable.",
+     "test": "Grid against carousel."
+    },
+    {
+     "id": "mizzle-4",
+     "main": "9x16",
+     "formats": [
+      "9x16",
+      "4x5"
+     ],
+     "angle": "Product drop",
+     "headline": "Friday 10:00",
+     "why": "The time is the only thing you need to remember, so it gets the whole sky.",
+     "test": "Date-led against scarcity-led."
+    }
+   ]
+  },
+  {
+   "slug": "kiln-yard",
+   "brand": "Kiln Yard",
+   "sector": "Real estate",
+   "ground": "#0E4637",
+   "ink": "#F3EAD8",
+   "accent": "#D9552F",
+   "font": "Young Serif",
+   "line": "42 homes in a former brickworks.",
+   "audience": "Buyers 30 to 50 in and around Ghent, plus people relocating for remote work.",
+   "job": "Qualified leads for floor plans and video viewings.",
+   "idea": "Property ads show lobbies. People buy evenings. Every ad starts from something you would do at home: cook, sit in the sun, argue about the sofa.",
+   "system": "Glaze green from the tiles the site used to fire, brick as the only accent, a sturdy serif with no gloss.",
+   "palette": [
+    "#0E4637",
+    "#F3EAD8",
+    "#D9552F",
+    "#2B62B8"
+   ],
+   "pack": "kiln-tile",
+   "raw": [
+    "kiln-1",
+    "kiln-3",
+    "kiln-4"
+   ],
+   "ads": [
+    {
+     "id": "kiln-1",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Hero",
+     "headline": "They fired bricks here. You’d just be making dinner.",
+     "why": "Every window is dark but one. That window is the ad.",
+     "test": "Dusk exterior against interior for first touch."
+    },
+    {
+     "id": "kiln-2",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Lead generation",
+     "headline": "Where would the sofa go?",
+     "why": "A floor plan turns a viewer into a planner. It is drawn to scale, and the form gives them the other 41.",
+     "test": "Plan-first against photo-first, judged on lead quality."
+    },
+    {
+     "id": "kiln-3",
+     "main": "4x5",
+     "formats": [
+      "4x5"
+     ],
+     "angle": "Benefit",
+     "headline": "The sun gets to the table around four.",
+     "why": "Orientation is a spec nobody reads. Light on a table is not.",
+     "test": "Time-specific line against “South-west facing”."
+    },
+    {
+     "id": "kiln-4",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16",
+      "1x1"
+     ],
+     "angle": "Problem and solution",
+     "headline": "Stop viewing flats on your lunch break.",
+     "why": "The buyer’s real enemy is the calendar. The sandwich says it faster than a stopwatch.",
+     "test": "Video tour against evening viewing slot."
+    }
+   ]
+  },
+  {
+   "slug": "redtip",
+   "brand": "redtip",
+   "sector": "B2B AI software",
+   "ground": "#BFD2E0",
+   "ink": "#14202B",
+   "accent": "#E0261B",
+   "font": "Schibsted Grotesk Variable",
+   "line": "AI that flags the one invoice that doesn’t match.",
+   "audience": "Finance leads at companies of 50 to 500 people, US and EU.",
+   "job": "Demo requests and checklist downloads.",
+   "idea": "No robots, no glowing brains. A row of matches explains invoice matching faster than a product tour: one of them is burnt.",
+   "system": "Match red on paper blue. The dot of the i is a match head, and it is the whole logo idea.",
+   "palette": [
+    "#E0261B",
+    "#BFD2E0",
+    "#14202B",
+    "#F3E6D6"
+   ],
+   "pack": null,
+   "raw": [
+    "redtip-1",
+    "redtip-2",
+    "redtip-4"
+   ],
+   "ads": [
+    {
+     "id": "redtip-1",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "1x1"
+     ],
+     "angle": "Curiosity",
+     "headline": "One of these invoices is wrong.",
+     "why": "You find the burnt match before you finish the sentence, which is the product demo.",
+     "test": "Metaphor against interface for demo requests."
+    },
+    {
+     "id": "redtip-2",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Problem and solution",
+     "headline": "Month-end shouldn’t come with pizza.",
+     "why": "Anyone who has closed the books at nine in the evening knows this desk.",
+     "test": "Humour against hours saved."
+    },
+    {
+     "id": "redtip-3",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Product demo",
+     "headline": "It asks before it pays.",
+     "why": "The fear is AI spending money alone. So the screen shows the opposite: a question and two buttons.",
+     "test": "Control message against speed message."
+    },
+    {
+     "id": "redtip-4",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "1x1"
+     ],
+     "angle": "Lead magnet",
+     "headline": "14 ways an invoice goes wrong",
+     "why": "The checklist gets a cover worth wanting. The object is the brand.",
+     "test": "Checklist against template download."
+    }
+   ]
+  },
+  {
+   "slug": "hale-and-heavy",
+   "brand": "Hale & Heavy",
+   "sector": "Fitness",
+   "ground": "#1A2FC4",
+   "ink": "#FBC1C5",
+   "accent": "#FDDF3C",
+   "font": "Bricolage Grotesque Variable",
+   "line": "Strength coaching from fifty up.",
+   "audience": "People 50 to 70 in the US and UK who never felt a gym was for them.",
+   "job": "Book the first free session.",
+   "idea": "Fitness ads talk to people who already train. These talk to someone who lost to a jar of gherkins, and make winning look ordinary.",
+   "system": "Cobalt, chalk pink and lemon, colours the category leaves alone. Condensed, friendly, loud. Skin is never retouched.",
+   "palette": [
+    "#1A2FC4",
+    "#FBC1C5",
+    "#FDDF3C",
+    "#FFFFFF"
+   ],
+   "pack": null,
+   "raw": [
+    "hale-1-tall",
+    "hale-2",
+    "hale-4"
+   ],
+   "ads": [
+    {
+     "id": "hale-1",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Benefit",
+     "headline": "Carry your own suitcase at eighty.",
+     "why": "The goal is not a body, it is a train platform. She looks like she would do it now.",
+     "test": "Future self against today’s small defeat."
+    },
+    {
+     "id": "hale-2",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Problem and solution",
+     "headline": "The jar won. Once.",
+     "why": "Everyone has had this fight. Two words turn it into a comeback.",
+     "test": "Object hook against portrait hook."
+    },
+    {
+     "id": "hale-3",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Objection",
+     "headline": "Two sessions. That’s the week.",
+     "why": "“I don’t have time” answered with a timetable that is mostly nothing.",
+     "test": "Timetable against “80 minutes a week”."
+    },
+    {
+     "id": "hale-4",
+     "main": "4x5",
+     "formats": [
+      "4x5",
+      "9x16"
+     ],
+     "angle": "Offer",
+     "headline": "First three are on us.",
+     "why": "Real laughter, ordinary T-shirts, a button that already picked the day.",
+     "test": "“Pick a Tuesday” against “Book now”."
+    }
+   ]
+  }
+ ],
+ "engineering": [
+  {
+   "name": "AdPilot",
+   "kind": "Prototype, 2026",
+   "text": "Prepares and audits Google Ads app campaigns. Code calculates the numbers, Gemini suggests, and a person approves or rejects every recommendation. It never touches the ad account.",
+   "flow": [
+    "Campaign data",
+    "Audit in code",
+    "Gemini guidance",
+    "Human review",
+    "Report"
+   ],
+   "stack": "React, TypeScript, FastAPI, PostgreSQL, Gemini API, Playwright",
+   "links": [
+    [
+     "Code on GitHub",
+     "https://github.com/oleksandrhoianggwp/AdPilot"
+    ]
+   ]
+  },
+  {
+   "name": "AI Training Platform",
+   "kind": "Commercial, 2025 to 2026, under NDA",
+   "text": "Companies turn their own materials into a trainer that talks to employees by voice or video and scores each session. I built the multi-tenant platform on OpenAI Realtime and LiveKit, then added transcripts, scoring and dashboards.",
+   "flow": [
+    "Learning materials",
+    "Criteria",
+    "Voice session",
+    "Transcript",
+    "Scoring"
+   ],
+   "stack": "OpenAI Realtime, LiveKit, Fastify, React, TypeScript, PostgreSQL, Redis",
+   "links": [
+    [
+     "Case study",
+     "https://oleksandr-hoian.pages.dev/work/ai-training-platform/"
+    ]
+   ]
+  },
+  {
+   "name": "Laddoryx",
+   "kind": "Own project with a colleague, 2026, in progress",
+   "text": "Finds companies that fit a client’s profile, researches their websites, scores the fit and sends qualified leads to the CRM with outreach drafts.",
+   "flow": [
+    "Maps and Places",
+    "Website research",
+    "Fit scoring",
+    "CRM",
+    "Outreach"
+   ],
+   "stack": "Python, FastAPI, Next.js, PostgreSQL, Qdrant, Claude API",
+   "links": [
+    [
+     "Live demo",
+     "https://laddoryx-web.onrender.com/"
+    ],
+    [
+     "Case study",
+     "https://oleksandr-hoian.pages.dev/work/lead-intelligence/"
+    ]
+   ]
+  },
+  {
+   "name": "SynchroneV",
+   "kind": "Own project, 2026, in progress",
+   "text": "A music diary for Android and iOS that works offline and explains a song only when it has a real source. No material means no model call.",
+   "flow": [
+    "Search",
+    "Identity match",
+    "Enrichment",
+    "Grounded AI",
+    "App"
+   ],
+   "stack": "Expo, React Native, Fastify, Drizzle, PostgreSQL",
+   "links": [
+    [
+     "Case study",
+     "https://oleksandr-hoian.pages.dev/work/synchronev/"
+    ]
+   ]
+  },
+  {
+   "name": "Product Trend Intelligence",
+   "kind": "Technical assignment, 2026",
+   "text": "Collects Amazon Best Sellers and Google Trends signals on a schedule and ranks products with an explainable score from 0 to 100.",
+   "flow": [
+    "Best Sellers",
+    "Trends",
+    "Queue",
+    "Score"
+   ],
+   "stack": "Python, FastAPI, Celery, Redis, PostgreSQL, Playwright",
+   "links": [
+    [
+     "Case study",
+     "https://oleksandr-hoian.pages.dev/work/product-trend-intelligence/"
+    ]
+   ]
+  }
+ ]
+}

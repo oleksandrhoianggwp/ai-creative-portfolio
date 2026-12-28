@@ -4,5 +4,7 @@ dist-ssr
 .wrangler
 .env*
 studio/images/raw
+studio/out/.html
+studio/out/png
 *.log
 .tmp

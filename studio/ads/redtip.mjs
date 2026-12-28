@@ -1,0 +1,47 @@
+const logo = (c, s) => `<span class="logo" style="color:${c};font-size:${s}px">redt<em>ı</em>p</span>`;
+export const css = `
+body{font-family:'Schibsted Grotesk Variable';color:#14202B;background:#BBD0E0}
+h1{font-weight:800;letter-spacing:-.045em;line-height:.93}
+.logo{font-weight:800;letter-spacing:-.05em;line-height:1;white-space:nowrap}.logo em{font-style:normal;position:relative}.logo em::after{content:'';position:absolute;left:50%;top:.13em;width:.2em;height:.25em;border-radius:50% 50% 45% 45%;background:var(--dot,#E0261B);transform:translateX(-50%)}
+.btn{display:inline-block;background:#E0261B;color:#fff;font-weight:700;padding:.62em 1em;white-space:nowrap}
+.ui{position:absolute;background:#fff;font-size:33px;color:#14202B}
+.ui table{width:100%;border-collapse:collapse}.ui td,.ui th{padding:21px 0;border-top:2px solid #DCE4EA;text-align:right;font-weight:500}.ui th{font-size:26px;color:#536675;border:0;padding:6px 0 12px}.ui td:first-child,.ui th:first-child{text-align:left}
+.ui .hit td{background:#FFE9E4;font-weight:750}.ui .hit td:last-child{color:#C41A10}
+`;
+export const ads = {
+  'redtip-1': {
+    formats: ['4x5'],
+    html: (f, img) => `<img class="bg" src="${img('redtip-1')}">
+      <h1 class="abs" data-copy style="left:50px;top:58px;font-size:120px;white-space:nowrap">One of these<br>invoices is wrong.</h1>
+      <p class="abs" data-copy style="left:56px;top:320px;font-size:39px;font-weight:550;width:580px;line-height:1.25">Redtip checks every line against its order and stops the one that doesn’t fit.</p>
+      <div class="abs" data-copy style="left:56px;bottom:42px">${logo('#14202B', 70)}</div>
+      <div class="abs" data-copy style="right:52px;bottom:34px;font-size:34px"><span class="btn">Book a demo</span></div>`,
+  },
+  'redtip-2': {
+    formats: ['4x5'],
+    html: (f, img) => `<img class="bg" src="${img('redtip-2')}">
+      <h1 class="abs" data-copy style="left:50px;top:58px;font-size:126px;white-space:nowrap;color:#E6EFF5">Month-end<br>shouldn’t come<br>with pizza.</h1>
+      <div class="abs" style="left:0;right:0;bottom:0;height:176px;background:#E0261B;color:#fff"><p class="abs" data-copy style="left:56px;top:42px;width:660px;font-size:36px;line-height:1.24;font-weight:600">Redtip matches invoices to orders all month, so the last day is just a day.</p><div class="abs" data-copy style="right:56px;top:52px;--dot:#14202B">${logo('#fff', 72)}</div></div>`,
+  },
+  'redtip-3': {
+    formats: ['4x5'],
+    html: () => `<style>body{background:#E0261B}</style>
+      <h1 class="abs" data-copy style="left:50px;top:56px;font-size:158px;color:#fff;white-space:nowrap">It asks before<br>it pays.</h1>
+      <div class="ui" style="left:150px;top:416px;width:1010px;height:720px;padding:44px 130px 0 48px">
+        <div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:40px;letter-spacing:-.02em">Invoice 20417</b><span style="font-size:28px;color:#536675">against order 8816</span></div>
+        <table style="margin-top:26px"><tr><th>Line</th><th>Ordered</th><th>Invoiced</th></tr><tr><td>Hex bolts M8, box</td><td>40</td><td>40</td></tr><tr class="hit"><td>&nbsp;Desk lamps, black</td><td>12</td><td>120&nbsp;</td></tr><tr><td>Freight, pallet</td><td>1</td><td>1</td></tr></table>
+        <p style="margin-top:30px;font-size:35px;line-height:1.3;font-weight:600">Someone typed an extra zero. Hold this one and ask the supplier?</p>
+        <div style="margin-top:30px;font-size:31px"><span class="btn">Hold and ask</span><span class="btn" style="background:none;color:#14202B;box-shadow:inset 0 0 0 3px #14202B;margin-left:18px">Pay anyway</span></div>
+      </div>
+      <p class="abs" data-copy style="left:56px;bottom:52px;width:620px;font-size:38px;line-height:1.22;font-weight:600;color:#fff">You make the call. Redtip makes sure there is one.</p>
+      <div class="abs" data-copy style="right:56px;bottom:52px;--dot:#14202B">${logo('#fff', 76)}</div>`,
+  },
+  'redtip-4': {
+    formats: ['4x5'],
+    html: (f, img) => `<img class="bg" src="${img('redtip-4')}">
+      <p class="abs" data-copy style="left:56px;top:66px;font-size:44px;font-weight:700;letter-spacing:-.02em">Free checklist for finance teams</p>
+      <div class="abs" data-copy style="right:52px;top:50px;font-size:34px"><span class="btn" style="background:#14202B">Get the PDF</span></div>
+      <h1 class="abs" style="left:252px;top:282px;font-size:102px;color:#F3E6D6;width:600px;filter:blur(.4px);opacity:.96"><span style="font-size:250px;line-height:.8;display:block;margin-bottom:22px;letter-spacing:-.06em">14</span>ways an invoice goes wrong</h1>
+      <div class="abs" data-copy style="right:56px;bottom:44px">${logo('#14202B', 66)}</div>`,
+  },
+};
