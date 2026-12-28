@@ -62,3 +62,60 @@ Look: flat gouache shapes with a thick dark-russet outline and paper grain. Autu
 9. Years in one unbroken shot. The camera holds still: sapling, young tree, oak. Seasons flick past. The bench ages. The person on it is there, then is not there, then a child sits in the same place.
 10. Autumn. Another young squirrel, same bent ear tip, sits on the branch of that oak. An acorn drops past her.
 11. It lands in the grass, huge, gold. A giant shoe comes down beside it. (Last frame matches the first.)
+
+# Second set: "Small kindnesses"
+
+Three more films, 35 to 50 seconds each. All rules above apply (hook in 2 seconds, something alive in every shot, acting with anticipation and weight, safe areas, no lettering in images, sound in code), with these changes.
+
+Studied for pacing only: three current friendship and comparison reels. What they teach: one plain device per film (an object that comes back, a favour that comes back, a split screen), no wasted second, a turn in the last quarter, a big readable silhouette at phone size. What we do not take: their faceless white figures, their labels and speech boxes, their characters, places, plots or colours.
+
+The people in these films are ours: rounded, slightly heavy bodies, big coats, small dot eyes, a drawn nose, real eyebrows, different ages and skin tones. They have faces and the faces act. Every recurring person is one vector rig in code, so the design never drifts. Generated images are for places, props and textures. No two of the three films may look alike.
+
+At most one title card per film, live type, one to three words.
+
+## Film 3: `umbrellas`, "Two umbrellas"
+
+Device: a horizontal split screen and one unbroken side-scrolling walk. No cuts until the turn. Both halves are the same street at the same moment, in the same rain. Two neighbours leave the same door, one above, one below, with the same kind of umbrella: yellow above, red below.
+
+Look: two-ink print. Petrol blue and coral on cream paper, coarse halftone in the shadows, misregistered edges, thick soft outline. The yellow and the red of the umbrellas are the only other colours. Rain is drawn as slanted cream strokes.
+
+1. Two identical doors open. Two umbrellas pop open on the same beat. They step out together.
+2. Above: he keeps the umbrella low and walks past a wet dog. Below: she tips hers over the dog and gets a wet shoulder. The dog comes along.
+3. A busker whose guitar is getting soaked. A child with a paper boat. An old man with a loaf under his coat. Above, each is passed by, and the walker is perfectly dry. Below, each gets a place under the umbrella, and she is pushed further and further out until only her hand is still under it. She is soaked and it is funny, not sad.
+4. Both halves reach the bridge. The wind arrives: a slow lean, then a gust. Both umbrellas turn inside out on the same frame and fly off, one yellow, one red, crossing the split line. That is the turn.
+5. Above: one person, small, in a wide empty rain. He looks at his hand.
+6. Below: a pause. Then the guitar case goes up over her, then the loaf paper, the coat, the paper boat as a hat, the dog leaning on her legs. A roof made of everybody. The busker plays.
+7. The people below look up at the dividing line. A hand reaches through it. The line bends, breaks and is gone; the two streets become one picture. He steps in under the roof. The dog shakes and wets everybody.
+8. Rain thins. Wide shot, one lump of people crossing the bridge in step. Two umbrellas sail down the river, side by side.
+
+## Film 4: `tugs`, "Two tugs"
+
+Device: one object through a whole life, and a question the viewer keeps asking: who is at the other end? A tin can on a red string that runs out of a window and over the roofs. Two tugs mean "I'm here".
+
+Look: an old city courtyard at dusk, cut open like a doll's house. Deep indigo and plum outside, mustard and amber windows, thick dark-blue outline, grain like a children's lithograph. The string is the only red in the film until the end.
+
+1. Night. A lonely child at a window. A tin can on a red string swings in from the dark and taps the glass.
+2. The child tugs twice. Pause. The string tugs back twice. The whole face changes.
+3. Years, always the same window and the same framing, match cuts on the can: a fever under blankets, tug tug. A teenager with a slammed door behind, tug tug. A bad letter. A first dance in the kitchen, and this time the good news is sent out, tug tug. A baby, held up to the can. An empty chair at the table. Every time, two tugs come back. Weather, wallpaper and lamp change, the can gets dents and a patch.
+4. Old now, same window. Tug tug. Nothing. Again. Nothing. Hold it.
+5. Coat on. The old person follows the string: over the roofs, past washing, through an attic, across the square, always the red line ahead.
+6. It ends at a window: a can like ours, and tied to the same can, a second string that runs on to the next house. And from there another. Nobody had been at the end. Everybody had been in the middle, passing it on.
+7. The knot here has slipped. That is why it went quiet. Old hands tie it again. Two tugs.
+8. Pull back over the whole city: window after window lights up along one red line, tug tug running through it like a wave, until it comes round.
+9. Back home. Across the courtyard a new child sits alone at a dark window. The old person ties a string to a can, swings it. It taps the glass. (Same framing as the first shot, seen from the other side.)
+
+## Film 5: `walls`, "Over the wall"
+
+Device: a favour that comes back. A small person, a tall person and walls. The film only ever moves from left to right.
+
+Look: daylight, huge flat walls, a lot of empty space. Gouache with dry brush edges: chalk white, pistachio, brick rose, butter yellow, a strip of ultramarine sky. Long blue shadows. Thin people against big shapes, warm brown outline.
+
+1. A very high wall fills the frame. A small child jumps, jumps again. Not even close. From behind the wall: light, gulls, something wonderful.
+2. A mother with a big coat puts her bag down and lifts the child on her shoulders. The child looks over. We see only the face, lit from the other side, and the hands telling her what is there. She listens and nods. She asks with her eyes. The child tells it bigger.
+3. Next wall, a bit higher, the child a bit older. She stands on her toes. Next: on her bag. Next: on a stack of books. Next: on a chair carried all this way. Each wall has its own colour, season and thing behind it that we only guess from light, sound and what flies over the top: confetti, snow, sparks from a train, paper planes. The coat fades, her back bends, her hair turns grey. The child never notices, being busy looking.
+4. The rhythm gets faster, almost a dance.
+5. The highest wall. The child is grown and tall and simply looks over it alone, leaning on the top. Behind it: the sea, the same light and gulls as in shot one. A laugh. A turn to tell her.
+6. She is far down there now, small, sitting on her bag, waiting to be told, as always.
+7. Then the grown child understands. Looks at the wall. At her. In all these years she has never seen a single one.
+8. Kneels. She refuses, laughs, looks round if anybody sees. Climbs on. Up, wobbling.
+9. For the first time we go over the wall. The sea, all of it, in full width and full colour. Her face. She begins to tell what she sees, with her hands, exactly the way the child did. The grown child below cannot see a thing, listens, and nods.
