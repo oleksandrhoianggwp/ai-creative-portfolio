@@ -143,16 +143,24 @@ async function loadWhole({ currentTarget: video }: SyntheticEvent<HTMLVideoEleme
   } catch { /* The controls stay on screen, so the visitor can press play again. */ }
 }
 
+const cartoonSeries = [
+  { title: 'Small kindnesses', about: 'One plain idea per film, and a turn near the end.', films: ['umbrellas', 'tugs', 'walls'] },
+  { title: 'Through their eyes', about: 'One moment, seen by a person and by an animal.', films: ['cat', 'squirrel'] },
+];
+
 function Cartoons() {
   return <section className="section cartoons">
-    <h2>Two AI cartoons</h2>
-    <p>Through their eyes: one moment, seen by a person and by an animal. Written for Reels, no dialogue. Turn the sound on.</p>
-    <div className="cartoon-row">{cartoons.map(film => <article key={film.file} className="cartoon">
+    <h2>Five AI cartoons</h2>
+    <p>Two short series, written for Reels, without dialogue. Turn the sound on.</p>
+    {cartoonSeries.map(series => <div key={series.title} className={'series series-' + series.films.length}>
+    <h3>{series.title}</h3><p>{series.about}</p>
+    <div className="cartoon-row" tabIndex={0} role="group" aria-label={'Cartoons: ' + series.title}>{cartoons.filter(film => series.films.includes(film.file)).map(film => <article key={film.file} className="cartoon">
       <video onError={loadWhole} src={'/cartoons/' + film.file + '.mp4'} poster={'/cartoons/' + film.file + '.webp'} width={720} height={1280} controls playsInline preload="none" aria-label={'Cartoon: ' + film.title + '. ' + film.hook} />
-      <div><h3>{film.title}</h3><p className="why">{film.hook}</p>
-        <dl><dt>What we see</dt><dd>{film.person}</dd><dt>What {film.file === 'cat' ? 'he' : 'she'} sees</dt><dd>{film.animal}</dd></dl></div>
-    </article>)}</div>
-    <p className="cartoon-note">The rooms, the park and the squirrel are generated images; the cat is drawn in code. Movement, camera and sound are code too, frame by frame, without a video model.</p>
+      <div><h4>{film.title}</h4><p className="why">{film.hook}</p>
+        {film.idea ? <p className="film-idea">{film.idea}</p>
+          : <dl><dt>What we see</dt><dd>{film.person}</dd><dt>What {film.file === 'cat' ? 'he' : 'she'} sees</dt><dd>{film.animal}</dd></dl>}</div>
+    </article>)}</div></div>)}
+    <p className="cartoon-note">The places, the squirrel and the sleeper in Night shift are generated images. The cat and everyone in Small kindnesses are drawn in code. So are movement, camera and sound, frame by frame, without a video model.</p>
   </section>;
 }
 

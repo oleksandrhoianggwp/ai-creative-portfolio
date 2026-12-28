@@ -157,11 +157,16 @@ html[data-room=developer]::view-transition-new(root) { animation-name: open-righ
 
 /* Creator room additions */
 .cartoons { background: #22123A; color: #D9D7E8; }
-.cartoons > p { margin-bottom: clamp(24px, 3vw, 44px); }
+.series { margin-top: clamp(40px, 5vw, 80px); }
+.series h3 { margin: 0 0 8px; font-size: clamp(22px, 2vw, 32px); font-weight: 700; }
+.series > p { margin: 0 0 clamp(20px, 2.4vw, 36px); }
 .cartoon-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 4vw, 72px); }
+.series-3 .cartoon-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.6vw, 48px); }
+.series-3 .cartoon { grid-template-columns: minmax(0, 1fr); align-content: start; }
+.film-idea { margin-top: 12px; }
 .cartoon { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(18px, 2vw, 32px); align-items: end; }
 .cartoon video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #120822; }
-.cartoon h3 { margin: 0 0 12px; font-size: clamp(26px, 2.5vw, 44px); font-weight: 800; font-variation-settings: 'wdth' 125; letter-spacing: -.035em; line-height: .98; }
+.cartoon h4 { margin: 0 0 12px; font-size: clamp(26px, 2.5vw, 44px); font-weight: 800; font-variation-settings: 'wdth' 125; letter-spacing: -.035em; line-height: .98; }
 .cartoon dl { margin-top: 22px; } .cartoon dt { font-weight: 700; } .cartoon dd + dt { margin-top: 12px; }
 .cartoons > .cartoon-note { margin: clamp(24px, 3vw, 40px) 0 0; font-size: 16px; }
 .placements { padding-top: 0; }
@@ -186,7 +191,8 @@ html[data-room=developer]::view-transition-new(root) { animation-name: open-righ
   .leads li { grid-template-columns: minmax(0, 1fr) 2.6em; gap: 0 10px; height: 84px; align-content: center; } .leads li span { grid-column: 1; grid-row: 2; } .leads li em { grid-column: 2; grid-row: 1 / span 2; font-size: 22px; }
   .more-work li { grid-template-columns: minmax(0, 1fr); }
   .dev-about .tools { grid-template-columns: minmax(0, 1fr); gap: 2px; } .dev-about .tools dd { margin-bottom: 12px; }
-  .cartoon-row { grid-template-columns: minmax(0, 1fr); } .cartoon video { max-width: 420px; }
+  .cartoon-row, .series-3 .cartoon-row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: min(74vw, 340px); gap: 16px; overflow-x: auto; scroll-snap-type: x proximity; margin-right: calc(-1 * var(--gutter)); padding-right: var(--gutter); }
+  .cartoon { scroll-snap-align: start; align-content: start; }
   .placement-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); } .placement-row figure:last-child { grid-column: 1 / -1; }
 }
 @media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }

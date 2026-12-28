@@ -84,6 +84,9 @@ const moreProjects = [
  ['Diagnostic Fact Extractor', 'Turns mechanics’ free-form notes in three languages into structured facts, each with a word-for-word quote.', 'Technical assignment', 'https://oleksandr-hoian.pages.dev/work/diagnostic-fact-extractor/'],
 ];
 const cartoons = [
+ { file: 'umbrellas', title: 'Two umbrellas', hook: 'Same street, same rain. Only one of them shares.', idea: 'A split screen in one unbroken walk, until the line between the halves breaks.' },
+ { file: 'tugs', title: 'Two tugs', hook: 'Two tugs mean “I’m here”. One night nobody tugs back.', idea: 'One window, one lifetime, and a string with somebody at the other end.' },
+ { file: 'walls', title: 'Over the wall', hook: 'She lifted you up to see. Did she ever see it herself?', idea: 'What is behind the walls stays hidden until the last one.' },
  { file: 'cat', title: 'Night shift', hook: 'Why your cat stares at an empty corner at 3 am.', person: 'A cat knocks a glass over and runs in circles.', animal: 'Someone has to keep the shadows away from the bed.' },
  { file: 'squirrel', title: 'Forgotten', hook: 'What happens to the acorn a squirrel forgets.', person: 'A squirrel digs a hole and loses what was in it.', animal: 'She hides the only gold in the park, and years later it feeds her family.' },
 ];

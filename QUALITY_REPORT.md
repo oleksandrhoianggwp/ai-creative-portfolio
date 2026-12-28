@@ -61,6 +61,12 @@ The first visit after a release is slower while the Cloudflare cache is empty (1
 - Cartoon sound was measured (-16 LUFS, no clipping), not listened to.
 - Bugs found by the new tests and fixed: slider labels pointed at the number instead of the slider, a demo could fail to start after a fast scroll, the safe-area box was measured before its font loaded.
 
+## Third release
+
+- "Two umbrellas", "Two tugs" and "Over the wall" were reviewed by Claude only: contact sheets of the whole film, large frames and strips of consecutive frames. The separate reviewer has not scored them.
+- Their sound was measured, not listened to.
+- Two of the three films were sent back once more after the lead's review, see `PROGRESS.md`.
+
 ## Known limits
 
 - Two 9:16 files, kiln-2 and redtip-3, leave the lower third empty. The Reels interface covers part of that area, but the frame could be used better.

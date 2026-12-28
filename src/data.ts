@@ -10,7 +10,7 @@ export const cartoons = content.cartoons;
 export const allAds: AdEntry[] = campaigns.flatMap(campaign => campaign.ads.map(ad => ({ campaign, ad })));
 export const siteUrl = 'https://hoian-creative.pages.dev';
 export const workUrl = (campaign: Campaign) => '/work/' + campaign.slug + '/';
-export const intro = '24 ads, six motion ads and two cartoons. The ads are for six invented brands. Each ad takes one angle, the way a performance team would test it. The photographs are generated. Type, prices and buttons are set in code, so they stay editable.';
+export const intro = '24 ads, six motion ads and five cartoons. The ads are for six invented brands. Each ad takes one angle, the way a performance team would test it. The photographs are generated. Type, prices and buttons are set in code, so they stay editable.';
 export const engineeringIntro = 'Voice AI, retrieval, scoring and automation. Each system has a step that can say no: a rule, a source, a score or a person. The demos below run in your browser on sample data.';
 const gateIntro = 'Oleksandr Hoian makes ads and cartoons with AI, and builds the software behind them. Choose the creator or the developer portfolio.';
 export const routes = ['/', '/creator/', ...campaigns.map(workUrl), '/developer/', '/404.html'];

@@ -1,6 +1,6 @@
 # ai-creative-portfolio
 
-Portfolio of Oleksandr Hoian, AI creator and developer. Six invented brands, 24 ads in 61 layouts, six short motion ads, two cartoons, the small studio that renders them, and a developer page with demos that run in the browser.
+Portfolio of Oleksandr Hoian, AI creator and developer. Six invented brands, 24 ads in 61 layouts, six short motion ads, five cartoons, the small studio that renders them, and a developer page with demos that run in the browser.
 
 Live: https://hoian-creative.pages.dev/ asks which room you want. Direct links: [/creator/](https://hoian-creative.pages.dev/creator/) and [/developer/](https://hoian-creative.pages.dev/developer/).
 

@@ -265,7 +265,7 @@ test('Demos play once in view and end on the finished result', async ({ page }) 
 test('Cartoons play with sound on request', async ({ page }) => {
   await page.goto('/creator/');
   const films = page.locator('.cartoon video');
-  await expect(films).toHaveCount(2);
+  await expect(films).toHaveCount(5);
   for (const film of await films.all()) {
     await film.scrollIntoViewIfNeeded();
     expect(await film.evaluate(node => (node as HTMLVideoElement).paused)).toBe(true);
