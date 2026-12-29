@@ -1,11 +1,11 @@
 # Art direction
 
-## What the target agency shows (webrandlab.com, reviewed 2026-12-28)
-Near-black indigo ground, Unbounded headlines, Onest text, blue #4067F3 action colour. `/work` is a masonry wall of
+## What performance marketing needs to see
+Performance agencies show their work as a wall of
 client ads: us-vs-them splits, annotated ingredient breakdowns, problem-first headlines, offer statics, listicles,
 fashion lookbooks, lead-gen "stop" ads, vertical video. They buy *ideas to test*, so every piece here names its angle.
 
-We do not copy their look. We answer the same need: a wall of finished ads, readable in ten seconds.
+We copy nobody's look. We answer the same need: a wall of finished ads, readable in ten seconds.
 
 ## Site
 - Two rooms, one person: **AI Creative** (home, primary) and **AI Engineering** (/engineering). One switch in the header.

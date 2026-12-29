@@ -4,8 +4,8 @@ What was studied before art direction, and what was taken from it. Nothing here 
 
 | # | Reference | Seen | What it taught |
 |---|---|---|---|
-| 1 | We Brand Lab, home page | opened | Who hires: e-commerce and lead gen, US and Europe, creative sold by volume and testing |
-| 2 | We Brand Lab, /work | opened | Statics and vertical video sit side by side, so the portfolio needs both |
+| 1 | Performance marketing agency, home page | opened | E-commerce and lead gen need creative in volume, made to be tested |
+| 2 | The same agency, work page | opened | Statics and vertical video sit side by side, so the portfolio needs both |
 | 3 | BUCK | opened | Work first, words later; colour comes from the projects |
 | 4 | &Walsh | opened | Saturated single-colour sets and one physical idea per image |
 | 5 | Porto Rocha | opened | Large type with few sizes; case pages led by applications |
@@ -13,7 +13,7 @@ What was studied before art direction, and what was taken from it. Nothing here 
 | 7 | Glenn Catteeuw (Awwwards site of the day) | opened | A recognisable type voice does more than effects |
 | 8 | Dribbble, static ad search | opened | The generic look to avoid: gradient, floating pack, three icons |
 | 9 | Contra, Lumi Glo skincare ads | opened | Hard light and real texture sell skincare better than mist |
-| 10 | Lyubov AI, commercial image work | opened | The level recruiters now expect from AI photography |
+| 10 | Lyubov AI, commercial image work | opened | The level now expected from AI photography |
 | 11 | Contra, AI fashion reels | opened | One garment, one place, one move per reel |
 | 12 | Trendtrack ad library | opened | Hooks in circulation: price first, us versus them, ingredient callouts |
 | 13 | Behance, Bazik Cosmetics | listing | Packaging colour as the campaign colour |

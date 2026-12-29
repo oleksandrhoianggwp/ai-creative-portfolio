@@ -2,7 +2,7 @@
 | ID | Task | Owner | Acceptance | Deliverable | Status | Evidence |
 |---|---|---|---|---|---|---|
 | T-01 | Access check: Codex, GitHub, Cloudflare, image generation | Claude | each tool used once for real | working sign-ins | PASS | Codex test image, `wrangler whoami` |
-| T-02 | Agency and reference research | Claude | 20+ references | `docs/REFERENCES.md` | PASS | 22 references with notes |
+| T-02 | Reference research | Claude | 20+ references | `docs/REFERENCES.md` | PASS | 22 references with notes |
 | T-03 | Art direction and briefs | Claude | 24 distinct ideas | `ART_DIRECTION.md`, `CREATIVE_BRIEFS.md` | PASS | both files |
 | T-10 | Photography | Codex | no lettering, correct anatomy, consistent packs | `studio/images/web` | PASS | 43 photographs in `ASSET_REGISTRY.md`, prompts in `studio/prompts` |
 | T-11 | Ad compositions, 24 | Claude | 8.5 average each, copy inside the safe area | `studio/ads` | FAIL on score for 6, PASS for 18 | `QUALITY_REPORT.md`; the six are at 8.25 to 8.44 after three cycles |
